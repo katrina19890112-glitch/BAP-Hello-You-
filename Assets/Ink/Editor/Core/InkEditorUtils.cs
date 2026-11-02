@@ -12,17 +12,20 @@ using Path = System.IO.Path;
 namespace Ink.UnityIntegration {
 	[InitializeOnLoad]
 	public static class InkEditorUtils {
-		class CreateInkAssetAction : EndNameEditAction {
-			public override void Action(int instanceId, string pathName, string resourceFile) {
+		class CreateInkAssetAction : AssetCreationEndAction {
+			public override void Action(EntityId entityId, string pathName, string resourceFile) {
 				var text = "";
 				if(File.Exists(resourceFile)) {
 					StreamReader streamReader = new StreamReader(resourceFile);
 					text = streamReader.ReadToEnd();
 					streamReader.Close();
 				}
-				var assetPath = CreateScriptAsset(pathName, text);
+				var assetPath = InkEditorUtils.CreateScriptAsset(pathName, text);
 				var asset = AssetDatabase.LoadAssetAtPath<UnityEngine.Object>(assetPath);
 				ProjectWindowUtil.ShowCreatedAsset(asset);
+			}
+
+			public override void Cancelled(EntityId entityId, string pathName, string resourceFile) {
 			}
 		}
 		public const string inkFileExtension = ".ink";
@@ -73,7 +76,8 @@ namespace Ink.UnityIntegration {
 		
 		public static void CreateNewInkFileAtPathWithTemplateAndStartNameEditing (string filePath, string templateFileLocation) {
 			if(Path.GetExtension(filePath) != inkFileExtension) filePath += inkFileExtension;
-			ProjectWindowUtil.StartNameEditingIfProjectWindowExists(0, ScriptableObject.CreateInstance<CreateInkAssetAction>(), filePath, InkBrowserIcons.inkFileIcon, templateFileLocation);
+			var entityId = Selection.activeObject != null ? Selection.activeObject.GetEntityId() : default;
+			ProjectWindowUtil.StartNameEditingIfProjectWindowExists(entityId, ScriptableObject.CreateInstance<CreateInkAssetAction>(), filePath, InkBrowserIcons.inkFileIcon, templateFileLocation);
 		}
 
 		public static DefaultAsset CreateNewInkFileAtPath (string filePath, string text) {
