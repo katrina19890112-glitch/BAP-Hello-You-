@@ -4,80 +4,112 @@ using UnityEngine.UI;
 
 public class JaugeManager : MonoBehaviour
 {
+    // La valeur de chaque état correspond au score de la jauge
+    private enum States
+    {
+        Lose = -3,
+        Sadness = -2,
+        Sad = -1,
+        Simp = 0,
+        Happy = 1,
+        HappyFull = 2
+    }
+    private class Jauge
+    {
+        public const int Min = (int)States.Lose;
+        public const int Max = (int)States.HappyFull;
+        public int Value { get; private set; }
+        public States State => (States)Mathf.Clamp(Value, Min, Max);
+
+        public void Add(int amount)
+        {
+            Value = Mathf.Min(Value + amount, Max);
+        }
+
+        public void Reset()
+        {
+            Value = 0;
+        }
+    }
+
+    [Header("UI")]
     public Image uiImage;
     public GameObject smile;
     public GameObject simp;
     public GameObject bad;
     public GameObject lose;
 
-    int jauge = 0;
-    bool defaite = false;
+    private readonly Jauge jauge = new Jauge();
+    private bool defaite = false;
 
     void Start()
     {
         lose.SetActive(false);
-    }
-
-    void Update()
-    {
-        if (jauge == 2)
-        {
-            uiImage.color = new Color(0f, 1f, 0f, 1f);
-        }    
-        else if (jauge == 1)
-        {
-            uiImage.color = new Color(0f, 0.5f, 0f, 1f);
-            bad.SetActive(false);
-            simp.SetActive(false);
-            smile.SetActive(true);
-        }
-        else if (jauge == 0)
-        {
-            uiImage.color = new Color(1f, 1f, 0f, 1f);
-            bad.SetActive(false);
-            simp.SetActive(true);
-            smile.SetActive(false);
-        }
-        else if (jauge == -1)
-        {
-            uiImage.color = new Color(1f, 0.5f, 0f, 1f);
-            bad.SetActive(true);
-            simp.SetActive(false);
-            smile.SetActive(false);
-        }
-        else if (jauge == -2)
-        {
-            uiImage.color = new Color(1f, 0f, 0f, 1f);
-        }
-        else if (jauge <= -3 && !defaite)
-        {
-            StartCoroutine(Defaite());
-        }
+        Refresh();
     }
 
     public void BonneRep()
     {
-        jauge += 1;
-        if(jauge > 2)
-        {
-            jauge -= 1;
-        }
+        jauge.Add(1);
+        Refresh();
     }
 
     public void MauvaiseRep()
     {
-        jauge -= 1;
+        jauge.Add(-1);
+        Refresh();
     }
 
-    IEnumerator Defaite()
+    private void Refresh()
+    {
+        switch (jauge.State)
+        {
+            case States.HappyFull:
+                uiImage.color = new Color(0f, 1f, 0f, 1f);
+                break;
+
+            case States.Happy:
+                uiImage.color = new Color(0f, 0.5f, 0f, 1f);
+                SetFace(smile);
+                break;
+
+            case States.Simp:
+                uiImage.color = new Color(1f, 1f, 0f, 1f);
+                SetFace(simp);
+                break;
+
+            case States.Sad:
+                uiImage.color = new Color(1f, 0.5f, 0f, 1f);
+                SetFace(bad);
+                break;
+
+            case States.Sadness:
+                uiImage.color = new Color(1f, 0f, 0f, 1f);
+                break;
+
+            case States.Lose:
+                if (!defaite)
+                    StartCoroutine(Defaite());
+                break;
+        }
+    }
+    private void SetFace(GameObject face)
+    {
+        smile.SetActive(face == smile);
+        simp.SetActive(face == simp);
+        bad.SetActive(face == bad);
+    }
+
+    private IEnumerator Defaite()
     {
         defaite = true;
         lose.SetActive(true);
 
         yield return new WaitForSeconds(2f);
 
-        jauge = 0;
+        jauge.Reset();
         lose.SetActive(false);
         defaite = false;
+        Refresh();
     }
 }
