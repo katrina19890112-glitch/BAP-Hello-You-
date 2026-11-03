@@ -1,101 +1,81 @@
 VAR comfortP1 = 10
 
-->mainKnot1
-
-===mainKnot1===
 Phrase1-mon cv pnj1
-Phrase2 # pnj:client 1
-Phrase3 # pnj:client 1
-Phrase4-question1 # pnj:client 1
-->q1
-
-===q1===
+Phrase2 #CHAR:A:Happy 
+Phrase3 
+Phrase4-question1 #CHAR:A:Happy 
  * 1er choix (bon)
     ~comfortP1 += 20
-    reaction de 1er choix( bon! content!)  # pnj:client 1
+    reaction de 1er choix( bon! content!)  #CHAR:A:Happy 
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant1}
  * 2em choix
     ~comfortP1 += 10
-    reaction de 2er choix  # pnj:client 1
+    reaction de 2er choix  #CHAR:A:Happy 
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant1}
  * 3em choix
-    reaction de 3er choix  # pnj:client 1
+    reaction de 3er choix  #CHAR:A:Happy 
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant1}
  * 4em choix (mauvaise)
-    reaction de 4er choix( mauvaise! va en colere!)  # pnj:client 1
+    reaction de 4er choix( mauvaise! va en colere!)  #CHAR:A:CloseEye
     ~comfortP1 -= 10
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant1}
 
 ===phraseGenegaleSuivant1===
-phrase generale suivant 1-1 # pnj:client 1
-phrase generale suivant 1-2 # pnj:jouer
-
--> mainKnot2
-
-===mainKnot2===
-Phrase5 # pnj:client 1
-Phrase6 # pnj:client 1
-Phrase7 # pnj:client 1
-Phrase8-question2 # pnj:client 1
-->q2
-
-===q2===
+phrase generale suivant 1-1 #CHAR:A:Happy 
+phrase generale suivant 1-2 
+Phrase5 #CHAR:A:Happy 
+Phrase6  
+Phrase7 #CHAR:A:Happy 
+Phrase8-question2  
  * 1er choix q2 (bon)
     ~comfortP1 += 20
-    reaction de 1er choix( bon! content!)  # pnj:client 1
+    reaction de 1er choix( bon! content!)  #CHAR:A:Happy 
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant2}
  * 2em choix
     ~comfortP1 += 10
-    reaction de 2er choix  # pnj:client 1
+    reaction de 2er choix  #CHAR:A:Happy 
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant2}
  * 3em choix
-    reaction de 3er choix  # pnj:client 1
+    reaction de 3er choix  #CHAR:A:Happy 
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant2}
  * 4em choix (mauvaise)
-    reaction de 4er choix( mauvaise! va en colere!)  # pnj:client 1
+    reaction de 4er choix( mauvaise! va en colere!)  #CHAR:A:CloseEye
     ~comfortP1 -= 10
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant2}
 
 ===phraseGenegaleSuivant2===
-phrase generale suivant 2-1 # pnj:client 1
-phrase generale suivant 2-2 # pnj:jouer
-
--> mainKnot3
-
-===mainKnot3===
-Phrase5 # pnj:client 1
-Phrase6 # pnj:client 1
-Phrase7 # pnj:client 1
-Phrase8-question2 # pnj:client 1
-->q3
-
-===q3===
+phrase generale suivant 2-1 #CHAR:A:Happy 
+phrase generale suivant 2-2 
+Phrase9 #CHAR:A:Happy 
+Phrase10 
+Phrase11 #CHAR:A:Happy
+Phrase12-question3 
  * 1er choix q2 (bon)
     ~comfortP1 += 20
-    reaction de 1er choix( bon! content!)  # pnj:client 1
+    reaction de 1er choix( bon! content!)  #CHAR:A:Happy
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant3}
  * 2em choix
     ~comfortP1 += 10
-    reaction de 2er choix  # pnj:client 1
+    reaction de 2er choix  #CHAR:A:Happy
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant3}
  * 3em choix
-    reaction de 3er choix  # pnj:client 1
+    reaction de 3er choix #CHAR:A:Happy
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant3}
  * 4em choix (mauvaise)
-    reaction de 4er choix( mauvaise! va en colere!)  # pnj:client 1
+    reaction de 4er choix( mauvaise! va en colere!)  #CHAR:A:CloseEye
     ~comfortP1 -= 10
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant3}
 
 ===phraseGenegaleSuivant3===
-phrase generale suivant 3-1 # pnj:client 1
-phrase generale suivant 3-2 # pnj:jouer
+phrase generale suivant 3-1 #CHAR:B:Happy
+phrase generale suivant 3-2 
 Tes Notes de comfort est{comfortP1}!
 
 -> DONE
 
 ===ColereDialogue ===
-EXPLOITION! # pnj:client 1
-merdre # pnj:jouer
+EXPLOITION! #CHAR:B:Happy
+merdre #CHAR:B:Happy
 
 -> DONE
 
