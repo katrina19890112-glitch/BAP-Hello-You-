@@ -23,6 +23,11 @@ public class PauseManager : MonoBehaviour
         menuSettings.SetActive(true);
     }
 
+    public void BackSettings()
+    {
+        menuSettings.SetActive(false);
+    }
+
     public void LevelSelector()
     {
         SceneManager.LoadScene("LevelSelector");
