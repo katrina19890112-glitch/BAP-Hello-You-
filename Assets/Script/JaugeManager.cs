@@ -1,6 +1,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
+using Ink.Runtime;
 
 public class JaugeManager : MonoBehaviour
 {
@@ -42,6 +43,22 @@ public class JaugeManager : MonoBehaviour
     private readonly Jauge jauge = new Jauge();
     private bool defaite = false;
 
+    void OnEnable()
+    {
+        InkDialogueManager.OnCreateStory += BindInkFunctions;
+    }
+
+    void OnDisable()
+    {
+        InkDialogueManager.OnCreateStory -= BindInkFunctions;
+    }
+
+    private void BindInkFunctions(Story story)
+    {
+        story.BindExternalFunction("BonneRep", BonneRep); 
+        story.BindExternalFunction("MauvaiseRep", MauvaiseRep);
+    }
+
     void Start()
     {
         lose.SetActive(false);
@@ -52,12 +69,14 @@ public class JaugeManager : MonoBehaviour
     {
         jauge.Add(1);
         Refresh();
+        Debug.Log("BonneRep called, jauge value: " + jauge.Value);
     }
 
     public void MauvaiseRep()
     {
         jauge.Add(-1);
         Refresh();
+        Debug.Log("MauvaiseRep called, jauge value: " + jauge.Value);
     }
 
     private void Refresh()
@@ -113,3 +132,4 @@ public class JaugeManager : MonoBehaviour
         Refresh();
     }
 }
+

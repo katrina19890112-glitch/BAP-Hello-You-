@@ -1,4 +1,6 @@
-VAR comfortP1 = 10
+VAR comfortP1 = 0
+EXTERNAL BonneRep()
+EXTERNAL MauvaiseRep()
 
 Phrase1-mon cv pnj1
 Phrase2 #CHAR:A:Happy 
@@ -6,18 +8,19 @@ Phrase3
 Phrase4-question1 #CHAR:A:Happy 
  * 1er choix (bon)
     ~comfortP1 += 20
+    ~BonneRep()
     reaction de 1er choix( bon! content!)  #CHAR:A:Happy 
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant1}
  * 2em choix
-    ~comfortP1 += 10
     reaction de 2er choix  #CHAR:A:Happy 
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant1}
  * 3em choix
     reaction de 3er choix  #CHAR:A:Happy 
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant1}
  * 4em choix (mauvaise)
+     ~comfortP1 -= 10
+    ~MauvaiseRep()
     reaction de 4er choix( mauvaise! va en colere!)  #CHAR:A:CloseEye
-    ~comfortP1 -= 10
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant1}
 
 ===phraseGenegaleSuivant1===
@@ -29,6 +32,7 @@ Phrase7 #CHAR:A:Happy
 Phrase8-question2  
  * 1er choix q2 (bon)
     ~comfortP1 += 20
+    ~BonneRep()
     reaction de 1er choix( bon! content!)  #CHAR:A:Happy 
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant2}
  * 2em choix
@@ -39,8 +43,9 @@ Phrase8-question2
     reaction de 3er choix  #CHAR:A:Happy 
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant2}
  * 4em choix (mauvaise)
+     ~comfortP1 -= 10
+    ~MauvaiseRep()
     reaction de 4er choix( mauvaise! va en colere!)  #CHAR:A:CloseEye
-    ~comfortP1 -= 10
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant2}
 
 ===phraseGenegaleSuivant2===
@@ -52,6 +57,7 @@ Phrase11 #CHAR:A:Happy
 Phrase12-question3 
  * 1er choix q2 (bon)
     ~comfortP1 += 20
+    ~BonneRep()
     reaction de 1er choix( bon! content!)  #CHAR:A:Happy
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant3}
  * 2em choix
@@ -62,8 +68,9 @@ Phrase12-question3
     reaction de 3er choix #CHAR:A:Happy
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant3}
  * 4em choix (mauvaise)
+     ~comfortP1 -= 10
+    ~MauvaiseRep()
     reaction de 4er choix( mauvaise! va en colere!)  #CHAR:A:CloseEye
-    ~comfortP1 -= 10
     {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant3}
 
 ===phraseGenegaleSuivant3===

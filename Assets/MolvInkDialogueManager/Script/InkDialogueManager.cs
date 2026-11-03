@@ -8,6 +8,7 @@ using TMPro;
 
 using System.IO;
 
+
 public class InkDialogueManager : MonoBehaviour
 {
     public static event Action<Story> OnCreateStory;
@@ -55,6 +56,9 @@ public class InkDialogueManager : MonoBehaviour
 
     }
 
+    private JaugeListener jaugeListener;
+
+
     void Awake()
     {
         //Find the components
@@ -79,6 +83,7 @@ public class InkDialogueManager : MonoBehaviour
             characterImages.Add(characterBox.GetChild(i));
             charactersPos.Add("");
         }
+        jaugeListener = new JaugeListener();
         StartStory();
     }
 
@@ -86,6 +91,7 @@ public class InkDialogueManager : MonoBehaviour
     void StartStory()
     {
         story = new Story(inkJSONAsset.text);
+        jaugeListener.StartListening(story);
         if (OnCreateStory != null) OnCreateStory(story);
         ContinueStory();
     }
