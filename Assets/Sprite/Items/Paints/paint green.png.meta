@@ -1,0 +1,3174 @@
+fileFormatVersion: 2
+guid: 1df519fa97f10bd46b0ea136f021a5d3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -378053662257443783
+    second: paint green_0
+  - first:
+      213: 724777215045538779
+    second: paint green_1
+  - first:
+      213: 7789694939137551777
+    second: paint green_2
+  - first:
+      213: 6902082828171031413
+    second: paint green_3
+  - first:
+      213: 4798983587459549611
+    second: paint green_4
+  - first:
+      213: -3074091742532949248
+    second: paint green_5
+  - first:
+      213: -6261595770802529887
+    second: paint green_6
+  - first:
+      213: 3166440262394847450
+    second: paint green_7
+  - first:
+      213: -4957965244688889362
+    second: paint green_8
+  - first:
+      213: 847982349312247910
+    second: paint green_9
+  - first:
+      213: 8755853685791097341
+    second: paint green_10
+  - first:
+      213: 1141192547429779041
+    second: paint green_11
+  - first:
+      213: -1053003573033794991
+    second: paint green_12
+  - first:
+      213: 4584469361712042835
+    second: paint green_13
+  - first:
+      213: -2778626005044981490
+    second: paint green_14
+  - first:
+      213: 6555271029113965574
+    second: paint green_15
+  - first:
+      213: 6857288651886456327
+    second: paint green_16
+  - first:
+      213: -8696417755641558008
+    second: paint green_17
+  - first:
+      213: -1754759204370735159
+    second: paint green_18
+  - first:
+      213: 4338182788153242584
+    second: paint green_19
+  - first:
+      213: 6508707758724512759
+    second: paint green_20
+  - first:
+      213: -7960334831137384160
+    second: paint green_21
+  - first:
+      213: 6515637239570510448
+    second: paint green_22
+  - first:
+      213: 8731002583009400167
+    second: paint green_23
+  - first:
+      213: -4407580567146246095
+    second: paint green_24
+  - first:
+      213: -5698568318440127210
+    second: paint green_25
+  - first:
+      213: -4820818402233773696
+    second: paint green_26
+  - first:
+      213: -839952889107434140
+    second: paint green_27
+  - first:
+      213: 2243197086036634935
+    second: paint green_28
+  - first:
+      213: -4171274469337640205
+    second: paint green_29
+  - first:
+      213: -4528061974408399634
+    second: paint green_30
+  - first:
+      213: -7536248256246199768
+    second: paint green_31
+  - first:
+      213: -8924580632929605903
+    second: paint green_32
+  - first:
+      213: -3721700821071360426
+    second: paint green_33
+  - first:
+      213: -8793454523755856067
+    second: paint green_34
+  - first:
+      213: 899322914101911770
+    second: paint green_35
+  - first:
+      213: -2856266350471721088
+    second: paint green_36
+  - first:
+      213: -3276217183600456119
+    second: paint green_37
+  - first:
+      213: -8805212597958219342
+    second: paint green_38
+  - first:
+      213: -7748669658514536641
+    second: paint green_39
+  - first:
+      213: 8083237529283354043
+    second: paint green_40
+  - first:
+      213: 5535363000036371430
+    second: paint green_41
+  - first:
+      213: 7674390699054276328
+    second: paint green_42
+  - first:
+      213: -1119275309435350205
+    second: paint green_43
+  - first:
+      213: -8749974308903220453
+    second: paint green_44
+  - first:
+      213: 1808159538704997018
+    second: paint green_45
+  - first:
+      213: -2959509068577456813
+    second: paint green_46
+  - first:
+      213: -8430286338414342043
+    second: paint green_47
+  - first:
+      213: -24512485392814760
+    second: paint green_48
+  - first:
+      213: 535281659628090364
+    second: paint green_49
+  - first:
+      213: -4924398290530795986
+    second: paint green_50
+  - first:
+      213: -3315021045627251260
+    second: paint green_51
+  - first:
+      213: -3440596967186493472
+    second: paint green_52
+  - first:
+      213: 1802827646670082954
+    second: paint green_53
+  - first:
+      213: -4353031467566391425
+    second: paint green_54
+  - first:
+      213: 3821229174989907097
+    second: paint green_55
+  - first:
+      213: 2112022098253367495
+    second: paint green_56
+  - first:
+      213: -4592827232641870678
+    second: paint green_57
+  - first:
+      213: -4485767802100548634
+    second: paint green_58
+  - first:
+      213: -7825588679280698188
+    second: paint green_59
+  - first:
+      213: -7874056606041241216
+    second: paint green_60
+  - first:
+      213: -6121236196955711765
+    second: paint green_61
+  - first:
+      213: -8198743772366401862
+    second: paint green_62
+  - first:
+      213: 1723573142522954726
+    second: paint green_63
+  - first:
+      213: -1333516219712806772
+    second: paint green_64
+  - first:
+      213: -8594325912061963557
+    second: paint green_65
+  - first:
+      213: 7594365301377216006
+    second: paint green_66
+  - first:
+      213: -6236774432998632470
+    second: paint green_67
+  - first:
+      213: 5980629897399568604
+    second: paint green_68
+  - first:
+      213: -3620971958693568226
+    second: paint green_69
+  - first:
+      213: 719675560084346238
+    second: paint green_70
+  - first:
+      213: -711388394130029080
+    second: paint green_71
+  - first:
+      213: -7088452710872793175
+    second: paint green_72
+  - first:
+      213: -5393876089345016419
+    second: paint green_73
+  - first:
+      213: -2722567824512373449
+    second: paint green_74
+  - first:
+      213: -8913052685264770394
+    second: paint green_75
+  - first:
+      213: -2677995120392356226
+    second: paint green_76
+  - first:
+      213: 1292264982996876011
+    second: paint green_77
+  - first:
+      213: -6164391936852945232
+    second: paint green_78
+  - first:
+      213: 2329920392640239231
+    second: paint green_79
+  - first:
+      213: -8048194228375833885
+    second: paint green_80
+  - first:
+      213: 4030582483094632323
+    second: paint green_81
+  - first:
+      213: 1555239241980022022
+    second: paint green_82
+  - first:
+      213: -5588562253784752377
+    second: paint green_83
+  - first:
+      213: -8633603086651715576
+    second: paint green_84
+  - first:
+      213: 1002377191857220714
+    second: paint green_85
+  - first:
+      213: 6200301822664706805
+    second: paint green_86
+  - first:
+      213: 2545903824571167733
+    second: paint green_87
+  - first:
+      213: 7743625504763169667
+    second: paint green_88
+  - first:
+      213: 6940249524367131817
+    second: paint green_89
+  - first:
+      213: 3724379911264348650
+    second: paint green_90
+  - first:
+      213: 2747006423940735919
+    second: paint green_91
+  - first:
+      213: 6884672088514201115
+    second: paint green_92
+  - first:
+      213: 5516553913011749796
+    second: paint green_93
+  - first:
+      213: 3825074571483259963
+    second: paint green_94
+  - first:
+      213: -7254482831036599213
+    second: paint green_95
+  - first:
+      213: -1006014510726797599
+    second: paint green_96
+  - first:
+      213: 6411626952586449086
+    second: paint green_97
+  - first:
+      213: 7461164793762499565
+    second: paint green_98
+  - first:
+      213: -8435395074429520509
+    second: paint green_99
+  - first:
+      213: -704547532279742578
+    second: paint green_100
+  - first:
+      213: 6825326202807441520
+    second: paint green_101
+  - first:
+      213: 3518209876693728371
+    second: paint green_102
+  - first:
+      213: -6689955633703194503
+    second: paint green_103
+  - first:
+      213: -8401931498721752624
+    second: paint green_104
+  - first:
+      213: 6157904886889401489
+    second: paint green_105
+  - first:
+      213: 5529841809835372683
+    second: paint green_106
+  - first:
+      213: 3249846917557588218
+    second: paint green_107
+  - first:
+      213: -968173566714118552
+    second: paint green_108
+  - first:
+      213: -8240182383806660933
+    second: paint green_109
+  - first:
+      213: 5573491720113691626
+    second: paint green_110
+  - first:
+      213: 7740286080855778233
+    second: paint green_111
+  - first:
+      213: -1538406412685430290
+    second: paint green_112
+  - first:
+      213: 3594183627296831848
+    second: paint green_113
+  - first:
+      213: -1725925773637438815
+    second: paint green_114
+  - first:
+      213: -5048536392915666942
+    second: paint green_115
+  - first:
+      213: 20508319376288726
+    second: paint green_116
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: paint green_0
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 424
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93c0c1b7232e0caf0800000000000000
+      internalID: -378053662257443783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_1
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 431
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3161c790dee0a00800000000000000
+      internalID: 724777215045538779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_2
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 413
+        width: 9
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ada3fb864e8a1c60800000000000000
+      internalID: 7789694939137551777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_3
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 423
+        width: 30
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 573357f63cf19cf50800000000000000
+      internalID: 6902082828171031413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_4
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 416
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9c47d852a699240800000000000000
+      internalID: 4798983587459549611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_5
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 413
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00bac5fe8d1a655d0800000000000000
+      internalID: -3074091742532949248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_6
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 413
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a91a3262d75a19a0800000000000000
+      internalID: -6261595770802529887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_7
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 388
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad02a8264a471fb20800000000000000
+      internalID: 3166440262394847450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_8
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 393
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9069dd0e4c13bb0800000000000000
+      internalID: -4957965244688889362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_9
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 378
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668ce823473a4cb00800000000000000
+      internalID: 847982349312247910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_10
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 380
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df18fd6698a038970800000000000000
+      internalID: 8755853685791097341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_11
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 389
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16600e9539456df00800000000000000
+      internalID: 1141192547429779041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_12
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 369
+        width: 32
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1528a1254daf261f0800000000000000
+      internalID: -1053003573033794991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_13
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 375
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 353128c489e4f9f30800000000000000
+      internalID: 4584469361712042835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_14
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 368
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0191a5ce565079d0800000000000000
+      internalID: -2778626005044981490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_15
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 364
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c4fb8054009fa50800000000000000
+      internalID: 6555271029113965574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_16
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 346
+        width: 22
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e620a82bbf92f50800000000000000
+      internalID: 6857288651886456327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_17
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 368
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80cc598702e105780800000000000000
+      internalID: -8696417755641558008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_18
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 347
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf922dfcc7d5a7e0800000000000000
+      internalID: -1754759204370735159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_19
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 344
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3769ad242543c30800000000000000
+      internalID: 4338182788153242584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_20
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 336
+        width: 12
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb7a91d833935a50800000000000000
+      internalID: 6508707758724512759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_21
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 336
+        width: 7
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02913e095a5378190800000000000000
+      internalID: -7960334831137384160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_22
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 350
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07238ed4c813c6a50800000000000000
+      internalID: 6515637239570510448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_23
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 350
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7651b452790ca2970800000000000000
+      internalID: 8731002583009400167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_24
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 314
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130555893d025d2c0800000000000000
+      internalID: -4407580567146246095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_25
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 289
+        width: 31
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615c4138e4e9ae0b0800000000000000
+      internalID: -5698568318440127210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_26
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 318
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08190387433091db0800000000000000
+      internalID: -4820818402233773696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_27
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 333
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46530b03c43e754f0800000000000000
+      internalID: -839952889107434140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_28
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 330
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73da7626ddf612f10800000000000000
+      internalID: 2243197086036634935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_29
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 112
+        width: 286
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2597278f7ac16c0800000000000000
+      internalID: -4171274469337640205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_30
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 311
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4fe6eff971921c0800000000000000
+      internalID: -4528061974408399634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_31
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 306
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ac943c32ed96790800000000000000
+      internalID: -7536248256246199768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_32
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 318
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f666e4e235852480800000000000000
+      internalID: -8924580632929605903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_33
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 281
+        width: 44
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65e03c752dcd95cc0800000000000000
+      internalID: -3721700821071360426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_34
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 320
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3ffafa43bf57f580800000000000000
+      internalID: -8793454523755856067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_35
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 304
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0e961fc690b7c00800000000000000
+      internalID: 899322914101911770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_36
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 296
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f4b3c23e08c58d0800000000000000
+      internalID: -2856266350471721088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_37
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 276
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ec67464d98882d0800000000000000
+      internalID: -3276217183600456119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_38
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 261
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9e7ee4bc99dc580800000000000000
+      internalID: -8805212597958219342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_39
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 277
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f37c462fff1377490800000000000000
+      internalID: -7748669658514536641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_40
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 268
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd5a00c4bd6d2070800000000000000
+      internalID: 8083237529283354043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_41
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 257
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb2208225f81dc40800000000000000
+      internalID: 5535363000036371430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_42
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 275
+        width: 24
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee11bc1ea9e08a60800000000000000
+      internalID: 7674390699054276328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_43
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 255
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3439d3749098770f0800000000000000
+      internalID: -1119275309435350205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_44
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 265
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b8704b9b8d19680800000000000000
+      internalID: -8749974308903220453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_45
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 265
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9adeb9358fd71910800000000000000
+      internalID: 1808159538704997018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_46
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 180
+        width: 125
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35db4e9ae26bde6d0800000000000000
+      internalID: -2959509068577456813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_47
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 250
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5601cf3ad3b910b80800000000000000
+      internalID: -8430286338414342043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_48
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 243
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d699f360ae8aff0800000000000000
+      internalID: -24512485392814760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_49
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 251
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3f9e855d3bd6700800000000000000
+      internalID: 535281659628090364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_50
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 241
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2efe5868d509abb0800000000000000
+      internalID: -4924398290530795986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_51
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 235
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c591783cedaef1d0800000000000000
+      internalID: -3315021045627251260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_52
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 235
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef0093994b8040d0800000000000000
+      internalID: -3440596967186493472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_53
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 230
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83160f513ee40910800000000000000
+      internalID: 1802827646670082954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_54
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 224
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f9b9f81fce693c0800000000000000
+      internalID: -4353031467566391425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_55
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 208
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 994e1ac50bbb70530800000000000000
+      internalID: 3821229174989907097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_56
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 218
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c8ca2c88e86f4d10800000000000000
+      internalID: 2112022098253367495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_57
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 191
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa414ab37fff240c0800000000000000
+      internalID: -4592827232641870678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_58
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 192
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eb79ea53f95fb1c0800000000000000
+      internalID: -4485767802100548634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_59
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 176
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bcd725de8ce56390800000000000000
+      internalID: -7825588679280698188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_60
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 172
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089089f3c3bb9b290800000000000000
+      internalID: -7874056606041241216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_61
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 171
+        width: 28
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6113e4c100d0ba0800000000000000
+      internalID: -6121236196955711765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_62
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 154
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe87a35af5383e80800000000000000
+      internalID: -8198743772366401862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_63
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 160
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e30c7824ac5be710800000000000000
+      internalID: 1723573142522954726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_64
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 145
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80ebcd30166e7de0800000000000000
+      internalID: -1333516219712806772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_65
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 140
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd29c9f1e12dab880800000000000000
+      internalID: -8594325912061963557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_66
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 141
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e2423410b946960800000000000000
+      internalID: 7594365301377216006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_67
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 136
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3d0e072b68279a0800000000000000
+      internalID: -6236774432998632470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_68
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 131
+        width: 27
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8059774377ff250800000000000000
+      internalID: 5980629897399568604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_69
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 132
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e116b643039bfbdc0800000000000000
+      internalID: -3620971958693568226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_70
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 142
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e759b50eb1dccf900800000000000000
+      internalID: 719675560084346238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_71
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 145
+        width: 31
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e54b8e4604a026f0800000000000000
+      internalID: -711388394130029080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_72
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 143
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9afb541d0d1c0ad90800000000000000
+      internalID: -7088452710872793175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_73
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 131
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9dfd14564a1525b0800000000000000
+      internalID: -5393876089345016419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_74
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 126
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d28070dfe773ad0800000000000000
+      internalID: -2722567824512373449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_75
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 93
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aaa37e5ec97e4480800000000000000
+      internalID: -8913052685264770394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_76
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 94
+        width: 58
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7eb8ca60a9d5dad0800000000000000
+      internalID: -2677995120392356226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_77
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 96
+        width: 24
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea7433c72c0fe110800000000000000
+      internalID: 1292264982996876011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_78
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 121
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b6199b913ea37aa0800000000000000
+      internalID: -6164391936852945232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_79
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 105
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76924ea04a855020800000000000000
+      internalID: 2329920392640239231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_80
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 104
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e23f4e8df11f4090800000000000000
+      internalID: -8048194228375833885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_81
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 109
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38774c6d9618fe730800000000000000
+      internalID: 4030582483094632323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_82
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 108
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d87feb9d1559510800000000000000
+      internalID: 1555239241980022022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_83
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 100
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70fd00a5d307172b0800000000000000
+      internalID: -5588562253784752377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_84
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 90
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80098684cb74f2880800000000000000
+      internalID: -8633603086651715576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_85
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 97
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c6a93ceb829ed00800000000000000
+      internalID: 1002377191857220714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_86
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 103
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa032838a5eb0650800000000000000
+      internalID: 6200301822664706805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_87
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 104
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f37fd72a0ed45320800000000000000
+      internalID: 2545903824571167733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_88
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 104
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38b401d7e52e67b60800000000000000
+      internalID: 7743625504763169667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_89
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 81
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a40a70eb28b05060800000000000000
+      internalID: 6940249524367131817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_90
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 95
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae92383fbc7afa330800000000000000
+      internalID: 3724379911264348650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_91
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 90
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa324bec9c35f1620800000000000000
+      internalID: 2747006423940735919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_92
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 92
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b168fe6b9c44b8f50800000000000000
+      internalID: 6884672088514201115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_93
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 96
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a34b515e8cbe8c40800000000000000
+      internalID: 5516553913011749796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_94
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 76
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34a3a08e05651530800000000000000
+      internalID: 3825074571483259963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_95
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 82
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354b4e21d46e25b90800000000000000
+      internalID: -7254482831036599213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_96
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 78
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e6ad31f12be902f0800000000000000
+      internalID: -1006014510726797599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_97
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 76
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb05c3d3ebcaaf850800000000000000
+      internalID: 6411626952586449086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_98
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 74
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb4dd659d16b8760800000000000000
+      internalID: 7461164793762499565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_99
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 81
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3857c885fd47fea80800000000000000
+      internalID: -8435395074429520509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_100
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 83
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f761390c1f836f0800000000000000
+      internalID: -704547532279742578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_101
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 49
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 078d082f40e68be50800000000000000
+      internalID: 6825326202807441520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_102
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 70
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37cb9991e3133d030800000000000000
+      internalID: 3518209876693728371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_103
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 73
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9707ff9cbc08823a0800000000000000
+      internalID: -6689955633703194503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_104
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 66
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d9468731d7566b80800000000000000
+      internalID: -8401931498721752624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_105
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 73
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c4faf5ed5457550800000000000000
+      internalID: 6157904886889401489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_106
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 24
+        width: 19
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b803753e3d1fdbc40800000000000000
+      internalID: 5529841809835372683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_107
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 66
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af01b679d86c91d20800000000000000
+      internalID: 3249846917557588218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_108
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 70
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ef41b454b5092f0800000000000000
+      internalID: -968173566714118552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_109
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 52
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbeb5c0c7cdf4ad80800000000000000
+      internalID: -8240182383806660933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_110
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 66
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb15f79035095d40800000000000000
+      internalID: 5573491720113691626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_111
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 37
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b32f454e250b6b60800000000000000
+      internalID: 7740286080855778233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_112
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 32
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1b3bbb48b76aae0800000000000000
+      internalID: -1538406412685430290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_113
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 32
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8697d8a57fa11e130800000000000000
+      internalID: 3594183627296831848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_114
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 14
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a236a937a74c08e0800000000000000
+      internalID: -1725925773637438815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_115
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 0
+        width: 10
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20831a026eeffe9b0800000000000000
+      internalID: -5048536392915666942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint green_116
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 0
+        width: 29
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db2d53353cd84000800000000000000
+      internalID: 20508319376288726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      paint green_0: -378053662257443783
+      paint green_1: 724777215045538779
+      paint green_10: 8755853685791097341
+      paint green_100: -704547532279742578
+      paint green_101: 6825326202807441520
+      paint green_102: 3518209876693728371
+      paint green_103: -6689955633703194503
+      paint green_104: -8401931498721752624
+      paint green_105: 6157904886889401489
+      paint green_106: 5529841809835372683
+      paint green_107: 3249846917557588218
+      paint green_108: -968173566714118552
+      paint green_109: -8240182383806660933
+      paint green_11: 1141192547429779041
+      paint green_110: 5573491720113691626
+      paint green_111: 7740286080855778233
+      paint green_112: -1538406412685430290
+      paint green_113: 3594183627296831848
+      paint green_114: -1725925773637438815
+      paint green_115: -5048536392915666942
+      paint green_116: 20508319376288726
+      paint green_12: -1053003573033794991
+      paint green_13: 4584469361712042835
+      paint green_14: -2778626005044981490
+      paint green_15: 6555271029113965574
+      paint green_16: 6857288651886456327
+      paint green_17: -8696417755641558008
+      paint green_18: -1754759204370735159
+      paint green_19: 4338182788153242584
+      paint green_2: 7789694939137551777
+      paint green_20: 6508707758724512759
+      paint green_21: -7960334831137384160
+      paint green_22: 6515637239570510448
+      paint green_23: 8731002583009400167
+      paint green_24: -4407580567146246095
+      paint green_25: -5698568318440127210
+      paint green_26: -4820818402233773696
+      paint green_27: -839952889107434140
+      paint green_28: 2243197086036634935
+      paint green_29: -4171274469337640205
+      paint green_3: 6902082828171031413
+      paint green_30: -4528061974408399634
+      paint green_31: -7536248256246199768
+      paint green_32: -8924580632929605903
+      paint green_33: -3721700821071360426
+      paint green_34: -8793454523755856067
+      paint green_35: 899322914101911770
+      paint green_36: -2856266350471721088
+      paint green_37: -3276217183600456119
+      paint green_38: -8805212597958219342
+      paint green_39: -7748669658514536641
+      paint green_4: 4798983587459549611
+      paint green_40: 8083237529283354043
+      paint green_41: 5535363000036371430
+      paint green_42: 7674390699054276328
+      paint green_43: -1119275309435350205
+      paint green_44: -8749974308903220453
+      paint green_45: 1808159538704997018
+      paint green_46: -2959509068577456813
+      paint green_47: -8430286338414342043
+      paint green_48: -24512485392814760
+      paint green_49: 535281659628090364
+      paint green_5: -3074091742532949248
+      paint green_50: -4924398290530795986
+      paint green_51: -3315021045627251260
+      paint green_52: -3440596967186493472
+      paint green_53: 1802827646670082954
+      paint green_54: -4353031467566391425
+      paint green_55: 3821229174989907097
+      paint green_56: 2112022098253367495
+      paint green_57: -4592827232641870678
+      paint green_58: -4485767802100548634
+      paint green_59: -7825588679280698188
+      paint green_6: -6261595770802529887
+      paint green_60: -7874056606041241216
+      paint green_61: -6121236196955711765
+      paint green_62: -8198743772366401862
+      paint green_63: 1723573142522954726
+      paint green_64: -1333516219712806772
+      paint green_65: -8594325912061963557
+      paint green_66: 7594365301377216006
+      paint green_67: -6236774432998632470
+      paint green_68: 5980629897399568604
+      paint green_69: -3620971958693568226
+      paint green_7: 3166440262394847450
+      paint green_70: 719675560084346238
+      paint green_71: -711388394130029080
+      paint green_72: -7088452710872793175
+      paint green_73: -5393876089345016419
+      paint green_74: -2722567824512373449
+      paint green_75: -8913052685264770394
+      paint green_76: -2677995120392356226
+      paint green_77: 1292264982996876011
+      paint green_78: -6164391936852945232
+      paint green_79: 2329920392640239231
+      paint green_8: -4957965244688889362
+      paint green_80: -8048194228375833885
+      paint green_81: 4030582483094632323
+      paint green_82: 1555239241980022022
+      paint green_83: -5588562253784752377
+      paint green_84: -8633603086651715576
+      paint green_85: 1002377191857220714
+      paint green_86: 6200301822664706805
+      paint green_87: 2545903824571167733
+      paint green_88: 7743625504763169667
+      paint green_89: 6940249524367131817
+      paint green_9: 847982349312247910
+      paint green_90: 3724379911264348650
+      paint green_91: 2747006423940735919
+      paint green_92: 6884672088514201115
+      paint green_93: 5516553913011749796
+      paint green_94: 3825074571483259963
+      paint green_95: -7254482831036599213
+      paint green_96: -1006014510726797599
+      paint green_97: 6411626952586449086
+      paint green_98: 7461164793762499565
+      paint green_99: -8435395074429520509
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

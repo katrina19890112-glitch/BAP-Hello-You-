@@ -1,9 +1,10 @@
-
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class PauseManager : MonoBehaviour
 {
     public GameObject menuPause;
+    public GameObject menuSettings;
 
     public void Pause()
     {
@@ -15,5 +16,15 @@ public class PauseManager : MonoBehaviour
     {
         menuPause.SetActive(false);
         Time.timeScale = 1f;
+    }
+
+    public void Settings()
+    {
+        menuSettings.SetActive(true);
+    }
+
+    public void LevelSelector()
+    {
+        SceneManager.LoadScene("LevelSelector");
     }
 }

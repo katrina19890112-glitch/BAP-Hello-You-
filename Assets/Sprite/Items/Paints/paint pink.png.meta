@@ -1,0 +1,2160 @@
+fileFormatVersion: 2
+guid: 676909a8c4b562848a15b3fb83c729af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8222629361203940314
+    second: paint pink_0
+  - first:
+      213: 3067437285299680875
+    second: paint pink_1
+  - first:
+      213: -7708118236457356170
+    second: paint pink_2
+  - first:
+      213: 2393754881658004338
+    second: paint pink_3
+  - first:
+      213: 4508030717875206679
+    second: paint pink_4
+  - first:
+      213: -87417556286889490
+    second: paint pink_5
+  - first:
+      213: 8044783749261167717
+    second: paint pink_6
+  - first:
+      213: 2268514720655516961
+    second: paint pink_7
+  - first:
+      213: -6250207275679938794
+    second: paint pink_8
+  - first:
+      213: 9145521568755785709
+    second: paint pink_9
+  - first:
+      213: 8513628000510815995
+    second: paint pink_10
+  - first:
+      213: 1296659753579859880
+    second: paint pink_11
+  - first:
+      213: -5239913074565034530
+    second: paint pink_12
+  - first:
+      213: -197992336705282360
+    second: paint pink_13
+  - first:
+      213: 3726408288297649548
+    second: paint pink_14
+  - first:
+      213: -4489297786353051830
+    second: paint pink_15
+  - first:
+      213: 8959723357944367311
+    second: paint pink_16
+  - first:
+      213: -5778260017426054205
+    second: paint pink_17
+  - first:
+      213: -6797288909338887354
+    second: paint pink_18
+  - first:
+      213: -4942634146406497263
+    second: paint pink_19
+  - first:
+      213: 1177623073953340456
+    second: paint pink_20
+  - first:
+      213: 3513585450901978948
+    second: paint pink_21
+  - first:
+      213: -5759399175773719136
+    second: paint pink_22
+  - first:
+      213: 7790626696107247444
+    second: paint pink_23
+  - first:
+      213: 4054504667572549632
+    second: paint pink_24
+  - first:
+      213: 7633570373920514296
+    second: paint pink_25
+  - first:
+      213: -471386751329884142
+    second: paint pink_26
+  - first:
+      213: 2405426140422808873
+    second: paint pink_27
+  - first:
+      213: -7931069417125773090
+    second: paint pink_28
+  - first:
+      213: 237662443474485833
+    second: paint pink_29
+  - first:
+      213: -3078422799564364076
+    second: paint pink_30
+  - first:
+      213: -5185679018590165120
+    second: paint pink_31
+  - first:
+      213: -2188221038953161660
+    second: paint pink_32
+  - first:
+      213: 2259033387655581644
+    second: paint pink_33
+  - first:
+      213: 7963565898854322872
+    second: paint pink_34
+  - first:
+      213: -2337806685697384822
+    second: paint pink_35
+  - first:
+      213: 5969314190678633986
+    second: paint pink_36
+  - first:
+      213: -7717272760328733102
+    second: paint pink_37
+  - first:
+      213: -8752558273411353628
+    second: paint pink_38
+  - first:
+      213: -7624669347781732299
+    second: paint pink_39
+  - first:
+      213: 8109913529218844607
+    second: paint pink_40
+  - first:
+      213: 5871425376839843918
+    second: paint pink_41
+  - first:
+      213: -6553441477008064659
+    second: paint pink_42
+  - first:
+      213: -6644323222898644642
+    second: paint pink_43
+  - first:
+      213: -7759875247962546133
+    second: paint pink_44
+  - first:
+      213: -4858424245731553748
+    second: paint pink_45
+  - first:
+      213: 5686843518193411480
+    second: paint pink_46
+  - first:
+      213: -544237374914951954
+    second: paint pink_47
+  - first:
+      213: 4490848984443726215
+    second: paint pink_48
+  - first:
+      213: 9106063808307499140
+    second: paint pink_49
+  - first:
+      213: 4642579839768823196
+    second: paint pink_50
+  - first:
+      213: 1137871507151602546
+    second: paint pink_51
+  - first:
+      213: -6637049724667956079
+    second: paint pink_52
+  - first:
+      213: 9168205555357082301
+    second: paint pink_53
+  - first:
+      213: 2153945451584342963
+    second: paint pink_54
+  - first:
+      213: -3983443392103378463
+    second: paint pink_55
+  - first:
+      213: -5496672785615250960
+    second: paint pink_56
+  - first:
+      213: -5030014074981177318
+    second: paint pink_57
+  - first:
+      213: 3197059102616289416
+    second: paint pink_58
+  - first:
+      213: -2835925057026043076
+    second: paint pink_59
+  - first:
+      213: -8440499647127945008
+    second: paint pink_60
+  - first:
+      213: -8556301379237497511
+    second: paint pink_61
+  - first:
+      213: 384381899371380569
+    second: paint pink_62
+  - first:
+      213: 3692163140773489596
+    second: paint pink_63
+  - first:
+      213: 1494549407670782530
+    second: paint pink_64
+  - first:
+      213: -3352744435783009058
+    second: paint pink_65
+  - first:
+      213: -6577670669472108430
+    second: paint pink_66
+  - first:
+      213: -7345479748827924865
+    second: paint pink_67
+  - first:
+      213: 793295147144280122
+    second: paint pink_68
+  - first:
+      213: -1094899215676409314
+    second: paint pink_69
+  - first:
+      213: 3397056032658830108
+    second: paint pink_70
+  - first:
+      213: -2390689322954120564
+    second: paint pink_71
+  - first:
+      213: 2395769236435956807
+    second: paint pink_72
+  - first:
+      213: 3229751119410722135
+    second: paint pink_73
+  - first:
+      213: 2899555889257813247
+    second: paint pink_74
+  - first:
+      213: 2354034087373758909
+    second: paint pink_75
+  - first:
+      213: -8088747327602911083
+    second: paint pink_76
+  - first:
+      213: -2621947941379066214
+    second: paint pink_77
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: paint pink_0
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 421
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb0242b6d5ac1270800000000000000
+      internalID: 8222629361203940314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_1
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 407
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b66731185f9b19a20800000000000000
+      internalID: 3067437285299680875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_2
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 393
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674bf35ad43470590800000000000000
+      internalID: -7708118236457356170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_3
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 387
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2732598d163583120800000000000000
+      internalID: 2393754881658004338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_4
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 383
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a3087ad0ebf8e30800000000000000
+      internalID: 4508030717875206679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_5
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 381
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1236a123e69cef0800000000000000
+      internalID: -87417556286889490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_6
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 364
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56c0c856230d4af60800000000000000
+      internalID: 8044783749261167717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_7
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 370
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125aa6c8e126b7f10800000000000000
+      internalID: 2268514720655516961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_8
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 360
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6170988099dc249a0800000000000000
+      internalID: -6250207275679938794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_9
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 353
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def9c57696b6bee70800000000000000
+      internalID: 9145521568755785709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_10
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 335
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe24403f8b762670800000000000000
+      internalID: 8513628000510815995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_11
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 341
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af4ca60d29aef110800000000000000
+      internalID: 1296659753579859880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_12
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 331
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd40a822d61847b0800000000000000
+      internalID: -5239913074565034530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_13
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 343
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce9e6ec407904df0800000000000000
+      internalID: -197992336705282360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 318
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c858d08489cd6b330800000000000000
+      internalID: 3726408288297649548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_15
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 322
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a479a79d27fc2b1c0800000000000000
+      internalID: -4489297786353051830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_16
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 308
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc84b046ce4575c70800000000000000
+      internalID: 8959723357944367311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_17
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 318
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c34a71f02f7fcfa0800000000000000
+      internalID: -5778260017426054205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_18
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 302
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b372320cd2ba1a0800000000000000
+      internalID: -6797288909338887354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_19
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 300
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11489b85e6c386bb0800000000000000
+      internalID: -4942634146406497263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_20
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 167
+        width: 154
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82cda4a42f1c75010800000000000000
+      internalID: 1177623073953340456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_21
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 307
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f3ef01a53c2c030800000000000000
+      internalID: 3513585450901978948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_22
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 309
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a57458d6f08210b0800000000000000
+      internalID: -5759399175773719136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_23
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 307
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 457c52f14bddd1c60800000000000000
+      internalID: 7790626696107247444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_24
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 263
+        width: 60
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00833d2738e744830800000000000000
+      internalID: 4054504667572549632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_25
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 309
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f06a798fc3efe960800000000000000
+      internalID: 7633570373920514296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_26
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 291
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21828274f3c4579f0800000000000000
+      internalID: -471386751329884142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_27
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 293
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9252759845ac16120800000000000000
+      internalID: 2405426140422808873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_28
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 289
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0014fb26e2fe190800000000000000
+      internalID: -7931069417125773090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_29
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 282
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9428fbfabb85c4300800000000000000
+      internalID: 237662443474485833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_30
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 242
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6a08326ce3745d0800000000000000
+      internalID: -3078422799564364076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_31
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 264
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087acb15864c808b0800000000000000
+      internalID: -5185679018590165120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_32
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 247
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c192b0f80e1a1e0800000000000000
+      internalID: -2188221038953161660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_33
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 247
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf45fea5e2b95f10800000000000000
+      internalID: 2259033387655581644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_34
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 229
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b250a20ef4448e60800000000000000
+      internalID: 7963565898854322872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_35
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 229
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e5971a4317e8fd0800000000000000
+      internalID: -2337806685697384822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_36
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 217
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20e291031a347d250800000000000000
+      internalID: 5969314190678633986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_37
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 231
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25ebec5ff4db6e490800000000000000
+      internalID: -7717272760328733102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_38
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 205
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3f8659f9aa88680800000000000000
+      internalID: -8752558273411353628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_39
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 209
+        width: 23
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53819ab10abbf2690800000000000000
+      internalID: -7624669347781732299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_40
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 216
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7493cf2633c8070800000000000000
+      internalID: 8109913529218844607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_41
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 212
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40c0c7a54e7b7150800000000000000
+      internalID: 5871425376839843918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_42
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 211
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f7f92c2bf7d05a0800000000000000
+      internalID: -6553441477008064659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_43
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 191
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e596f3e5b3f9ac3a0800000000000000
+      internalID: -6644323222898644642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_44
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 201
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20a8d753926f4490800000000000000
+      internalID: -7759875247962546133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_45
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 191
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e8609b3e8639cb0800000000000000
+      internalID: -4858424245731553748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_46
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 197
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 895a623bc0abbee40800000000000000
+      internalID: 5686843518193411480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_47
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 187
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee404b2bdfa7278f0800000000000000
+      internalID: -544237374914951954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_48
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 189
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78921b99b53b25e30800000000000000
+      internalID: 4490848984443726215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_49
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 167
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4809534a9cc3f5e70800000000000000
+      internalID: 9106063808307499140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_50
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 154
+        width: 10
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c958fce44c1cd6040800000000000000
+      internalID: 4642579839768823196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_51
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 176
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2734fc76b188acf00800000000000000
+      internalID: 1137871507151602546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_52
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 161
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194ff84a07674e3a0800000000000000
+      internalID: -6637049724667956079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_53
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 156
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db262da90620c3f70800000000000000
+      internalID: 9168205555357082301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_54
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 147
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbc043e9f954ed10800000000000000
+      internalID: 2153945451584342963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_55
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 148
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e11dce0757f7b8c0800000000000000
+      internalID: -3983443392103378463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_56
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 146
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f998de5935e7b3b0800000000000000
+      internalID: -5496672785615250960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_57
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 149
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a18288559dcc13ab0800000000000000
+      internalID: -5030014074981177318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_58
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 139
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8808f59a05c3e5c20800000000000000
+      internalID: 3197059102616289416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_59
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 153
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c33555e9f25c4a8d0800000000000000
+      internalID: -2835925057026043076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_60
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 142
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d001266a425dda80800000000000000
+      internalID: -8440499647127945008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_61
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 132
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9553d539a39e14980800000000000000
+      internalID: -8556301379237497511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_62
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 118
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95ffe1a0d49955500800000000000000
+      internalID: 384381899371380569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_63
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 126
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb289a80d23d3330800000000000000
+      internalID: 3692163140773489596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_64
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 117
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24acc7f84c4bdb410800000000000000
+      internalID: 1494549407670782530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_65
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 117
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc7c7203b8a871d0800000000000000
+      internalID: -3352744435783009058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_66
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 130
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270fb98406b67b4a0800000000000000
+      internalID: -6577670669472108430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_67
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 121
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f763942261d9f0a90800000000000000
+      internalID: -7345479748827924865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_68
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 116
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a387397bbb9520b00800000000000000
+      internalID: 793295147144280122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_69
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 106
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1af0c0e6f22ec0f0800000000000000
+      internalID: -1094899215676409314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_70
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 70
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c133abc9674c42f20800000000000000
+      internalID: 3397056032658830108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_71
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 91
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8220092ab092ded0800000000000000
+      internalID: -2390689322954120564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_72
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 81
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744f29d5d6b7f3120800000000000000
+      internalID: 2395769236435956807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_73
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 65
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7557569f78162dc20800000000000000
+      internalID: 3229751119410722135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_74
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 58
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff49a9108ba4d3820800000000000000
+      internalID: 2899555889257813247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_75
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 65
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db1e21fb7853ba020800000000000000
+      internalID: 2354034087373758909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_76
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 41
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598965c592ffebf80800000000000000
+      internalID: -8088747327602911083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: paint pink_77
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 29
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96b88e2d38fc9bd0800000000000000
+      internalID: -2621947941379066214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      paint pink_0: 8222629361203940314
+      paint pink_1: 3067437285299680875
+      paint pink_10: 8513628000510815995
+      paint pink_11: 1296659753579859880
+      paint pink_12: -5239913074565034530
+      paint pink_13: -197992336705282360
+      paint pink_14: 3726408288297649548
+      paint pink_15: -4489297786353051830
+      paint pink_16: 8959723357944367311
+      paint pink_17: -5778260017426054205
+      paint pink_18: -6797288909338887354
+      paint pink_19: -4942634146406497263
+      paint pink_2: -7708118236457356170
+      paint pink_20: 1177623073953340456
+      paint pink_21: 3513585450901978948
+      paint pink_22: -5759399175773719136
+      paint pink_23: 7790626696107247444
+      paint pink_24: 4054504667572549632
+      paint pink_25: 7633570373920514296
+      paint pink_26: -471386751329884142
+      paint pink_27: 2405426140422808873
+      paint pink_28: -7931069417125773090
+      paint pink_29: 237662443474485833
+      paint pink_3: 2393754881658004338
+      paint pink_30: -3078422799564364076
+      paint pink_31: -5185679018590165120
+      paint pink_32: -2188221038953161660
+      paint pink_33: 2259033387655581644
+      paint pink_34: 7963565898854322872
+      paint pink_35: -2337806685697384822
+      paint pink_36: 5969314190678633986
+      paint pink_37: -7717272760328733102
+      paint pink_38: -8752558273411353628
+      paint pink_39: -7624669347781732299
+      paint pink_4: 4508030717875206679
+      paint pink_40: 8109913529218844607
+      paint pink_41: 5871425376839843918
+      paint pink_42: -6553441477008064659
+      paint pink_43: -6644323222898644642
+      paint pink_44: -7759875247962546133
+      paint pink_45: -4858424245731553748
+      paint pink_46: 5686843518193411480
+      paint pink_47: -544237374914951954
+      paint pink_48: 4490848984443726215
+      paint pink_49: 9106063808307499140
+      paint pink_5: -87417556286889490
+      paint pink_50: 4642579839768823196
+      paint pink_51: 1137871507151602546
+      paint pink_52: -6637049724667956079
+      paint pink_53: 9168205555357082301
+      paint pink_54: 2153945451584342963
+      paint pink_55: -3983443392103378463
+      paint pink_56: -5496672785615250960
+      paint pink_57: -5030014074981177318
+      paint pink_58: 3197059102616289416
+      paint pink_59: -2835925057026043076
+      paint pink_6: 8044783749261167717
+      paint pink_60: -8440499647127945008
+      paint pink_61: -8556301379237497511
+      paint pink_62: 384381899371380569
+      paint pink_63: 3692163140773489596
+      paint pink_64: 1494549407670782530
+      paint pink_65: -3352744435783009058
+      paint pink_66: -6577670669472108430
+      paint pink_67: -7345479748827924865
+      paint pink_68: 793295147144280122
+      paint pink_69: -1094899215676409314
+      paint pink_7: 2268514720655516961
+      paint pink_70: 3397056032658830108
+      paint pink_71: -2390689322954120564
+      paint pink_72: 2395769236435956807
+      paint pink_73: 3229751119410722135
+      paint pink_74: 2899555889257813247
+      paint pink_75: 2354034087373758909
+      paint pink_76: -8088747327602911083
+      paint pink_77: -2621947941379066214
+      paint pink_8: -6250207275679938794
+      paint pink_9: 9145521568755785709
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
