@@ -5,6 +5,7 @@ public class MenuManager : MonoBehaviour
 {
     public GameObject menuCredits;
     public GameObject menuSettings;
+    public GameObject menuSecurity;
 
     public void Settings()
     {
@@ -31,10 +32,20 @@ public class MenuManager : MonoBehaviour
         SceneManager.LoadScene("LevelSelector");
     }
 
-    public void LevelSelectorNewGame()
+    public void ResetPlayerData()
     {
         PlayerPrefs.DeleteAll();
-        SceneManager.LoadScene("LevelSelector");
+        menuSecurity.SetActive(false);
+    }
+
+    public void Security()
+    {
+        menuSecurity.SetActive(true);
+    }
+
+    public void SecurityNo()
+    {
+        menuSecurity.SetActive(false);
     }
 
     public void LevelSelectorMenu()

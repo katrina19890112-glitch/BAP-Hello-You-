@@ -12,6 +12,7 @@ public class levelManager : MonoBehaviour
     public bool finishLevel = false;
     public Level currentLevel;
     public AudioClip winSFX;
+    public int NumberHappy = 0;
     
 
     [Header ("In Level Selector variable")]
@@ -38,9 +39,18 @@ public class levelManager : MonoBehaviour
     {
         if(DayFinish && !finishLevel)
         {
-            SoundFXManager.instance.PlaySoundFx(winSFX, transform, 1f);
+            //SoundFXManager.instance.PlaySoundFx(winSFX, transform, 1f);
             finishLevel = true;
             Invoke("ActionRetardee", 3f);
+        }
+    }
+
+    public void ClientHappy()
+    {
+        NumberHappy++;
+        if(NumberHappy > 3)
+        {
+            NumberHappy--;
         }
     }
 
@@ -51,7 +61,12 @@ public class levelManager : MonoBehaviour
         {
         levelsList[levelsList.IndexOf(currentLevel) + 1].isUnlocked = true;
         }
-        DayFinish = true;
+        if(NumberHappy == 3)
+        {
+            levelsList[levelsList.IndexOf(currentLevel)].isGold = true;
+        }
+        NumberHappy = 0;
+        DayFinish = false;
         finishLevel = false;
         SceneManager.LoadScene("LevelSelector");
     }
