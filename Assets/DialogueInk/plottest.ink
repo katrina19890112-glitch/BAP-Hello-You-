@@ -2,7 +2,7 @@ VAR comfortP1 = 0
 EXTERNAL BonneRep()
 EXTERNAL MauvaiseRep()
 
-Phrase1-mon cv pnj1 pour test plus longue et longue et longue et longue
+Phrase1-mon cv pnj1 pour test plus longue et longue et longue et longue  #CV
 Phrase2 pour test plus longue et longue et longue et longue #CHAR:A:Happy 
 Phrase3 pour test plus longue et longue et longue et longue
 Phrase4-question1 #CHAR:A:Happy 

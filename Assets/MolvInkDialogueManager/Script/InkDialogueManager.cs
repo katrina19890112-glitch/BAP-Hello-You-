@@ -33,6 +33,7 @@ public class InkDialogueManager : MonoBehaviour
     private Transform characterBox;
     private Transform LogBox;
     private Transform LogText;
+    private Transform cvPanel;
     private List<Transform> characterImages=new List<Transform>();
     private List<string> charactersPos=new List<string>();
     [SerializeField]
@@ -76,6 +77,7 @@ public class InkDialogueManager : MonoBehaviour
         characterBox = canvas.Find("Character Box");
         LogBox = canvas.Find("Log Box");
         LogText=LogBox.Find("Viewport/Content/Text");
+        cvPanel = canvas.Find("CV Panel");
         
         if (!Directory.Exists(savePath))
         {
@@ -156,26 +158,30 @@ public class InkDialogueManager : MonoBehaviour
     public void PrintContent(string content, List<string> tags)
     {
         /*Important rules
-         * 1. #CHAR:A:Happy 
-         * character A sprite happy
-         * Show Character A happy image
-         * 2.#POS:0
-         * 0-left,1-centre,2-right
-         */
+        * 1. #CHAR:A:Happy 
+        * character A sprite happy
+        * Show Character A happy image
+        * 2. #POS:0
+        * 0-left,1-centre,2-right
+        */
+
         string[] tagSplit;
         Sprite characterImage = null;
         string characterName = "";
         int characterPos = 1;
         currentLineText = content;
+
+        //separate the tags and get the character name and expression
         for (int i = 0; i < tags.Count; i++)
         {
             if (!tags[i].Contains(":"))
             {
                 continue;
             }
-
+            
             tagSplit = tags[i].Trim().Split(":");
-            //Character tag
+            
+            //if it is Character tag
             if (tagSplit[0] == "CHAR")
             {
                 characterName = tagSplit[1];
@@ -195,10 +201,12 @@ public class InkDialogueManager : MonoBehaviour
                     }
                 }
             }
+            //if it is Position tag
             else if (tagSplit[0] == "POS")
             {
                 characterPos = Int32.Parse(tagSplit[1]);
             }
+
         }
 
         if (characterImage != null)
