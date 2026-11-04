@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -80,7 +81,14 @@ public class levelManager : MonoBehaviour
         }
         DayFinish = false;
         finishLevel = false;
-        SceneManager.LoadScene("LevelSelector");
+        StartCoroutine(changement());
         NumberHappy = 0;
+    }
+
+    IEnumerator changement()
+    {
+        SceneManager.LoadScene("ScenePostLevel");
+        yield return new WaitForSeconds(2);
+        SceneManager.LoadScene("LevelSelector");
     }
 }
