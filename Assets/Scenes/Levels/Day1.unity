@@ -362,6 +362,11 @@ Transform:
   - {fileID: 879244708}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!95 &817585792 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 6176287391899733564, guid: 0323fe4b16a27744aa57e54a736e2a20, type: 3}
+  m_PrefabInstance: {fileID: 265608616}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &873112354 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 168206419951511963, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
@@ -419,7 +424,21 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PauseManager
   menuPause: {fileID: 265608617}
   menuSettings: {fileID: 1281479739}
-  animators: []
+  animators:
+  - {fileID: 817585792}
+  - {fileID: 1363248248}
+  - {fileID: 934821272}
+  - {fileID: 941703865}
+--- !u!95 &934821272 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 4215238141313163589, guid: 0323fe4b16a27744aa57e54a736e2a20, type: 3}
+  m_PrefabInstance: {fileID: 265608616}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &941703865 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 7070609195618422577, guid: 0323fe4b16a27744aa57e54a736e2a20, type: 3}
+  m_PrefabInstance: {fileID: 265608616}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1002252399 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7596994687431024907, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
@@ -791,6 +810,11 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!95 &1363248248 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 61314280804810590, guid: 0323fe4b16a27744aa57e54a736e2a20, type: 3}
+  m_PrefabInstance: {fileID: 265608616}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1600610154 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6112922836286052191, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}

@@ -367,7 +367,7 @@ public class InkDialogueManager : MonoBehaviour
             {
                 if (isFind)
                 {
-                    Debug.Log("BUG£ºCan't have duplicate choices¡ª¡ª" + ChoiceText);
+                    Debug.Log("BUGï¿½ï¿½Can't have duplicate choicesï¿½ï¿½ï¿½ï¿½" + ChoiceText);
                     break;
 
                 }
@@ -378,7 +378,7 @@ public class InkDialogueManager : MonoBehaviour
 
         if (!isFind)
         {
-            Debug.Log("Warning£ºChoice does not exist¡ª¡ª" + ChoiceText);
+            Debug.Log("Warningï¿½ï¿½Choice does not existï¿½ï¿½ï¿½ï¿½" + ChoiceText);
         }
         else
         {
