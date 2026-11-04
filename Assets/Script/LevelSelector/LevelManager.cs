@@ -85,6 +85,8 @@ public class levelManager : MonoBehaviour
         NumberHappy = 0;
     }
 
+
+
     IEnumerator changement()
     {
         SceneManager.LoadScene("ScenePostLevel");

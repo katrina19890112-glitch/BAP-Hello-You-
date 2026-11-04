@@ -760,6 +760,42 @@ PrefabInstance:
       propertyPath: m_text
       value: Jour 4
       objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontSizeMax
+      value: 72
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontSizeMin
+      value: 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_isOrthographic
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_TextWrappingMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
+      value: 1801810542
+      objectReference: {fileID: 0}
     - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -951,6 +987,42 @@ PrefabInstance:
     - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_text
       value: Jour 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontSizeMax
+      value: 72
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontSizeMin
+      value: 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_isOrthographic
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_TextWrappingMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
+      value: 1801810542
       objectReference: {fileID: 0}
     - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -1438,6 +1510,42 @@ PrefabInstance:
     - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_text
       value: Jour 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontSizeMax
+      value: 72
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontSizeMin
+      value: 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_isOrthographic
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_TextWrappingMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
+      value: 1801810542
       objectReference: {fileID: 0}
     - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -2114,6 +2222,42 @@ PrefabInstance:
       propertyPath: m_text
       value: Jour 3
       objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontSizeMax
+      value: 72
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontSizeMin
+      value: 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_isOrthographic
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_TextWrappingMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
+      value: 1801810542
+      objectReference: {fileID: 0}
     - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -2456,14 +2600,82 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2139064943}
     m_Modifications:
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontSize
+      value: 36
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontSizeMax
+      value: 72
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_fontSizeMin
+      value: 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_isOrthographic
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_TextWrappingMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_TextStyleHashCode
+      value: -1183493901
+      objectReference: {fileID: 0}
+    - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: 'm_ActiveFontFeatures.Array.data[0]'
+      value: 1801810542
+      objectReference: {fileID: 0}
+    - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_TargetGraphic
+      value: 
+      objectReference: {fileID: 9065427793746780117}
     - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_Colors.m_DisabledColor.a
       value: 0.5921569
       objectReference: {fileID: 0}
     - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 73922548}
+    - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OnSelectLevel
+      objectReference: {fileID: 0}
+    - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Buttons, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 4364447044754534807, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_Color.a
       value: 0.39215687
@@ -2572,6 +2784,17 @@ PrefabInstance:
       addedObject: {fileID: 614899046}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+--- !u!114 &9065427793746780117 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 700334525486165566, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+  m_PrefabInstance: {fileID: 9065427793746780116}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

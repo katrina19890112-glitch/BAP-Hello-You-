@@ -34,6 +34,13 @@ public class PauseManager : MonoBehaviour
         Time.timeScale = 1f;
     }
 
+
+    public void ClosePauseMenu()
+    {
+        menuPause.SetActive(false);
+        menuSettings.SetActive(false);
+        Time.timeScale = 1f;
+    }
     public void Settings()
     {
         menuSettings.SetActive(true);

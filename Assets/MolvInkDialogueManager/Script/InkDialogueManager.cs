@@ -35,6 +35,7 @@ public class InkDialogueManager : MonoBehaviour
     private Transform LogText;
     private Transform cvPanel;
     private Transform jaugePanel;
+    private Transform pausePanel;
     private List<Transform> characterImages=new List<Transform>();
     private List<string> charactersPos=new List<string>();
     [SerializeField]
@@ -80,6 +81,7 @@ public class InkDialogueManager : MonoBehaviour
         LogText=LogBox.Find("Viewport/Content/Text");
         cvPanel = canvas.Find("CV Panel");
         jaugePanel = canvas.Find("Jauge");
+        pausePanel = canvas.Find("Pause");
 
         if (!Directory.Exists(savePath))
         {
@@ -189,6 +191,7 @@ public class InkDialogueManager : MonoBehaviour
                 cvPanel.gameObject.SetActive(true);
                 dialogueBox.gameObject.SetActive(false);
                 jaugePanel.gameObject.SetActive(false);
+                pausePanel.gameObject.SetActive(false);
 
                 //display the cv text of this line in the cv panel
                 cvPanel.Find("Text").GetComponent<TMP_Text>().text = content;
@@ -201,6 +204,7 @@ public class InkDialogueManager : MonoBehaviour
                 cvPanel.gameObject.SetActive(false);
                 dialogueBox.gameObject.SetActive(true);
                 jaugePanel.gameObject.SetActive(true);
+                pausePanel.gameObject.SetActive(true);
                 jaugeListener.StartListening(story);
                 //if it is Character tag
                 if (tagSplit[0] == "CHAR")
