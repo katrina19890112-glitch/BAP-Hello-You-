@@ -12,6 +12,7 @@ public class SoundFXManager : MonoBehaviour
         if(instance != null)
         {
             Destroy(gameObject);
+            Destroy(SoundFXObject);
             return;
         }
         instance = this;

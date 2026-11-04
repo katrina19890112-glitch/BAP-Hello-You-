@@ -40,7 +40,7 @@ public class levelManager : MonoBehaviour
     {
         if(DayFinish && !finishLevel)
         {
-            //SoundFXManager.instance.PlaySoundFx(winSFX, transform, 1f);
+            SoundFXManager.instance.PlaySoundFx(winSFX, transform, 1f);
             finishLevel = true;
             Invoke("ActionRetardee", 3f);
         }

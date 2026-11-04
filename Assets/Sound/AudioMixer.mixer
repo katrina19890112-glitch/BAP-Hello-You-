@@ -62,6 +62,7 @@ AudioMixerGroupController:
   m_AudioMixer: {fileID: 24100000}
   m_GroupID: 45d5dc2d27cf99946a5831d19b799d57
   m_Children:
+  - {fileID: 524843536579487931}
   - {fileID: 3252146959301656801}
   m_Volume: 3e616b6e9d92093478cfbff8b46f9b6d
   m_Pitch: 9d4ec086037a68a49ac230744f4c45ce
@@ -125,8 +126,7 @@ AudioMixerGroupController:
   m_Name: SFX
   m_AudioMixer: {fileID: 24100000}
   m_GroupID: ad1ad1df72a000149998f2b0621c99f9
-  m_Children:
-  - {fileID: 524843536579487931}
+  m_Children: []
   m_Volume: 3a4b81174b928f74b9d3a25b546c1d60
   m_Pitch: e88ecd5f1f7138549bc8db4f6c3522ba
   m_Send: 00000000000000000000000000000000

@@ -49,6 +49,11 @@ public class PauseManager : MonoBehaviour
         SceneManager.LoadScene("LevelSelector");
     }
 
+    public void BackToHome()
+    {
+        SceneManager.LoadScene("Menu");
+    }
+
     public void SaveDate()
     {
         
