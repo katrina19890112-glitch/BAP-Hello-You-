@@ -780,10 +780,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 340313127}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 625.35, y: -803.5}
+  m_SizeDelta: {x: 304.1, y: 241.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!225 &233755548
 CanvasGroup:
@@ -1188,7 +1188,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: -36, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: -302.60004, y: -1074.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &340313128
 MonoBehaviour:
@@ -1557,10 +1557,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 340313127}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 152.05, y: -120.7}
+  m_SizeDelta: {x: 304.1, y: 241.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &397844520
 MonoBehaviour:
@@ -1809,10 +1809,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 340313127}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 625.35, y: -120.7}
+  m_SizeDelta: {x: 304.1, y: 241.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!225 &445115651
 CanvasGroup:
@@ -2151,7 +2151,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &661226398
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3264,10 +3264,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 340313127}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 152.05, y: -803.5}
+  m_SizeDelta: {x: 304.1, y: 241.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &970839676
 MonoBehaviour:
@@ -4022,10 +4022,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 340313127}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 152.05, y: -462.09998}
+  m_SizeDelta: {x: 304.1, y: 241.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1166882119
 MonoBehaviour:
@@ -4752,10 +4752,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 340313127}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 152.05, y: -1144.8999}
+  m_SizeDelta: {x: 304.1, y: 241.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1450589951
 MonoBehaviour:
@@ -5233,10 +5233,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 340313127}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 625.35, y: -462.09998}
+  m_SizeDelta: {x: 304.1, y: 241.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!225 &1714694755
 CanvasGroup:
@@ -5458,10 +5458,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 340313127}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 625.35, y: -1144.8999}
+  m_SizeDelta: {x: 304.1, y: 241.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!225 &1723481098
 CanvasGroup:
