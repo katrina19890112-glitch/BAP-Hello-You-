@@ -5,7 +5,6 @@ using Ink.Runtime;
 
 public class JaugeManager : MonoBehaviour
 {
-    // La valeur de chaque état correspond au score de la jauge
     private enum States
     {
         Lose = -3,

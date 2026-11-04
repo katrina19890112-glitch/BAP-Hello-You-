@@ -3,13 +3,29 @@ using UnityEngine.SceneManagement;
 
 public class PauseManager : MonoBehaviour
 {
+    [Header("UI")]
     public GameObject menuPause;
     public GameObject menuSettings;
+
+    [Header("Animations")]
+    public Animator[] animators; 
+
+    private void Start()
+    {
+        foreach (Animator anim in animators)
+        {
+            if (anim != null)
+            {
+                anim.updateMode = AnimatorUpdateMode.UnscaledTime;
+            }
+        }
+    }
 
     public void Pause()
     {
         menuPause.SetActive(true);
         Time.timeScale = 0f;
+        SetAnimations();
     }
 
     public void Reprendre()
@@ -31,5 +47,21 @@ public class PauseManager : MonoBehaviour
     public void LevelSelector()
     {
         SceneManager.LoadScene("LevelSelector");
+    }
+
+    public void SaveDate()
+    {
+        
+    }
+
+    public void SetAnimations()
+    {
+        foreach (Animator anim in animators)
+        {
+            if (anim != null)
+            {
+                anim.SetTrigger("PausCond");
+            }
+        }
     }
 }

@@ -32,7 +32,7 @@ AnimatorController:
   serializedVersion: 6
   m_AnimatorParameters:
   - m_Name: PausCond
-    m_Type: 4
+    m_Type: 9
     m_DefaultFloat: 0
     m_DefaultInt: 0
     m_DefaultBool: 0
@@ -91,7 +91,7 @@ AnimatorStateMachine:
     m_Position: {x: 370, y: 20, z: 0}
   - serializedVersion: 1
     m_State: {fileID: 1515195650507703864}
-    m_Position: {x: 370, y: 110, z: 0}
+    m_Position: {x: 360, y: 110, z: 0}
   m_ChildStateMachines: []
   m_AnyStateTransitions:
   - {fileID: 3243541992339487252}
