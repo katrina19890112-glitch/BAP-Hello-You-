@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.UI; // Obligatoire pour manipuler les composants Image
+using UnityEngine.UI;
+using TMPro;
 
 public class LevelCards : MonoBehaviour
 {
@@ -17,17 +18,34 @@ public class LevelCards : MonoBehaviour
 
     private void CheckLevel()
     {
+        if (levelManager.instance == null)
+        {
+            Debug.LogError("LevelManager.instance est manquant dans la scène !");
+            return;
+        }
+
         for (int i = 0; i < cards.Count; i++)
         {
             if (i >= levelManager.instance.levelsList.Count) break;
 
-            if (levelManager.instance.levelsList[i].isUnlocked)
+            var currentLevel = levelManager.instance.levelsList[i];
+
+            if (currentLevel.isUnlocked)
             {
-                cards[i].GetComponent<CanvasGroup>().interactable = true;
+                if (cards[i].TryGetComponent<CanvasGroup>(out CanvasGroup canvasGroup))
+                {
+                    canvasGroup.interactable = true;
+                }
                 
                 cards[i].transform.GetChild(1).gameObject.SetActive(false); 
-                
-                if (levelManager.instance.levelsList[i].isGold)
+
+                TMP_Text m_TextComponent = cards[i].transform.GetChild(3).GetComponent<TMP_Text>();
+
+                if (m_TextComponent != null)
+                {
+                    m_TextComponent.text = $"{currentLevel.ClientHappy}/3";
+                }
+                if (currentLevel.isGold)
                 {
                     Image cardImage = cards[i].transform.GetChild(0).GetComponent<Image>();
                     if (cardImage != null)
@@ -36,10 +54,10 @@ public class LevelCards : MonoBehaviour
                     }
                 }
             }
-            
-            if (levelManager.instance.levelsList[i].isCompleted)
+            if (currentLevel.isCompleted)
             {
-                cards[i].transform.GetChild(cards[i].transform.childCount - 1).gameObject.SetActive(true);
+                int lastChildIndex = cards[i].transform.childCount - 1;
+                cards[i].transform.GetChild(lastChildIndex).gameObject.SetActive(true);
             }
         }
     }

@@ -64,10 +64,23 @@ public class levelManager : MonoBehaviour
         if(NumberHappy == 3)
         {
             levelsList[levelsList.IndexOf(currentLevel)].isGold = true;
+            levelsList[levelsList.IndexOf(currentLevel)].ClientHappy = 3;
         }
-        NumberHappy = 0;
+        else if(NumberHappy == 2)
+        {
+            levelsList[levelsList.IndexOf(currentLevel)].ClientHappy = 2;
+        }
+        else if(NumberHappy == 1)
+        {
+            levelsList[levelsList.IndexOf(currentLevel)].ClientHappy = 1;
+        }
+        else if(NumberHappy == 0)
+        {
+            levelsList[levelsList.IndexOf(currentLevel)].ClientHappy = 0;
+        }
         DayFinish = false;
         finishLevel = false;
         SceneManager.LoadScene("LevelSelector");
+        NumberHappy = 0;
     }
 }

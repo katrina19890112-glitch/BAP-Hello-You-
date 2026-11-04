@@ -5,5 +5,6 @@ public class Level
     public bool isUnlocked;
     public bool isCompleted;
     public bool isGold;
+    public int ClientHappy;
 
 }
