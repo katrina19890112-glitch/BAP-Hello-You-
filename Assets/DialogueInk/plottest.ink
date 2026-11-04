@@ -2,9 +2,9 @@ VAR comfortP1 = 0
 EXTERNAL BonneRep()
 EXTERNAL MauvaiseRep()
 
-Phrase1-mon cv pnj1
-Phrase2 #CHAR:A:Happy 
-Phrase3 
+Phrase1-mon cv pnj1 pour test plus longue et longue et longue et longue
+Phrase2 pour test plus longue et longue et longue et longue #CHAR:A:Happy 
+Phrase3 pour test plus longue et longue et longue et longue
 Phrase4-question1 #CHAR:A:Happy 
  * 1er choix (bon)
     ~comfortP1 += 20
@@ -50,7 +50,7 @@ Phrase8-question2
 
 ===phraseGenegaleSuivant2===
 phrase generale suivant 2-1 #CHAR:A:Happy 
-phrase generale suivant 2-2 
+phrase generale suivant 2-2  
 Phrase9 #CHAR:A:Happy 
 Phrase10 
 Phrase11 #CHAR:A:Happy

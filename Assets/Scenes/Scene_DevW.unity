@@ -905,6 +905,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5197106269896452307, guid: 1c778ad5d23282d4cb34e58a26860d7c, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: OnClickDialogueArea
+      objectReference: {fileID: 0}
     - target: {fileID: 5414608187194929444, guid: 1c778ad5d23282d4cb34e58a26860d7c, type: 3}
       propertyPath: m_AnchorMax.x
       value: 1

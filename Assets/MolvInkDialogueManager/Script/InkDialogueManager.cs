@@ -35,6 +35,8 @@ public class InkDialogueManager : MonoBehaviour
     private Transform LogText;
     private List<Transform> characterImages=new List<Transform>();
     private List<string> charactersPos=new List<string>();
+    [SerializeField]
+    private float typingSpeed = 0.04f;
 
     private string savePath = Application.dataPath + "/StreamingAssets/" ;
 
@@ -55,8 +57,10 @@ public class InkDialogueManager : MonoBehaviour
         public Sprite img;
 
     }
-
     private JaugeListener jaugeListener;
+    private Coroutine displayLineCoroutine;
+    private bool canContinueToNextLine = true;
+    private string currentLineText = "";
 
 
     void Awake()
@@ -91,6 +95,16 @@ public class InkDialogueManager : MonoBehaviour
     void StartStory()
     {
         story = new Story(inkJSONAsset.text);
+        JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
+        if (jaugeManager != null)
+        {
+            story.BindExternalFunction("BonneRep", jaugeManager.BonneRep);
+            story.BindExternalFunction("MauvaiseRep", jaugeManager.MauvaiseRep);
+        }
+        else
+        {
+            Debug.LogError("JaugeManager not found in the scene, external function binding failed!");
+        }
         jaugeListener.StartListening(story);
         if (OnCreateStory != null) OnCreateStory(story);
         ContinueStory();
@@ -98,7 +112,6 @@ public class InkDialogueManager : MonoBehaviour
 
     public void ContinueStory()
     {
-        
         if (story.canContinue)
         {
             choiceBox.gameObject.SetActive(false);
@@ -108,7 +121,7 @@ public class InkDialogueManager : MonoBehaviour
             //Find the tags of this line
             List<string> tags = story.currentTags;
             // Display the text on screen!
-            PrintContent(text,tags);
+            PrintContent(text, tags);
         }
         else if ((story.currentChoices.Count > 0))
         {
@@ -150,10 +163,10 @@ public class InkDialogueManager : MonoBehaviour
          * 0-left,1-centre,2-right
          */
         string[] tagSplit;
-        Sprite characterImage=null;
-        string characterName="";
+        Sprite characterImage = null;
+        string characterName = "";
         int characterPos = 1;
-
+        currentLineText = content;
         for (int i = 0; i < tags.Count; i++)
         {
             if (!tags[i].Contains(":"))
@@ -165,13 +178,13 @@ public class InkDialogueManager : MonoBehaviour
             //Character tag
             if (tagSplit[0] == "CHAR")
             {
-                characterName= tagSplit[1];
+                characterName = tagSplit[1];
                 Debug.Log(tagSplit[2]);
-                for (int j = 0;j<allExpressions.Count;j++)
+                for (int j = 0; j < allExpressions.Count; j++)
                 {
                     if (allExpressions[j].characterName == characterName)
                     {
-                        for(int k = 0; k < allExpressions[j].expressions.Length; k++)
+                        for (int k = 0; k < allExpressions[j].expressions.Length; k++)
                         {
                             if (allExpressions[j].expressions[k].expression == tagSplit[2])
                             {
@@ -182,7 +195,8 @@ public class InkDialogueManager : MonoBehaviour
                     }
                 }
             }
-            else if (tagSplit[0] == "POS") {
+            else if (tagSplit[0] == "POS")
+            {
                 characterPos = Int32.Parse(tagSplit[1]);
             }
         }
@@ -196,7 +210,7 @@ public class InkDialogueManager : MonoBehaviour
             }
             characterImages[characterPos].gameObject.SetActive(true);
             characterImages[characterPos].GetComponent<Image>().sprite = characterImage;
-            charactersPos[characterPos]=characterName;
+            charactersPos[characterPos] = characterName;
         }
         if (characterName != "")
         {
@@ -207,12 +221,32 @@ public class InkDialogueManager : MonoBehaviour
         {
             characterNameBox.gameObject.SetActive(false);
         }
-
-        //Change text
-        dialogueBoxText.GetComponent<TMP_Text>().text = content;
-        LogText.GetComponent<TMP_Text>().text+= "<color=red>"+characterName + "</color=red>"+"    " + content+ " <br>";
+        
+            //Change text
+        if (displayLineCoroutine != null)
+        {
+            StopCoroutine(displayLineCoroutine);
+        }
+        displayLineCoroutine = StartCoroutine(DisplayLine(content)); 
+        LogText.GetComponent<TMP_Text>().text += "<color=red>" + characterName + "</color=red>" + "    " + content + " <br>";
+        
     }
-   
+
+    //display text with typing effect animation
+    private IEnumerator DisplayLine(string line)
+    {
+        //empty the dialogue text
+        dialogueBoxText.GetComponent<TMP_Text>().text ="";
+        canContinueToNextLine = false;
+        //display each letter one at a time
+        foreach (char letter in line.ToCharArray())
+        {
+            dialogueBoxText.GetComponent<TMP_Text>().text += letter;
+            yield return new WaitForSeconds(typingSpeed);
+        }
+        canContinueToNextLine = true;
+    }
+
 
     // after press choice
     void OnClickChoiceButton(Choice choice)
@@ -222,7 +256,31 @@ public class InkDialogueManager : MonoBehaviour
         ContinueStory();
     }
 
-# region  SL
+    public void OnClickDialogueArea()
+    {
+        // if there is a choice currently displayed, do not process dialogue area click
+        if (choiceBox.gameObject.activeSelf) return;
+
+        if (!canContinueToNextLine)
+        {
+            // first click: triggered while typing
+            // action: stop the typing coroutine, instantly display the entire sentence, and change the state to active "completed"
+            if (displayLineCoroutine != null)
+            {
+                StopCoroutine(displayLineCoroutine);
+            }
+            dialogueBoxText.GetComponent<TMP_Text>().text = currentLineText;
+            canContinueToNextLine = true;
+        }
+        else
+        {
+            // second click: typing has finished (whether naturally or completed by the first click)
+            // action: safely proceed to the next line
+            ContinueStory();
+        }
+    }
+
+    #region  SL
     public string SaveInk()
     {
         string savedJson = story.state.ToJson();
@@ -239,9 +297,6 @@ public class InkDialogueManager : MonoBehaviour
     {
         string json =SaveInk();
         File.WriteAllText(savePath + "01.json", json);
-
-
-
     }
     public void OnLoad()
     {
