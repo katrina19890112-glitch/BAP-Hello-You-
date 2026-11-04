@@ -2,7 +2,7 @@ VAR comfortP1 = 0
 EXTERNAL BonneRep()
 EXTERNAL MauvaiseRep()
 
-Phrase1-mon cv pnj1 pour test plus longue et longue et longue et longue  #CV
+Hello, You ! est un jeu visual novel de choix de dialogues dans lequel le joueur accueille les nouveaux voyageurs qui arrivent sur l’île de Catacoac dans un aéroport.Le gameplay repose sur un jeu de choix et de mémoire : utilisez les informations sur chaque passager pour interagir judicieusement, maintenir sa jauge de confort et le convaincre de rester.Hello, You ! cherche à avoir une ambiance complètement absurde et des situations inédites entre les personnages, dans le but de passer un bon moment sans prise de tête. #CV:
 Phrase2 pour test plus longue et longue et longue et longue #CHAR:A:Happy 
 Phrase3 pour test plus longue et longue et longue et longue
 Phrase4-question1 #CHAR:A:Happy 

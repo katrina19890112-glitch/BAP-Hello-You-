@@ -34,6 +34,7 @@ public class InkDialogueManager : MonoBehaviour
     private Transform LogBox;
     private Transform LogText;
     private Transform cvPanel;
+    private Transform jaugePanel;
     private List<Transform> characterImages=new List<Transform>();
     private List<string> charactersPos=new List<string>();
     [SerializeField]
@@ -78,7 +79,8 @@ public class InkDialogueManager : MonoBehaviour
         LogBox = canvas.Find("Log Box");
         LogText=LogBox.Find("Viewport/Content/Text");
         cvPanel = canvas.Find("CV Panel");
-        
+        jaugePanel = canvas.Find("Jauge");
+
         if (!Directory.Exists(savePath))
         {
             Directory.CreateDirectory(savePath);
@@ -180,64 +182,87 @@ public class InkDialogueManager : MonoBehaviour
             }
             
             tagSplit = tags[i].Trim().Split(":");
-            
-            //if it is Character tag
-            if (tagSplit[0] == "CHAR")
-            {
-                characterName = tagSplit[1];
-                Debug.Log(tagSplit[2]);
-                for (int j = 0; j < allExpressions.Count; j++)
-                {
-                    if (allExpressions[j].characterName == characterName)
-                    {
-                        for (int k = 0; k < allExpressions[j].expressions.Length; k++)
-                        {
-                            if (allExpressions[j].expressions[k].expression == tagSplit[2])
-                            {
-                                characterImage = allExpressions[j].expressions[k].img;
-                            }
 
+            //if the tag is named CV, then display the CV panel and inactive dialogue box and jauge panel
+            if (tagSplit[0] == "CV")
+            {
+                cvPanel.gameObject.SetActive(true);
+                dialogueBox.gameObject.SetActive(false);
+                jaugePanel.gameObject.SetActive(false);
+
+                //display the cv text of this line in the cv panel
+                cvPanel.Find("Text").GetComponent<TMP_Text>().text = content;
+
+                continue;
+            }
+
+            else
+            {
+                cvPanel.gameObject.SetActive(false);
+                dialogueBox.gameObject.SetActive(true);
+                jaugePanel.gameObject.SetActive(true);
+                jaugeListener.StartListening(story);
+                //if it is Character tag
+                if (tagSplit[0] == "CHAR")
+                {
+                    characterName = tagSplit[1];
+                    Debug.Log(tagSplit[2]);
+                    for (int j = 0; j < allExpressions.Count; j++)
+                    {
+                        if (allExpressions[j].characterName == characterName)
+                        {
+                            for (int k = 0; k < allExpressions[j].expressions.Length; k++)
+                            {
+                                if (allExpressions[j].expressions[k].expression == tagSplit[2])
+                                {
+                                    characterImage = allExpressions[j].expressions[k].img;
+                                }
+                            }
                         }
                     }
                 }
-            }
-            //if it is Position tag
-            else if (tagSplit[0] == "POS")
-            {
-                characterPos = Int32.Parse(tagSplit[1]);
+                //if it is Position tag
+                else if (tagSplit[0] == "POS")
+                {
+                    characterPos = Int32.Parse(tagSplit[1]);
+                }
+
+                //display character image in the character box, if the character image is null, then hide the character image
+                if (characterImage != null)
+                {
+                    if (charactersPos.Contains(characterName))
+                    {
+                        characterImages[charactersPos.IndexOf(characterName)].gameObject.SetActive(false);
+                        charactersPos[charactersPos.IndexOf(characterName)] = "";
+                    }
+                    characterImages[characterPos].gameObject.SetActive(true);
+                    characterImages[characterPos].GetComponent<Image>().sprite = characterImage;
+                    charactersPos[characterPos] = characterName;
+                }
+
+                //display character name in the character name box, if the character name is empty, then hide the character name box
+                if (characterName != "")
+                {
+                    characterNameBox.gameObject.SetActive(true);
+                    characterNameText.GetComponent<TMP_Text>().text = characterName;
+                }
+                else
+                {
+                    characterNameBox.gameObject.SetActive(false);
+                }
+
+                //Change text
+                if (displayLineCoroutine != null)
+                {
+                    StopCoroutine(displayLineCoroutine);
+                }
+                displayLineCoroutine = StartCoroutine(DisplayLine(content));
+                LogText.GetComponent<TMP_Text>().text += "<color=red>" + characterName + "</color=red>" + "    " + content + " <br>";
+
             }
 
         }
 
-        if (characterImage != null)
-        {
-            if (charactersPos.Contains(characterName))
-            {
-                characterImages[charactersPos.IndexOf(characterName)].gameObject.SetActive(false);
-                charactersPos[charactersPos.IndexOf(characterName)] = "";
-            }
-            characterImages[characterPos].gameObject.SetActive(true);
-            characterImages[characterPos].GetComponent<Image>().sprite = characterImage;
-            charactersPos[characterPos] = characterName;
-        }
-        if (characterName != "")
-        {
-            characterNameBox.gameObject.SetActive(true);
-            characterNameText.GetComponent<TMP_Text>().text = characterName;
-        }
-        else
-        {
-            characterNameBox.gameObject.SetActive(false);
-        }
-        
-            //Change text
-        if (displayLineCoroutine != null)
-        {
-            StopCoroutine(displayLineCoroutine);
-        }
-        displayLineCoroutine = StartCoroutine(DisplayLine(content)); 
-        LogText.GetComponent<TMP_Text>().text += "<color=red>" + characterName + "</color=red>" + "    " + content + " <br>";
-        
     }
 
     //display text with typing effect animation
