@@ -877,6 +877,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 574217186515160407, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
+      propertyPath: m_RaycastTarget
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2207021898859383223, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -887,6 +891,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4551243128630431939, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
       propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5105687662664732788, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
+      propertyPath: m_RaycastTarget
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5596214061840218037, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
@@ -943,6 +951,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8739458118270744574, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9193274645391585050, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
+      propertyPath: m_RaycastTarget
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []

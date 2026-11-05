@@ -6,21 +6,24 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/StartGame.unity
+    guid: 1fcddbf096da21847aa3870b271ea5c4
+  - enabled: 1
     path: Assets/Scenes/LevelSelector.unity
     guid: acdab9a14e0d8364d94ff0d748055497
   - enabled: 1
     path: Assets/Scenes/Levels/Day1.unity
     guid: 98ceada1dc0f90643b2b18197f8696a4
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Levels/Day2.unity
     guid: 03077f7939d43634e8afa9f8bffe1d3f
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Levels/Day3.unity
     guid: f92e7c16ec536aa46b682048602071b9
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Levels/Day4.unity
     guid: 3b7fb442e46489f4aace0cb34294531e
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/ScenePostLevel.unity
     guid: 1b6e7d89e58cbe74ca01ef4f8ebcc737
   m_configObjects:
