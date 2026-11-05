@@ -1512,7 +1512,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5200370351786816367, guid: 81546f6922ae8d9428e89ec25296f783, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -46
+      value: -50
       objectReference: {fileID: 0}
     - target: {fileID: 5200370351786816367, guid: 81546f6922ae8d9428e89ec25296f783, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2100,7 +2100,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 292217955265930969, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1477280006}
   m_SourcePrefab: {fileID: 100100000, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
 --- !u!1 &1477280000 stripped
 GameObject:
@@ -2112,6 +2115,67 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 5492945059923183124, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
   m_PrefabInstance: {fileID: 1477279999}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1477280002 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6997630580048929983, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+  m_PrefabInstance: {fileID: 1477279999}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b743370ac3e4ec2a1668f5455a8ef8a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TMP_Dropdown
+--- !u!114 &1477280003 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7911737922449520429, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+  m_PrefabInstance: {fileID: 1477279999}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
+--- !u!114 &1477280004 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3182105657677293561, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+  m_PrefabInstance: {fileID: 1477279999}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
+--- !u!114 &1477280005 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3294182951900563138, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+  m_PrefabInstance: {fileID: 1477279999}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
+--- !u!114 &1477280006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1477280000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 179733e5a0a6dbc45a1b9e4970a70a87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SettingsManager
+  Dropdown: {fileID: 1477280002}
+  audioMixer: {fileID: 24100000, guid: 516d1e5c49cbf414691910a3081c7fcb, type: 2}
+  masterVol: {fileID: 1477280005}
+  sfxVol: {fileID: 1477280003}
+  musicVol: {fileID: 1477280004}
 --- !u!1 &1537838446 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3054215998304376218, guid: 61efe4a0e0f099344a6caa24a0297377, type: 3}

@@ -329,6 +329,28 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 1188872923893643330, guid: 0323fe4b16a27744aa57e54a736e2a20, type: 3}
   m_PrefabInstance: {fileID: 265608616}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &391301825 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3294182951900563138, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+  m_PrefabInstance: {fileID: 1281479738}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
+--- !u!114 &624682514 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7911737922449520429, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+  m_PrefabInstance: {fileID: 1281479738}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &702943634
 GameObject:
   m_ObjectHideFlags: 0
@@ -429,6 +451,17 @@ MonoBehaviour:
   - {fileID: 1363248248}
   - {fileID: 934821272}
   - {fileID: 941703865}
+--- !u!114 &913707111 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 6997630580048929983, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+  m_PrefabInstance: {fileID: 1281479738}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b743370ac3e4ec2a1668f5455a8ef8a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TMP_Dropdown
 --- !u!95 &934821272 stripped
 Animator:
   m_CorrespondingSourceObject: {fileID: 4215238141313163589, guid: 0323fe4b16a27744aa57e54a736e2a20, type: 3}
@@ -585,6 +618,74 @@ PrefabInstance:
       propertyPath: m_Name
       value: SettingsScreen
       objectReference: {fileID: 0}
+    - target: {fileID: 292217955265930969, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 375944104749614220, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 375944104749614220, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2759927048136693925, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2759927048136693925, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2885903374632173166, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 353
+      objectReference: {fileID: 0}
+    - target: {fileID: 3182105657677293561, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1281479741}
+    - target: {fileID: 3182105657677293561, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ChangeMusicVol
+      objectReference: {fileID: 0}
+    - target: {fileID: 3222672130016725184, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3222672130016725184, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3294182951900563138, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1281479741}
+    - target: {fileID: 3294182951900563138, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ChangeMasterVol
+      objectReference: {fileID: 0}
+    - target: {fileID: 4610514894942809858, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4610514894942809858, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4610514894942809858, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4824767320877628803, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 153.00008
+      objectReference: {fileID: 0}
+    - target: {fileID: 4824767320877628803, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 182
+      objectReference: {fileID: 0}
     - target: {fileID: 5492945059923183124, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -673,10 +774,45 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: ClosePauseMenu
       objectReference: {fileID: 0}
+    - target: {fileID: 6265104894236216362, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6265104894236216362, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6265104894236216362, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7676261620191633751, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7676261620191633751, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7676261620191633751, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7911737922449520429, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1281479741}
+    - target: {fileID: 7911737922449520429, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: ChangeSFXVol
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 292217955265930969, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1281479741}
   m_SourcePrefab: {fileID: 100100000, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
 --- !u!1 &1281479739 stripped
 GameObject:
@@ -688,6 +824,23 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 5492945059923183124, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
   m_PrefabInstance: {fileID: 1281479738}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1281479741
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1281479739}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 179733e5a0a6dbc45a1b9e4970a70a87, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SettingsManager
+  Dropdown: {fileID: 913707111}
+  audioMixer: {fileID: 24100000, guid: 516d1e5c49cbf414691910a3081c7fcb, type: 2}
+  masterVol: {fileID: 391301825}
+  sfxVol: {fileID: 624682514}
+  musicVol: {fileID: 1796397455}
 --- !u!1001 &1300278646
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -998,6 +1151,17 @@ MonoBehaviour:
   simp: {fileID: 1002252399}
   bad: {fileID: 2005519953}
   lose: {fileID: 2005519953}
+--- !u!114 &1796397455 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3182105657677293561, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
+  m_PrefabInstance: {fileID: 1281479738}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &1950232537
 PrefabInstance:
   m_ObjectHideFlags: 0
