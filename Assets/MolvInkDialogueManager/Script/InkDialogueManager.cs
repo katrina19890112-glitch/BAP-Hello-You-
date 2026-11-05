@@ -5,7 +5,7 @@ using UnityEngine;
 using Ink.Runtime;
 using UnityEngine.UI;
 using TMPro;
-
+using Path = System.IO.Path;
 using System.IO;
 
 
@@ -61,6 +61,11 @@ public class InkDialogueManager : MonoBehaviour
         public Sprite img;
 
     }
+
+    [Header("SFX")]
+    [SerializeField] private AudioSource sfxSource;
+    [SerializeField] private AudioClip explosionClip;
+
     private JaugeListener jaugeListener;
     private Coroutine displayLineCoroutine;
     private bool canContinueToNextLine = true;
@@ -69,6 +74,7 @@ public class InkDialogueManager : MonoBehaviour
 
     void Awake()
     {
+        savePath = Path.Combine(Application.persistentDataPath, SaveFileName);
         //Find the components
         canvas = transform.Find("UI Canvas");
         dialogueBox = canvas.Find("Dialogue Box");
@@ -112,6 +118,8 @@ public class InkDialogueManager : MonoBehaviour
         {
             Debug.LogError("JaugeManager not found in the scene, external function binding failed!");
         }
+        // Bind the PlayExplosion function to the story ink file, so it can be called from the ink script
+        story.BindExternalFunction("PlayExplosion", () => PlayExplosion());
         jaugeListener.StartListening(story);
         if (OnCreateStory != null) OnCreateStory(story);
         ContinueStory();
@@ -317,6 +325,23 @@ public class InkDialogueManager : MonoBehaviour
             ContinueStory();
         }
     }
+
+    public void PlayExplosion()
+    {
+        if (sfxSource == null || explosionClip == null)
+        {
+            Debug.LogWarning("Explosion SFX not assigned");
+            return;
+        }
+        StartCoroutine(PlayExplosionDelayed(0.5f));
+    }
+
+    private IEnumerator PlayExplosionDelayed(float delay)
+    {
+        yield return new WaitForSeconds(delay);
+        sfxSource.PlayOneShot(explosionClip);
+    }
+
 
     #region  SL
     public string SaveInk()

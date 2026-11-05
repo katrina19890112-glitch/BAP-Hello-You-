@@ -1,4 +1,5 @@
 VAR comfortP1 = 0
+EXTERNAL PlayExplosion()
 EXTERNAL BonneRep()
 EXTERNAL MauvaiseRep()
 
@@ -81,6 +82,7 @@ Tes Notes de comfort est{comfortP1}!
 -> DONE
 
 ===ColereDialogue ===
+~ PlayExplosion()
 EXPLOITION! #CHAR:B:Happy
 merdre #CHAR:B:Happy
 
