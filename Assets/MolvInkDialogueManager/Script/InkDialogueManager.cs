@@ -41,7 +41,8 @@ public class InkDialogueManager : MonoBehaviour
     [SerializeField]
     private float typingSpeed = 0.04f;
 
-    private string savePath = Application.dataPath + "/StreamingAssets/" ;
+    private string savePath;
+    private const string SaveFileName = "01.json";
 
     [Serializable]
     public class AllExpressions
@@ -83,10 +84,10 @@ public class InkDialogueManager : MonoBehaviour
         jaugePanel = canvas.Find("Jauge");
         pausePanel = canvas.Find("Pause");
 
-        if (!Directory.Exists(savePath))
-        {
-            Directory.CreateDirectory(savePath);
-        }
+        //if (!Directory.Exists(savePath))
+        //{
+        //    Directory.CreateDirectory(savePath);
+        //}
 
         for (int i = 0; i < characterBox.childCount;i++)
         {
@@ -329,24 +330,63 @@ public class InkDialogueManager : MonoBehaviour
     {
         story.state.LoadJson(savedJson);
     }
-
     public void OnSave()
     {
-        string json =SaveInk();
-        File.WriteAllText(savePath + "01.json", json);
+        try
+        {
+            string json = SaveInk();
+            File.WriteAllText(savePath, json);
+            Debug.Log("Saved to: " + savePath);
+        }
+        catch (Exception e)
+        {
+            Debug.LogError("Save failed: " + e.Message);
+        }
     }
+
     public void OnLoad()
     {
-        for (int i = 0; i < charactersPos.Count; i++)
+        if (!File.Exists(savePath))
         {
-            charactersPos[i] = "";
-            characterImages[i].gameObject.SetActive(false);
+            Debug.LogWarning("No save file found at: " + savePath);
+            return;
         }
-        LogText.GetComponent<TMP_Text>().text = "";
-        string json = File.ReadAllText(savePath + "01.json");
-        LoadInk(json);
-        ContinueStory() ;
+
+        try
+        {
+            for (int i = 0; i < charactersPos.Count; i++)
+            {
+                charactersPos[i] = "";
+                characterImages[i].gameObject.SetActive(false);
+            }
+            LogText.GetComponent<TMP_Text>().text = "";
+
+            string json = File.ReadAllText(savePath);
+            LoadInk(json);
+            ContinueStory();
+        }
+        catch (Exception e)
+        {
+            Debug.LogError("Load failed: " + e.Message);
+        }
     }
+    //public void OnSave()
+    //{
+    //    string json =SaveInk();
+    //    File.WriteAllText(savePath + "01.json", json);
+    //}
+    //public void OnLoad()
+    //{
+    //    for (int i = 0; i < charactersPos.Count; i++)
+    //    {
+    //        charactersPos[i] = "";
+    //        characterImages[i].gameObject.SetActive(false);
+    //    }
+    //    LogText.GetComponent<TMP_Text>().text = "";
+    //    string json = File.ReadAllText(savePath + "01.json");
+    //    LoadInk(json);
+    //    ContinueStory() ;
+    //}
     public void OnLog()
     {
         LogBox.gameObject.SetActive(true);
