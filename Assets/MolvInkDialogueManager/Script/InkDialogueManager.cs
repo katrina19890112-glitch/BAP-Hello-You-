@@ -7,6 +7,7 @@ using UnityEngine.UI;
 using TMPro;
 using Path = System.IO.Path;
 using System.IO;
+using UnityEngine.Video;
 
 
 public class InkDialogueManager : MonoBehaviour
@@ -66,6 +67,11 @@ public class InkDialogueManager : MonoBehaviour
     [SerializeField] private AudioSource sfxSource;
     [SerializeField] private AudioClip explosionClip;
 
+    [Header("VFX (Video)")]
+    [SerializeField] private VideoPlayer explosionVideo;
+    [SerializeField] private RawImage explosionRawImage;
+    [SerializeField] private float explosionDelay = 0.5f;
+
     private JaugeListener jaugeListener;
     private Coroutine displayLineCoroutine;
     private bool canContinueToNextLine = true;
@@ -90,17 +96,18 @@ public class InkDialogueManager : MonoBehaviour
         jaugePanel = canvas.Find("Jauge");
         pausePanel = canvas.Find("Pause");
 
-        //if (!Directory.Exists(savePath))
-        //{
-        //    Directory.CreateDirectory(savePath);
-        //}
-
         for (int i = 0; i < characterBox.childCount;i++)
         {
             characterImages.Add(characterBox.GetChild(i));
             charactersPos.Add("");
         }
         jaugeListener = new JaugeListener();
+        if (explosionVideo != null)
+        {
+            explosionRawImage.enabled = false;
+            explosionVideo.Prepare();
+            explosionVideo.loopPointReached += OnExplosionVideoEnd;
+        }
         StartStory();
     }
 
@@ -328,21 +335,37 @@ public class InkDialogueManager : MonoBehaviour
 
     public void PlayExplosion()
     {
-        if (sfxSource == null || explosionClip == null)
-        {
-            Debug.LogWarning("Explosion SFX not assigned");
-            return;
-        }
-        StartCoroutine(PlayExplosionDelayed(0.5f));
+        StartCoroutine(PlayExplosionDelayed(explosionDelay));
     }
 
     private IEnumerator PlayExplosionDelayed(float delay)
     {
         yield return new WaitForSeconds(delay);
-        sfxSource.PlayOneShot(explosionClip);
+
+        if (sfxSource != null && explosionClip != null)
+            sfxSource.PlayOneShot(explosionClip);
+
+        if (explosionVideo != null)
+        {
+            explosionVideo.Stop();
+            explosionVideo.time = 0;
+            explosionVideo.Play();
+            while (!explosionVideo.isPlaying) yield return null;
+            explosionRawImage.enabled = true;
+        }
     }
 
+    private void OnExplosionVideoEnd(VideoPlayer vp)
+    {
+        explosionRawImage.enabled = false;
+        vp.Prepare();
+    }
 
+    void OnDestroy()
+    {
+        if (explosionVideo != null)
+            explosionVideo.loopPointReached -= OnExplosionVideoEnd;
+    }
     #region  SL
     public string SaveInk()
     {
@@ -395,23 +418,7 @@ public class InkDialogueManager : MonoBehaviour
             Debug.LogError("Load failed: " + e.Message);
         }
     }
-    //public void OnSave()
-    //{
-    //    string json =SaveInk();
-    //    File.WriteAllText(savePath + "01.json", json);
-    //}
-    //public void OnLoad()
-    //{
-    //    for (int i = 0; i < charactersPos.Count; i++)
-    //    {
-    //        charactersPos[i] = "";
-    //        characterImages[i].gameObject.SetActive(false);
-    //    }
-    //    LogText.GetComponent<TMP_Text>().text = "";
-    //    string json = File.ReadAllText(savePath + "01.json");
-    //    LoadInk(json);
-    //    ContinueStory() ;
-    //}
+
     public void OnLog()
     {
         LogBox.gameObject.SetActive(true);
