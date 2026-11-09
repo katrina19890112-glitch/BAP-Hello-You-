@@ -13,7 +13,7 @@ public class Buttons : MonoBehaviour
     {
         if (levelNum > 0)
         {
-            levelManager.instance.currentLevel = levelManager.instance.levelsList[levelNum - 1];
+            LevelManager.instance.currentLevel = LevelManager.instance.levelsList[levelNum - 1];
             SceneManager.LoadScene("Day" + levelNum.ToString());
         }
     }

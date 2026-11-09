@@ -4,9 +4,9 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 
 
-public class levelManager : MonoBehaviour
+public class LevelManager : MonoBehaviour
 {
-    static public levelManager instance;
+    static public LevelManager instance;
 
     [Header ("In Game Variable")]
     public bool DayFinish = false;
@@ -31,7 +31,7 @@ public class levelManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
     }
 
-    public void ReachStar(GameObject player)
+    public void ReachStar()
     {
         DayFinish = true;
     }

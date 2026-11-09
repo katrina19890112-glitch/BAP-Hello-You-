@@ -18,7 +18,7 @@ public class LevelCards : MonoBehaviour
 
     private void CheckLevel()
     {
-        if (levelManager.instance == null)
+        if (LevelManager.instance == null)
         {
             Debug.LogError("LevelManager.instance est manquant dans la scène !");
             return;
@@ -26,9 +26,9 @@ public class LevelCards : MonoBehaviour
 
         for (int i = 0; i < cards.Count; i++)
         {
-            if (i >= levelManager.instance.levelsList.Count) break;
+            if (i >= LevelManager.instance.levelsList.Count) break;
 
-            var currentLevel = levelManager.instance.levelsList[i];
+            var currentLevel = LevelManager.instance.levelsList[i];
 
             if (currentLevel.isUnlocked)
             {

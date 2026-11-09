@@ -1,47 +1,106 @@
 using UnityEngine;
+using UnityEngine.Rendering;
+using UnityEngine.UI;
 
 public class PinchZoom : MonoBehaviour
 {
     public Camera cam;
-    public float zoomSpeed = 0.1f;
     public float minZoom = 2f;
-    public float maxZoom = 20f;
+    public float maxZoom = 30f;
+    public float zoomSpeed = 0.01f;
+    public Slider zoomSlider;
+    public float positionSpeed = 0.015f;
+    bool haut = false;
+    bool bas = false;
+    bool droite = false;
+    bool gauche = false;
 
     void Start()
     {
         if (cam == null)
             cam = Camera.main;
+
+        zoomSlider.minValue = minZoom;
+        zoomSlider.maxValue = maxZoom;
+        zoomSlider.value = cam.orthographic ? cam.orthographicSize : cam.fieldOfView;
+        zoomSlider.onValueChanged.AddListener(SetZoom);
     }
 
     void Update()
     {
-        // Vérifie qu'il y a exactement 2 doigts sur l'écran
         if (Input.touchCount == 2)
         {
-            Touch touchZero = Input.GetTouch(0);
-            Touch touchOne = Input.GetTouch(1);
+            Touch t0 = Input.GetTouch(0);
+            Touch t1 = Input.GetTouch(1);
 
-            // Position de chaque doigt à l'frame précédente
-            Vector2 touchZeroPrevPos = touchZero.position - touchZero.deltaPosition;
-            Vector2 touchOnePrevPos = touchOne.position - touchOne.deltaPosition;
+            Vector2 prev0 = t0.position - t0.deltaPosition;
+            Vector2 prev1 = t1.position - t1.deltaPosition;
 
-            // Distance entre les deux doigts à l'frame précédente et actuelle
-            float prevTouchDeltaMag = (touchZeroPrevPos - touchOnePrevPos).magnitude;
-            float touchDeltaMag = (touchZero.position - touchOne.position).magnitude;
+            float prevMagnitude = (prev0 - prev1).magnitude;
+            float currMagnitude = (t0.position - t1.position).magnitude;
+            float deltaMagnitudeDiff = prevMagnitude - currMagnitude;
 
-            // Différence de distance
-            float deltaMagnitudeDiff = prevTouchDeltaMag - touchDeltaMag;
+            zoomSlider.value = Mathf.Clamp(
+                zoomSlider.value + deltaMagnitudeDiff * zoomSpeed,
+                minZoom, maxZoom);
+        }
 
-            if (cam.orthographic)
+        // Vérifie si au moins un doigt touche l'écran
+        if (Input.touchCount > 0)
+        {
+            Debug.Log("touch");
+            Touch touch = Input.GetTouch(0);
+
+            if (touch.phase == TouchPhase.Moved)
             {
-                cam.orthographicSize += deltaMagnitudeDiff * zoomSpeed;
-                cam.orthographicSize = Mathf.Clamp(cam.orthographicSize, minZoom, maxZoom);
-            }
-            else
-            {
-                cam.fieldOfView += deltaMagnitudeDiff * zoomSpeed;
-                cam.fieldOfView = Mathf.Clamp(cam.fieldOfView, minZoom, maxZoom);
+                // Convertit la position 2D du toucher en coordonnées du monde 3D (ou 2D)
+                Vector3 touchDeltaPosition = touch.deltaPosition;
+                float moveSpeed = 0.01f; 
+                transform.localPosition = new Vector3(touchDeltaPosition.x * moveSpeed, touchDeltaPosition.y * moveSpeed, 0);
             }
         }
+
+        float Speed = positionSpeed * cam.orthographicSize;
+        if(droite)
+        {
+            transform.localPosition = new Vector3(transform.localPosition.x - Speed, transform.localPosition.y, transform.localPosition.z);
+        }
+        else if(haut)
+        {
+            transform.localPosition = new Vector3(transform.localPosition.x, transform.localPosition.y - Speed, transform.localPosition.z);
+        }
+        else if(gauche)
+        {
+            transform.localPosition = new Vector3(transform.localPosition.x + Speed, transform.localPosition.y, transform.localPosition.z);
+        }
+        else if(bas)
+        {
+            transform.localPosition = new Vector3(transform.localPosition.x, transform.localPosition.y + Speed, transform.localPosition.z);
+        }
+    }
+
+    void SetZoom(float value)
+    {
+        if (cam.orthographic)
+            cam.orthographicSize = value;
+        else
+            cam.fieldOfView = value;
+    }
+
+    public void DroiteZoom()
+    {
+        droite = !droite;
+    }
+    public void BasZoom()
+    {
+        bas = !bas;
+    }
+    public void GaucheZoom()
+    {
+        gauche = !gauche;
+    }
+    public void HautZoom()
+    {
+        haut = !haut;
     }
 }
