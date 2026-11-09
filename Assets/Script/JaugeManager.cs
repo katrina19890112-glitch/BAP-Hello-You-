@@ -80,6 +80,7 @@ public class JaugeManager : MonoBehaviour
 
     public void BonneRep()
     {
+        jauge.Add(-1);
         Refresh();
         Debug.Log("BonneRep called, jauge value: " + jauge.Value);
     }

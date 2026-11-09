@@ -59,26 +59,33 @@ public class LevelManager : MonoBehaviour
     void ActionRetardee()
     {
         currentLevel.isCompleted = true;
+        PlayerData.SetBool("currentLevel.isCompleted", true);
         if(currentLevel != levelsList[levelsList.Count - 1])
         {
         levelsList[levelsList.IndexOf(currentLevel) + 1].isUnlocked = true;
+        PlayerData.SetBool("levelsList[levelsList.IndexOf(currentLevel) + 1].isUnlocked", true);
         }
         if(NumberHappy == 3)
         {
             levelsList[levelsList.IndexOf(currentLevel)].isGold = true;
+            PlayerData.SetBool("levelsList[levelsList.IndexOf(currentLevel)].isGold", true);
             levelsList[levelsList.IndexOf(currentLevel)].ClientHappy = 3;
+            PlayerPrefs.SetInt("levelsList[levelsList.IndexOf(currentLevel)].ClientHappy", 3);
         }
         else if(NumberHappy == 2)
         {
             levelsList[levelsList.IndexOf(currentLevel)].ClientHappy = 2;
+            PlayerPrefs.SetInt("levelsList[levelsList.IndexOf(currentLevel)].ClientHappy", 2);
         }
         else if(NumberHappy == 1)
         {
             levelsList[levelsList.IndexOf(currentLevel)].ClientHappy = 1;
+            PlayerPrefs.SetInt("levelsList[levelsList.IndexOf(currentLevel)].ClientHappy", 1);
         }
         else if(NumberHappy == 0)
         {
             levelsList[levelsList.IndexOf(currentLevel)].ClientHappy = 0;
+            PlayerPrefs.SetInt("levelsList[levelsList.IndexOf(currentLevel)].ClientHappy", 0);
         }
         DayFinish = false;
         finishLevel = false;
