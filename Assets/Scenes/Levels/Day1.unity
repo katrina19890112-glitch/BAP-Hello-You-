@@ -731,10 +731,6 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 292217955265930969, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
-      propertyPath: m_IsActive
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 375944104749614220, guid: 5869392dab7b5f042a8fc0947c520217, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0.8
@@ -1100,7 +1096,7 @@ AudioSource:
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
-  Loop: 0
+  Loop: 1
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
@@ -1430,14 +1426,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4487833333633687689, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
       propertyPath: m_text
-      value: "Hello, You ! est un jeu visual novel de choix de dialogues dans lequel
-        le joueur accueille les nouveaux voyageurs qui arrivent sur l\u2019\xEEle
-        de Catacoac dans un a\xE9roport.Le gameplay repose sur un jeu de choix et
-        de m\xE9moire : utilisez les informations sur chaque passager pour interagir
-        judicieusement, maintenir sa jauge de confort et le convaincre de rester.Hello,
-        You ! cherche \xE0 avoir une ambiance compl\xE8tement absurde et des situations
-        in\xE9dites entre les personnages, dans le but de passer un bon moment sans
-        prise de t\xEAte."
+      value: "Hello, You ! est un jeu visual novel de choix de dialogues dans lequel le joueur accueille les nouveaux voyageurs qui arrivent sur l\u2019\xEEle de Catacoac dans un a\xE9roport.Le gameplay repose sur un jeu de choix et de m\xE9moire : utilisez les informations sur chaque passager pour interagir judicieusement, maintenir sa jauge de confort et le convaincre de rester.Hello, You ! cherche \xE0 avoir une ambiance compl\xE8tement absurde et des situations in\xE9dites entre les personnages, dans le but de passer un bon moment sans prise de t\xEAte."
       objectReference: {fileID: 0}
     - target: {fileID: 4487833333633687689, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
       propertyPath: m_fontSize

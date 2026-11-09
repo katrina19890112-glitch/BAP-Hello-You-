@@ -14,21 +14,33 @@ public class JaugeManager : MonoBehaviour
         Happy = 1,
         HappyFull = 2
     }
+
+    [Header("Jauge Variables")]
+    [SerializeField] private int startingJauge = 0;
+
     private class Jauge
     {
         public const int Min = (int)States.Lose;
         public const int Max = (int)States.HappyFull;
+
+        private readonly int startValue;
         public int Value { get; private set; }
         public States State => (States)Mathf.Clamp(Value, Min, Max);
 
+        public Jauge(int start)
+        {
+            startValue = Mathf.Clamp(start, Min, Max);
+            Value = startValue;
+        }
+
         public void Add(int amount)
         {
-            Value = Mathf.Min(Value + amount, Max);
+            Value = Mathf.Clamp(Value + amount, Min, Max);
         }
 
         public void Reset()
         {
-            Value = 0;
+            Value = startValue;
         }
     }
 
@@ -39,8 +51,13 @@ public class JaugeManager : MonoBehaviour
     public GameObject bad;
     public GameObject lose;
 
-    private readonly Jauge jauge = new Jauge();
+    private Jauge jauge;
     private bool defaite = false;
+
+    void Awake()
+    {
+        jauge = new Jauge(startingJauge);
+    }
 
     void OnEnable()
     {
@@ -54,8 +71,8 @@ public class JaugeManager : MonoBehaviour
 
     private void BindInkFunctions(Story story)
     {
-        story.BindExternalFunction("BonneRep", BonneRep); 
-        story.BindExternalFunction("MauvaiseRep", MauvaiseRep);
+        story.BindExternalFunction("BonneRep", BonneRep, false);
+        story.BindExternalFunction("MauvaiseRep", MauvaiseRep, false);
     }
 
     void Start()
@@ -66,7 +83,6 @@ public class JaugeManager : MonoBehaviour
 
     public void BonneRep()
     {
-        jauge.Add(1);
         Refresh();
         Debug.Log("BonneRep called, jauge value: " + jauge.Value);
     }
@@ -84,33 +100,31 @@ public class JaugeManager : MonoBehaviour
         {
             case States.HappyFull:
                 uiImage.color = new Color(0f, 1f, 0f, 1f);
+                SetFace(smile);
                 break;
-
             case States.Happy:
                 uiImage.color = new Color(0f, 0.5f, 0f, 1f);
                 SetFace(smile);
                 break;
-
             case States.Simp:
                 uiImage.color = new Color(1f, 1f, 0f, 1f);
                 SetFace(simp);
                 break;
-
             case States.Sad:
                 uiImage.color = new Color(1f, 0.5f, 0f, 1f);
                 SetFace(bad);
                 break;
-
             case States.Sadness:
                 uiImage.color = new Color(1f, 0f, 0f, 1f);
+                SetFace(bad);
                 break;
-
             case States.Lose:
                 if (!defaite)
                     StartCoroutine(Defaite());
                 break;
         }
     }
+
     private void SetFace(GameObject face)
     {
         smile.SetActive(face == smile);
@@ -131,4 +145,3 @@ public class JaugeManager : MonoBehaviour
         Refresh();
     }
 }
-
