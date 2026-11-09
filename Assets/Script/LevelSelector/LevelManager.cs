@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 
 public class LevelManager : MonoBehaviour
 {
-    static public LevelManager instance;
+    static public LevelManager instance {get; private set;}
 
     [Header ("In Game Variable")]
     public bool DayFinish = false;
@@ -19,16 +19,17 @@ public class LevelManager : MonoBehaviour
     [Header ("In Level Selector variable")]
     public List<Level> levelsList;
 
-    public void Awake()
+    void Awake()
     {
-        if (instance != null) 
+        if (instance == null)
+        {
+            instance = this;
+            DontDestroyOnLoad(gameObject);
+        }
+        else
         {
             Destroy(gameObject);
-            
-            return;
         }
-        instance = this;
-        DontDestroyOnLoad(gameObject);
     }
 
     public void ReachStar()

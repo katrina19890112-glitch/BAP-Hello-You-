@@ -172,6 +172,14 @@ public class InkDialogueManager : MonoBehaviour
         else
         {
             Debug.Log("story ends");
+            if (LevelManager.instance != null)
+            {
+                LevelManager.instance.ReachStar();
+            }
+            else
+            {
+                Debug.LogError("LevelManager permanent introuvable dans la scène !");
+            }
         }
     }
 

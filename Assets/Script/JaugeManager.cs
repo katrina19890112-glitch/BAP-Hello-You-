@@ -7,21 +7,19 @@ public class JaugeManager : MonoBehaviour
 {
     private enum States
     {
-        Lose = -3,
         Sadness = -2,
         Sad = -1,
         Simp = 0,
         Happy = 1,
-        HappyFull = 2
     }
 
     [Header("Jauge Variables")]
-    [SerializeField] private int startingJauge = 0;
+    [SerializeField] private int startingJauge = 1;
 
     private class Jauge
     {
-        public const int Min = (int)States.Lose;
-        public const int Max = (int)States.HappyFull;
+        public const int Min = (int)States.Sadness;
+        public const int Max = (int)States.Happy;
 
         private readonly int startValue;
         public int Value { get; private set; }
@@ -49,7 +47,6 @@ public class JaugeManager : MonoBehaviour
     public GameObject smile;
     public GameObject simp;
     public GameObject bad;
-    public GameObject lose;
 
     private Jauge jauge;
     private bool defaite = false;
@@ -77,7 +74,6 @@ public class JaugeManager : MonoBehaviour
 
     void Start()
     {
-        lose.SetActive(false);
         Refresh();
     }
 
@@ -98,10 +94,6 @@ public class JaugeManager : MonoBehaviour
     {
         switch (jauge.State)
         {
-            case States.HappyFull:
-                uiImage.color = new Color(0f, 1f, 0f, 1f);
-                SetFace(smile);
-                break;
             case States.Happy:
                 uiImage.color = new Color(0f, 0.5f, 0f, 1f);
                 SetFace(smile);
@@ -117,10 +109,7 @@ public class JaugeManager : MonoBehaviour
             case States.Sadness:
                 uiImage.color = new Color(1f, 0f, 0f, 1f);
                 SetFace(bad);
-                break;
-            case States.Lose:
-                if (!defaite)
-                    StartCoroutine(Defaite());
+                StartCoroutine(Defaite());
                 break;
         }
     }
@@ -135,12 +124,10 @@ public class JaugeManager : MonoBehaviour
     private IEnumerator Defaite()
     {
         defaite = true;
-        lose.SetActive(true);
 
         yield return new WaitForSeconds(2f);
 
         jauge.Reset();
-        lose.SetActive(false);
         defaite = false;
         Refresh();
     }
