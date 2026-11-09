@@ -6,7 +6,7 @@ EXTERNAL SetComfortThisPNJ(comfort)
 ~SetComfortThisPNJ(comfort)
 Hello, You ! est un jeu visual novel de choix de dialogues dans lequel le joueur accueille les nouveaux voyageurs qui arrivent sur l’île de Catacoac dans un aéroport.Le gameplay repose sur un jeu de choix et de mémoire : utilisez les informations sur chaque passager pour interagir judicieusement, maintenir sa jauge de confort et le convaincre de rester.Hello, You ! cherche à avoir une ambiance complètement absurde et des situations inédites entre les personnages, dans le but de passer un bon moment sans prise de tête. #CV:
 Phrase2 pour test plus longue et longue et longue et longue #CHAR:A:Happy 
-Phrase3 pour test plus longue et longue et longue et longue
+Phrase3 pour test plus longue et longue et longue et longue #CHAR:VOUS:Happy 
 Phrase4-question1 #CHAR:A:Happy 
  * 1er choix (bon)
     reaction de 1er choix( bon! content!)  #CHAR:A:Happy 
@@ -25,11 +25,11 @@ Phrase4-question1 #CHAR:A:Happy
 
 ===phraseGenegaleSuivant1===
 phrase generale suivant 1-1 #CHAR:A:Happy 
-phrase generale suivant 1-2 
+phrase generale suivant 1-2 #CHAR:A:Happy 
 Phrase5 #CHAR:A:Happy 
-Phrase6  
+Phrase6 #CHAR:A:Happy 
 Phrase7 #CHAR:A:Happy 
-Phrase8-question2  
+Phrase8-question2 #CHAR:A:Happy 
  * 1er choix q2 (bon)
     reaction de 1er choix( bon! content!)  #CHAR:A:Happy 
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant2}
@@ -49,7 +49,7 @@ Phrase8-question2
 Phrase9 #CHAR:A:Happy 
 Phrase10 #CHAR:A:Happy 
 Phrase11 #CHAR:A:Happy
-Phrase12-question3 
+Phrase12-question3 #CHAR:A:Happy 
  * 1er choix q2 (bon)
     reaction de 1er choix( bon! content!)  #CHAR:A:Happy
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant3}
@@ -67,13 +67,12 @@ Phrase12-question3
 
 ===phraseGenegaleSuivant3===
 phrase generale suivant 3-1 #CHAR:B:Happy
-phrase generale suivant 3-2 
+phrase generale suivant 3-2 #CHAR:A:Happy 
 Tes Notes de comfort est{comfort}!
-
-Change le jauge manuellemment pour test
+Change le jauge manuellemment pour test #CHAR:A:Happy 
 ~comfort = 2
 ~SetComfortThisPNJ(comfort)
-Tes Notes de comfort est{comfort}!
+Tes Notes de comfort est{comfort}! #CHAR:A:Happy 
 
 -> DONE
 
@@ -81,11 +80,10 @@ Tes Notes de comfort est{comfort}!
 ~ PlayExplosion()
 EXPLOITION! #CHAR:B:Happy
 merdre #CHAR:B:Happy
-
-Change le jauge manuellemment pour test
+Change le jauge manuellemment pour test #CHAR:A:Happy 
 ~comfort = 2
 ~SetComfortThisPNJ(comfort)
-Tes Notes de comfort est{comfort}!
+Tes Notes de comfort est{comfort}! #CHAR:A:Happy 
 
 
 -> DONE

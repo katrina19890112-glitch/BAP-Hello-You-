@@ -14,6 +14,8 @@ public class InkDialogueManager : MonoBehaviour
 {
     public static event Action<Story> OnCreateStory;
 
+    private const string PlayerName = "VOUS:";
+
     //Ink file assest
     [SerializeField]
     [Header("InkJson File")]
@@ -261,7 +263,7 @@ public class InkDialogueManager : MonoBehaviour
                     characterPos = Int32.Parse(tagSplit[1]);
                 }
 
-                //display character image in the character box, if the character image is null, then hide the character image
+                //display character image in the character box
                 if (characterImage != null)
                 {
                     if (charactersPos.Contains(characterName))
@@ -275,7 +277,7 @@ public class InkDialogueManager : MonoBehaviour
                 }
 
                 //display character name in the character name box, if the character name is empty, then hide the character name box
-                if (characterName != "")
+                if (characterName != "" && characterName != PlayerName)
                 {
                     characterNameBox.gameObject.SetActive(true);
                     characterNameText.GetComponent<TMP_Text>().text = characterName;
