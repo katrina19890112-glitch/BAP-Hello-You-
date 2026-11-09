@@ -1,7 +1,7 @@
 VAR comfort = 1
 EXTERNAL PlayExplosion()
-EXTERNAL MauvaiseRep()
-EXTERNAL SetComfortThisPNJ(comfort)
+EXTERNAL ChangeValue(amount)
+EXTERNAL SetComfortThisPNJ(amount)
 
 ~SetComfortThisPNJ(comfort)
 Hello, You ! est un jeu visual novel de choix de dialogues dans lequel le joueur accueille les nouveaux voyageurs qui arrivent sur l’île de Catacoac dans un aéroport.Le gameplay repose sur un jeu de choix et de mémoire : utilisez les informations sur chaque passager pour interagir judicieusement, maintenir sa jauge de confort et le convaincre de rester.Hello, You ! cherche à avoir une ambiance complètement absurde et des situations inédites entre les personnages, dans le but de passer un bon moment sans prise de tête. #CV:
@@ -19,7 +19,7 @@ Phrase4-question1 #CHAR:A:Happy
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant1}
  * 4em choix (mauvaise)
      ~comfort -= 1
-    ~MauvaiseRep()
+    ~ChangeValue(-1)
     reaction de 4er choix( mauvaise! )  #CHAR:A:CloseEye
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant1}
 
@@ -41,7 +41,7 @@ Phrase8-question2 #CHAR:A:Happy
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant2}
  * 4em choix (mauvaise)
      ~comfort -= 1
-    ~MauvaiseRep()
+    ~ChangeValue(-1)
     reaction de 4er choix( mauvaise! va en colere!)  #CHAR:A:CloseEye
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant2}
 
@@ -61,7 +61,7 @@ Phrase12-question3 #CHAR:A:Happy
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant3}
  * 4em choix (mauvaise)
      ~comfort -= 1
-    ~MauvaiseRep()
+    ~ChangeValue(-1)
     reaction de 4er choix( mauvaise! va en colere!)  #CHAR:A:CloseEye
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant3}
 
@@ -72,6 +72,7 @@ Tes Notes de comfort est{comfort}!
 Change le jauge manuellemment pour test #CHAR:A:Happy 
 ~comfort = 2
 ~SetComfortThisPNJ(comfort)
+~ChangeValue(0)
 Tes Notes de comfort est{comfort}! #CHAR:A:Happy 
 
 -> DONE
@@ -83,6 +84,7 @@ merdre #CHAR:B:Happy
 Change le jauge manuellemment pour test #CHAR:A:Happy 
 ~comfort = 2
 ~SetComfortThisPNJ(comfort)
+~ChangeValue(0)
 Tes Notes de comfort est{comfort}! #CHAR:A:Happy 
 
 

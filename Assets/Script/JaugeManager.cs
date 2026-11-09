@@ -14,7 +14,7 @@ public class JaugeManager : MonoBehaviour
     }
 
     [Header("Jauge Variables")]
-    [SerializeField] private int startingJauge = 1;
+    [SerializeField] private int startingJauge = 3;
 
     private class Jauge
     {
@@ -68,8 +68,7 @@ public class JaugeManager : MonoBehaviour
 
     private void BindInkFunctions(Story story)
     {
-        story.BindExternalFunction("BonneRep", BonneRep, false);
-        story.BindExternalFunction("MauvaiseRep", MauvaiseRep, false);
+        story.BindExternalFunction<int>("ChangeValue", ChangeValue, false);
         story.BindExternalFunction<int>("SetComfortThisPNJ", InialiseComfort, false);
     }
 
@@ -78,18 +77,11 @@ public class JaugeManager : MonoBehaviour
         Refresh();
     }
 
-    public void BonneRep()
+    public void ChangeValue(int comfortChange)
     {
-        jauge.Add(-1);
+        jauge.Add(comfortChange);
         Refresh();
-        Debug.Log("BonneRep called, jauge value: " + jauge.Value);
-    }
-
-    public void MauvaiseRep()
-    {
-        jauge.Add(-1);
-        Refresh();
-        Debug.Log("MauvaiseRep called, jauge value: " + jauge.Value);
+        Debug.Log("comfort value changed, jauge value: " + jauge.Value);
     }
 
     public void InialiseComfort(int comfort)

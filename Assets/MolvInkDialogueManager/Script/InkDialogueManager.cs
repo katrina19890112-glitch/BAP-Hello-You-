@@ -125,8 +125,7 @@ public class InkDialogueManager : MonoBehaviour
         JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
         if (jaugeManager != null)
         {
-            story.BindExternalFunction("BonneRep", jaugeManager.BonneRep);
-            story.BindExternalFunction("MauvaiseRep", jaugeManager.MauvaiseRep);
+            story.BindExternalFunction<int>("ChangeValue", jaugeManager.ChangeValue);
             story.BindExternalFunction<int>("SetComfortThisPNJ", jaugeManager.InialiseComfort);
         }
         else
