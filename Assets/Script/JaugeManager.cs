@@ -7,10 +7,10 @@ public class JaugeManager : MonoBehaviour
 {
     private enum States
     {
-        Sadness = -2,
-        Sad = -1,
-        Simp = 0,
-        Happy = 1,
+        Sadness = 0,
+        Sad = 1,
+        Simp = 2,
+        Happy = 3,
     }
 
     [Header("Jauge Variables")]
@@ -70,6 +70,7 @@ public class JaugeManager : MonoBehaviour
     {
         story.BindExternalFunction("BonneRep", BonneRep, false);
         story.BindExternalFunction("MauvaiseRep", MauvaiseRep, false);
+        story.BindExternalFunction<int>("SetComfortThisPNJ", InialiseComfort, false);
     }
 
     void Start()
@@ -88,6 +89,13 @@ public class JaugeManager : MonoBehaviour
         jauge.Add(-1);
         Refresh();
         Debug.Log("MauvaiseRep called, jauge value: " + jauge.Value);
+    }
+
+    public void InialiseComfort(int comfort)
+    {
+        startingJauge = comfort;
+        Refresh();
+        Debug.Log("Default comfort pour cette PNJ est" + jauge.Value);
     }
 
     private void Refresh()

@@ -108,8 +108,13 @@ public class InkDialogueManager : MonoBehaviour
             explosionVideo.Prepare();
             explosionVideo.loopPointReached += OnExplosionVideoEnd;
         }
+    }
+
+    void Start()
+    {
         StartStory();
     }
+
 
     // Creates a new Story object with the compiled story which we can then play!
     void StartStory()
@@ -120,6 +125,7 @@ public class InkDialogueManager : MonoBehaviour
         {
             story.BindExternalFunction("BonneRep", jaugeManager.BonneRep);
             story.BindExternalFunction("MauvaiseRep", jaugeManager.MauvaiseRep);
+            story.BindExternalFunction<int>("SetComfortThisPNJ", jaugeManager.InialiseComfort);
         }
         else
         {

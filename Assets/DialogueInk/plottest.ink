@@ -1,28 +1,27 @@
-VAR comfortP1 = 0
+VAR comfort = 1
 EXTERNAL PlayExplosion()
-EXTERNAL BonneRep()
 EXTERNAL MauvaiseRep()
+EXTERNAL SetComfortThisPNJ(comfort)
 
+~SetComfortThisPNJ(comfort)
 Hello, You ! est un jeu visual novel de choix de dialogues dans lequel le joueur accueille les nouveaux voyageurs qui arrivent sur l’île de Catacoac dans un aéroport.Le gameplay repose sur un jeu de choix et de mémoire : utilisez les informations sur chaque passager pour interagir judicieusement, maintenir sa jauge de confort et le convaincre de rester.Hello, You ! cherche à avoir une ambiance complètement absurde et des situations inédites entre les personnages, dans le but de passer un bon moment sans prise de tête. #CV:
 Phrase2 pour test plus longue et longue et longue et longue #CHAR:A:Happy 
 Phrase3 pour test plus longue et longue et longue et longue
 Phrase4-question1 #CHAR:A:Happy 
  * 1er choix (bon)
-    ~comfortP1 += 20
-    ~BonneRep()
     reaction de 1er choix( bon! content!)  #CHAR:A:Happy 
-    {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant1}
- * 2em choix
+    {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant1}
+ * 2em choix (bon)
     reaction de 2er choix  #CHAR:A:Happy 
-    {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant1}
- * 3em choix
+    {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant1}
+ * 3em choix (bon)
     reaction de 3er choix  #CHAR:A:Happy 
-    {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant1}
+    {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant1}
  * 4em choix (mauvaise)
-     ~comfortP1 -= 10
+     ~comfort -= 1
     ~MauvaiseRep()
-    reaction de 4er choix( mauvaise! va en colere!)  #CHAR:A:CloseEye
-    {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant1}
+    reaction de 4er choix( mauvaise! )  #CHAR:A:CloseEye
+    {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant1}
 
 ===phraseGenegaleSuivant1===
 phrase generale suivant 1-1 #CHAR:A:Happy 
@@ -32,52 +31,49 @@ Phrase6
 Phrase7 #CHAR:A:Happy 
 Phrase8-question2  
  * 1er choix q2 (bon)
-    ~comfortP1 += 20
-    ~BonneRep()
     reaction de 1er choix( bon! content!)  #CHAR:A:Happy 
-    {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant2}
- * 2em choix
-    ~comfortP1 += 10
+    {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant2}
+ * 2em choix (bon)
     reaction de 2er choix  #CHAR:A:Happy 
-    {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant2}
- * 3em choix
+    {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant2}
+ * 3em choix (bon)
     reaction de 3er choix  #CHAR:A:Happy 
-    {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant2}
+    {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant2}
  * 4em choix (mauvaise)
-     ~comfortP1 -= 10
+     ~comfort -= 1
     ~MauvaiseRep()
     reaction de 4er choix( mauvaise! va en colere!)  #CHAR:A:CloseEye
-    {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant2}
+    {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant2}
 
 ===phraseGenegaleSuivant2===
-phrase generale suivant 2-1 #CHAR:A:Happy 
-phrase generale suivant 2-2  
 Phrase9 #CHAR:A:Happy 
-Phrase10 
+Phrase10 #CHAR:A:Happy 
 Phrase11 #CHAR:A:Happy
 Phrase12-question3 
  * 1er choix q2 (bon)
-    ~comfortP1 += 20
-    ~BonneRep()
     reaction de 1er choix( bon! content!)  #CHAR:A:Happy
-    {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant3}
+    {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant3}
  * 2em choix
-    ~comfortP1 += 10
     reaction de 2er choix  #CHAR:A:Happy
-    {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant3}
+    {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant3}
  * 3em choix
     reaction de 3er choix #CHAR:A:Happy
-    {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant3}
+    {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant3}
  * 4em choix (mauvaise)
-     ~comfortP1 -= 10
+     ~comfort -= 1
     ~MauvaiseRep()
     reaction de 4er choix( mauvaise! va en colere!)  #CHAR:A:CloseEye
-    {comfortP1 < 5: ->ColereDialogue|->phraseGenegaleSuivant3}
+    {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant3}
 
 ===phraseGenegaleSuivant3===
 phrase generale suivant 3-1 #CHAR:B:Happy
 phrase generale suivant 3-2 
-Tes Notes de comfort est{comfortP1}!
+Tes Notes de comfort est{comfort}!
+
+Change le jauge manuellemment pour test
+~comfort = 2
+~SetComfortThisPNJ(comfort)
+Tes Notes de comfort est{comfort}!
 
 -> DONE
 
@@ -85,6 +81,12 @@ Tes Notes de comfort est{comfortP1}!
 ~ PlayExplosion()
 EXPLOITION! #CHAR:B:Happy
 merdre #CHAR:B:Happy
+
+Change le jauge manuellemment pour test
+~comfort = 2
+~SetComfortThisPNJ(comfort)
+Tes Notes de comfort est{comfort}!
+
 
 -> DONE
 
