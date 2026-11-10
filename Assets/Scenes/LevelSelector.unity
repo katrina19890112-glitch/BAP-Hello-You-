@@ -1014,6 +1014,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2139064943}
     m_Modifications:
+    - target: {fileID: 700334525486165566, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_Color.b
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 700334525486165566, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_Color.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 700334525486165566, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_Color.r
+      value: 0.8037735
+      objectReference: {fileID: 0}
     - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 252
@@ -1429,6 +1441,18 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 7482667652216324306, guid: 2585731c5b70b0d4486ff3072c1bf7bc, type: 3}
+    - target: {fileID: 2159943966268195788, guid: 81546f6922ae8d9428e89ec25296f783, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2159943966268195788, guid: 81546f6922ae8d9428e89ec25296f783, type: 3}
+      propertyPath: m_Color.g
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2159943966268195788, guid: 81546f6922ae8d9428e89ec25296f783, type: 3}
+      propertyPath: m_Color.r
+      value: 0.9938587
+      objectReference: {fileID: 0}
     - target: {fileID: 4504281705337021625, guid: 81546f6922ae8d9428e89ec25296f783, type: 3}
       propertyPath: m_Name
       value: Pause

@@ -52,7 +52,7 @@ public class LevelManager : MonoBehaviour
         NumberHappy++;
         if(NumberHappy > 3)
         {
-            NumberHappy--;
+            NumberHappy = 3;
         }
     }
 
