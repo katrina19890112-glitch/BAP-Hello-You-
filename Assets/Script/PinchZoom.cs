@@ -11,9 +11,13 @@ public class PinchZoom : MonoBehaviour
     public Slider zoomSlider;
     public float positionSpeed = 0.015f;
     bool haut = false;
+    float maxHaut = -18.5f;
     bool bas = false;
+    float maxBas = 18.5f;
     bool droite = false;
+    float maxDroite = -8f;
     bool gauche = false;
+    float maxGauche = 8f;
 
     void Start()
     {
@@ -61,22 +65,29 @@ public class PinchZoom : MonoBehaviour
         }
 
         float Speed = positionSpeed * cam.orthographicSize;
-        if(droite)
+        if(droite && transform.localPosition.x > maxDroite)
         {
             transform.localPosition = new Vector3(transform.localPosition.x - Speed, transform.localPosition.y, transform.localPosition.z);
         }
-        else if(haut)
+        else if(haut && transform.localPosition.y > maxHaut)
         {
             transform.localPosition = new Vector3(transform.localPosition.x, transform.localPosition.y - Speed, transform.localPosition.z);
         }
-        else if(gauche)
+        else if(gauche && transform.localPosition.x < maxGauche)
         {
             transform.localPosition = new Vector3(transform.localPosition.x + Speed, transform.localPosition.y, transform.localPosition.z);
         }
-        else if(bas)
+        else if(bas && transform.localPosition.y < maxBas)
         {
             transform.localPosition = new Vector3(transform.localPosition.x, transform.localPosition.y + Speed, transform.localPosition.z);
         }
+    }
+
+    public void ResetZoom()
+    {
+        transform.localPosition = new Vector3(0, 0, 0);
+        cam.orthographicSize = 20;
+        cam.fieldOfView = 20;
     }
 
     void SetZoom(float value)
