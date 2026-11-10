@@ -56,22 +56,6 @@ public class JaugeManager : MonoBehaviour
         jauge = new Jauge(startingJauge);
     }
 
-    void OnEnable()
-    {
-        InkDialogueManager.OnCreateStory += BindInkFunctions;
-    }
-
-    void OnDisable()
-    {
-        InkDialogueManager.OnCreateStory -= BindInkFunctions;
-    }
-
-    private void BindInkFunctions(Story story)
-    {
-        story.BindExternalFunction<int>("ChangeValue", ChangeValue, false);
-        story.BindExternalFunction<int>("SetComfortThisPNJ", InialiseComfort, false);
-    }
-
     void Start()
     {
         Refresh();
