@@ -71,6 +71,7 @@ public class JaugeManager : MonoBehaviour
     public void InialiseComfort(int comfort)
     {
         startingJauge = comfort;
+        jauge = new Jauge(comfort);
         Refresh();
         Debug.Log("Default comfort pour cette PNJ est" + jauge.Value);
     }

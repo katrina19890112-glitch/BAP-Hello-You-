@@ -1,5 +1,4 @@
-VAR comfort = 1
-EXTERNAL PlayExplosion()
+VAR comfort = 3
 EXTERNAL ChangeValue(amount)
 EXTERNAL SetComfortThisPNJ(amount)
 
@@ -18,8 +17,8 @@ Phrase4-question1 #CHAR:A:Happy
     reaction de 3er choix  #CHAR:A:Happy 
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant1}
  * 4em choix (mauvaise)
-     ~comfort -= 1
-    ~ChangeValue(-1)
+     ~comfort -= 2
+    ~ChangeValue(-2)
     reaction de 4er choix( mauvaise! )  #CHAR:A:CloseEye
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant1}
 
@@ -78,14 +77,16 @@ Tes Notes de comfort est{comfort}! #CHAR:A:Happy
 -> DONE
 
 ===ColereDialogue ===
-~ PlayExplosion()
-EXPLOITION! #CHAR:B:Happy
-merdre #CHAR:B:Happy
-Change le jauge manuellemment pour test #CHAR:A:Happy 
+EXPLOITION!merdre #CHAR:A:Happy #FX:Explosion
+JE SUIS 2EM PNJ！！Change le jauge manuellemment pour test #CV:
+
+
+#FX:ShowJauge
+Change le jauge manuellemment pour test #CHAR:B:Happy 
 ~comfort = 2
 ~SetComfortThisPNJ(comfort)
 ~ChangeValue(0)
-Tes Notes de comfort est{comfort}! #CHAR:A:Happy 
+Default comfort pour 2em PNJ est{comfort}! #CHAR:B:Happy 
 
 
 -> DONE

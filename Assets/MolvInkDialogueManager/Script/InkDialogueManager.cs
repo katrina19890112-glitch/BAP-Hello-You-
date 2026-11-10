@@ -46,6 +46,7 @@ public class InkDialogueManager : MonoBehaviour
 
     private string savePath;
     private const string SaveFileName = "01.json";
+    private bool hideJauge = false;
 
     [Serializable]
     public class AllExpressions
@@ -205,6 +206,7 @@ public class InkDialogueManager : MonoBehaviour
         string characterName = "";
         int characterPos = 1;
         currentLineText = content;
+        bool explode = false;
 
         //separate the tags and get the character name and expression
         for (int i = 0; i < tags.Count; i++)
@@ -216,6 +218,13 @@ public class InkDialogueManager : MonoBehaviour
             
             tagSplit = tags[i].Trim().Split(":");
 
+            if (tagSplit[0] == "FX")
+            {
+                if (tagSplit[1] == "Explosion") explode = true;
+                else if (tagSplit[1] == "ShowJauge") hideJauge = false;
+                continue;
+            }
+
             //if the tag is named CV, then display the CV panel and inactive dialogue box and jauge panel
             if (tagSplit[0] == "CV")
             {
@@ -223,6 +232,7 @@ public class InkDialogueManager : MonoBehaviour
                 dialogueBox.gameObject.SetActive(false);
                 jaugePanel.gameObject.SetActive(false);
                 pausePanel.gameObject.SetActive(false);
+                characterBox.gameObject.SetActive(false);
 
                 //display the cv text of this line in the cv panel
                 cvPanel.Find("Text").GetComponent<TMP_Text>().text = content;
@@ -234,8 +244,9 @@ public class InkDialogueManager : MonoBehaviour
             {
                 cvPanel.gameObject.SetActive(false);
                 dialogueBox.gameObject.SetActive(true);
-                jaugePanel.gameObject.SetActive(true);
+                jaugePanel.gameObject.SetActive(!hideJauge);
                 pausePanel.gameObject.SetActive(true);
+                characterBox.gameObject.SetActive(true);
                 jaugeListener.StartListening(story);
                 //if it is Character tag
                 if (tagSplit[0] == "CHAR")
@@ -298,6 +309,12 @@ public class InkDialogueManager : MonoBehaviour
 
         }
 
+        if (explode)
+        {
+            hideJauge = true;
+            jaugePanel.gameObject.SetActive(false);
+            PlayExplosion();
+        }
     }
 
     //display text with typing effect animation
