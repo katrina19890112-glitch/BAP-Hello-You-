@@ -68,10 +68,12 @@ Phrase12-question3 #CHAR:A:Happy
 phrase generale suivant 3-1 #CHAR:B:Happy
 phrase generale suivant 3-2 #CHAR:A:Happy 
 Tes Notes de comfort est{comfort}!
-Change le jauge manuellemment pour test #CHAR:A:Happy 
+JE SUIS 2EM PNJ！！Change le jauge manuellemment pour test #CV:
+
 ~comfort = 2
 ~SetComfortThisPNJ(comfort)
-~ChangeValue(0)
+#FX:ShowJauge
+Change le jauge manuellemment pour test #CHAR:B:Happy 
 Tes Notes de comfort est{comfort}! #CHAR:A:Happy 
 
 -> DONE
@@ -80,12 +82,10 @@ Tes Notes de comfort est{comfort}! #CHAR:A:Happy
 EXPLOITION!merdre #CHAR:A:Happy #FX:Explosion
 JE SUIS 2EM PNJ！！Change le jauge manuellemment pour test #CV:
 
-
-#FX:ShowJauge
-Change le jauge manuellemment pour test #CHAR:B:Happy 
 ~comfort = 2
 ~SetComfortThisPNJ(comfort)
-~ChangeValue(0)
+#FX:ShowJauge
+Change le jauge manuellemment pour test #CHAR:B:Happy 
 Default comfort pour 2em PNJ est{comfort}! #CHAR:B:Happy 
 
 
