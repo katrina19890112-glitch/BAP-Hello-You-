@@ -1,5 +1,6 @@
 using UnityEngine;
 using TMPro;
+using UnityEngine.SceneManagement;
 
 public class Timer : MonoBehaviour
 {
@@ -17,9 +18,19 @@ public class Timer : MonoBehaviour
         int seconds = Mathf.FloorToInt(currentTime % 60);
         if (currentTime > 1)
         {
-            currentTime -= Time.deltaTime;
+            currentTime -= Time.deltaTime; 
+        }
+        else
+        {
+            TheEndOfTime();
         }
 
         timerText.text = string.Format("{0:00}:{01:00}", minutes, seconds);
     }
+
+    void TheEndOfTime()
+    {
+        SceneManager.LoadScene("LevelSelector");
+    }
+    
 }

@@ -100,10 +100,17 @@ public class LevelManager : MonoBehaviour
     void ActionRetardee()
     {
         currentLevel.isCompleted = true;
-        currentLevel.ClientHappy = NumberHappy;
-        if (NumberHappy == 3)
+        if (currentLevel.ClientHappy < NumberHappy)
+        {
+            currentLevel.ClientHappy = NumberHappy;
+        }
+        if (currentLevel.ClientHappy == 3)
         {
             currentLevel.isGold = true;
+        }
+        else
+        {
+            currentLevel.isGold = false;
         }
         SaveLevel(currentLevel);
 
