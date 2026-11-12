@@ -8,6 +8,7 @@ using TMPro;
 using Path = System.IO.Path;
 using System.IO;
 using UnityEngine.Video;
+using Unity.VisualScripting;
 
 
 public class InkDialogueManager : MonoBehaviour
@@ -39,6 +40,7 @@ public class InkDialogueManager : MonoBehaviour
     private Transform cvPanel;
     private Transform jaugePanel;
     private Transform pausePanel;
+    private Transform canContinueIcon;
     private List<Transform> characterImages=new List<Transform>();
     private List<string> charactersPos=new List<string>();
     [SerializeField]
@@ -98,6 +100,7 @@ public class InkDialogueManager : MonoBehaviour
         cvPanel = canvas.Find("CV Panel");
         jaugePanel = canvas.Find("Jauge");
         pausePanel = canvas.Find("Pause");
+        canContinueIcon = dialogueBox.Find("ContinueIcon");
 
         for (int i = 0; i < characterBox.childCount;i++)
         {
@@ -144,6 +147,7 @@ public class InkDialogueManager : MonoBehaviour
     {
         if (story.canContinue)
         {
+            dialogueBox.gameObject.SetActive(true);
             choiceBox.gameObject.SetActive(false);
             string text = story.Continue();
             // This removes any white space from the text.
@@ -156,6 +160,7 @@ public class InkDialogueManager : MonoBehaviour
         else if ((story.currentChoices.Count > 0))
         {
             choiceBox.gameObject.SetActive(true) ;
+            dialogueBox.gameObject.SetActive(false);
             if (story.currentChoices.Count > choiceBox.childCount)
             {
                 Transform newButton = Instantiate(choiceButton,choiceBox);
@@ -323,6 +328,7 @@ public class InkDialogueManager : MonoBehaviour
         //empty the dialogue text
         dialogueBoxText.GetComponent<TMP_Text>().text ="";
         canContinueToNextLine = false;
+        canContinueIcon.gameObject.SetActive(false);
         //display each letter one at a time
         foreach (char letter in line.ToCharArray())
         {
@@ -330,6 +336,7 @@ public class InkDialogueManager : MonoBehaviour
             yield return new WaitForSeconds(typingSpeed);
         }
         canContinueToNextLine = true;
+        canContinueIcon.gameObject.SetActive(true);
     }
 
 
@@ -356,6 +363,7 @@ public class InkDialogueManager : MonoBehaviour
             }
             dialogueBoxText.GetComponent<TMP_Text>().text = currentLineText;
             canContinueToNextLine = true;
+            canContinueIcon.gameObject.SetActive(true);
         }
         else
         {
