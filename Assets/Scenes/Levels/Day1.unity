@@ -1460,6 +1460,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -15
       objectReference: {fileID: 0}
+    - target: {fileID: 2096749522890437019, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: bff2bd4795ed47c4aa93d9d7145fdf9f, type: 2}
+    - target: {fileID: 2096749522890437019, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2207021898859383223, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -1524,6 +1532,14 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: -15
       objectReference: {fileID: 0}
+    - target: {fileID: 6391564138473228282, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: bff2bd4795ed47c4aa93d9d7145fdf9f, type: 2}
+    - target: {fileID: 6391564138473228282, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6703158665558826593, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
       propertyPath: m_text
       value: Attend 1er pnj
@@ -1533,12 +1549,36 @@ PrefabInstance:
       value: 72
       objectReference: {fileID: 0}
     - target: {fileID: 6703158665558826593, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: bff2bd4795ed47c4aa93d9d7145fdf9f, type: 2}
+    - target: {fileID: 6703158665558826593, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
+      propertyPath: m_fontStyle
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6703158665558826593, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
+      propertyPath: m_sharedMaterial
+      value: 
+      objectReference: {fileID: -4043788386456621652, guid: bff2bd4795ed47c4aa93d9d7145fdf9f, type: 2}
+    - target: {fileID: 6703158665558826593, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
       propertyPath: m_enableAutoSizing
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6703158665558826593, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6867710561794344733, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
       propertyPath: m_Name
       value: Ink Dialogue Manager
+      objectReference: {fileID: 0}
+    - target: {fileID: 7200448764406240861, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
+      propertyPath: m_fontAsset
+      value: 
+      objectReference: {fileID: 11400000, guid: bff2bd4795ed47c4aa93d9d7145fdf9f, type: 2}
+    - target: {fileID: 7200448764406240861, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
+      propertyPath: m_hasFontAssetChanged
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8739458118270744574, guid: c9dff0bdde95e2245a84005c56f979c6, type: 3}
       propertyPath: m_LocalPosition.x

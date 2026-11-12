@@ -1898,10 +1898,10 @@ RectTransform:
   m_Children: []
   m_Father: {fileID: 73922547}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 1, y: 1}
+  m_AnchorMin: {x: 0.5, y: 0}
+  m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: 1920, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1384404944
 MonoBehaviour:
@@ -2334,6 +2334,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 2139064943}
     m_Modifications:
+    - target: {fileID: 700334525486165566, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_Type
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 700334525486165566, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -3210677116829738895, guid: fac2ae948f9616441bfc5c062940fb6b, type: 3}
     - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_fontSize
       value: 36
@@ -2371,6 +2379,10 @@ PrefabInstance:
       value: 1801810542
       objectReference: {fileID: 0}
     - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_Transition
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_TargetGraphic
       value: 
       objectReference: {fileID: 9065427793746780117}
@@ -2378,6 +2390,18 @@ PrefabInstance:
       propertyPath: m_Colors.m_DisabledColor.a
       value: 0.5921569
       objectReference: {fileID: 0}
+    - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_SpriteState.m_PressedSprite
+      value: 
+      objectReference: {fileID: 3999923562789710992, guid: 45e3477ffd6263b44b98e4b48bdb9404, type: 3}
+    - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_SpriteState.m_SelectedSprite
+      value: 
+      objectReference: {fileID: 3999923562789710992, guid: 45e3477ffd6263b44b98e4b48bdb9404, type: 3}
+    - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_SpriteState.m_HighlightedSprite
+      value: 
+      objectReference: {fileID: 3999923562789710992, guid: 45e3477ffd6263b44b98e4b48bdb9404, type: 3}
     - target: {fileID: 3075853831225077691, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
       value: 1
