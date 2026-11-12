@@ -50,7 +50,6 @@ public class LevelManager : MonoBehaviour
         }
     }
 
-    // Permet de récupérer le nombre de ClientHappy d'un niveau via son ID
     public int GetClientHappyByID(int targetID)
     {
         foreach (Level level in levelsList)
@@ -61,7 +60,6 @@ public class LevelManager : MonoBehaviour
             }
         }
 
-    // Sécurité : si aucun niveau avec cet ID n'est trouvé dans la liste
     Debug.LogWarning("Aucun niveau trouvé avec l'ID : " + targetID);
     return 0;
 }
