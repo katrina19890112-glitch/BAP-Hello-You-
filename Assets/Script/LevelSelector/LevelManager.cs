@@ -33,7 +33,6 @@ public class LevelManager : MonoBehaviour
         }
     }
 
-    // Applique la sauvegarde JSON aux niveaux
     void LoadProgress()
     {
         saveData = SaveSystem.Load();
@@ -50,6 +49,22 @@ public class LevelManager : MonoBehaviour
             }
         }
     }
+
+    // Permet de récupérer le nombre de ClientHappy d'un niveau via son ID
+    public int GetClientHappyByID(int targetID)
+    {
+        foreach (Level level in levelsList)
+        {
+            if (level.levelID == targetID)
+            {
+                return level.ClientHappy;
+            }
+        }
+
+    // Sécurité : si aucun niveau avec cet ID n'est trouvé dans la liste
+    Debug.LogWarning("Aucun niveau trouvé avec l'ID : " + targetID);
+    return 0;
+}
 
     void SaveLevel(Level level)
     {

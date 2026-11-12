@@ -7,7 +7,7 @@ public class GameManager : MonoBehaviour
     public void ToNextScene()
     {
         // Load the menu screen scene
-        SceneManager.LoadScene("LevelSelector");
+        SceneManager.LoadScene("Menu");
     }
 
 // Start is called once before the first execution of Update after the MonoBehaviour is created
