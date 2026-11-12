@@ -3,21 +3,21 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
-
 public class LevelManager : MonoBehaviour
 {
-    static public LevelManager instance {get; private set;}
+    static public LevelManager instance { get; private set; }
 
-    [Header ("In Game Variable")]
+    [Header("In Game Variable")]
     public bool DayFinish = false;
     public bool finishLevel = false;
     public Level currentLevel;
     public AudioClip winSFX;
     public int NumberHappy = 0;
-    
 
-    [Header ("In Level Selector variable")]
+    [Header("In Level Selector variable")]
     public List<Level> levelsList;
+
+    private SaveData saveData;
 
     void Awake()
     {
@@ -25,11 +25,39 @@ public class LevelManager : MonoBehaviour
         {
             instance = this;
             DontDestroyOnLoad(gameObject);
+            LoadProgress();
         }
         else
         {
             Destroy(gameObject);
         }
+    }
+
+    // Applique la sauvegarde JSON aux niveaux
+    void LoadProgress()
+    {
+        saveData = SaveSystem.Load();
+
+        foreach (Level level in levelsList)
+        {
+            LevelSaveData data = saveData.GetLevel(level.levelID);
+            if (data != null)
+            {
+                level.isUnlocked = data.isUnlocked;
+                level.isCompleted = data.isCompleted;
+                level.isGold = data.isGold;
+                level.ClientHappy = data.clientHappy;
+            }
+        }
+    }
+
+    void SaveLevel(Level level)
+    {
+        LevelSaveData data = saveData.GetOrCreateLevel(level.levelID);
+        data.isUnlocked = level.isUnlocked;
+        data.isCompleted = level.isCompleted;
+        data.isGold = level.isGold;
+        data.clientHappy = level.ClientHappy;
     }
 
     public void ReachStar()
@@ -39,7 +67,7 @@ public class LevelManager : MonoBehaviour
 
     void Update()
     {
-        if(DayFinish && !finishLevel)
+        if (DayFinish && !finishLevel)
         {
             SoundFXManager.instance.PlaySoundFx(winSFX, transform, 1f);
             finishLevel = true;
@@ -50,7 +78,7 @@ public class LevelManager : MonoBehaviour
     public void ClientHappy()
     {
         NumberHappy++;
-        if(NumberHappy > 3)
+        if (NumberHappy > 3)
         {
             NumberHappy = 3;
         }
@@ -59,41 +87,28 @@ public class LevelManager : MonoBehaviour
     void ActionRetardee()
     {
         currentLevel.isCompleted = true;
-        PlayerData.SetBool("currentLevel.isCompleted", true);
-        if(currentLevel != levelsList[levelsList.Count - 1])
+        currentLevel.ClientHappy = NumberHappy;
+        if (NumberHappy == 3)
         {
-        levelsList[levelsList.IndexOf(currentLevel) + 1].isUnlocked = true;
-        PlayerData.SetBool("levelsList[levelsList.IndexOf(currentLevel) + 1].isUnlocked", true);
+            currentLevel.isGold = true;
         }
-        if(NumberHappy == 3)
+        SaveLevel(currentLevel);
+
+        int index = levelsList.IndexOf(currentLevel);
+        if (index < levelsList.Count - 1)
         {
-            levelsList[levelsList.IndexOf(currentLevel)].isGold = true;
-            PlayerData.SetBool("levelsList[levelsList.IndexOf(currentLevel)].isGold", true);
-            levelsList[levelsList.IndexOf(currentLevel)].ClientHappy = 3;
-            PlayerPrefs.SetInt("levelsList[levelsList.IndexOf(currentLevel)].ClientHappy", 3);
+            Level next = levelsList[index + 1];
+            next.isUnlocked = true;
+            SaveLevel(next);
         }
-        else if(NumberHappy == 2)
-        {
-            levelsList[levelsList.IndexOf(currentLevel)].ClientHappy = 2;
-            PlayerPrefs.SetInt("levelsList[levelsList.IndexOf(currentLevel)].ClientHappy", 2);
-        }
-        else if(NumberHappy == 1)
-        {
-            levelsList[levelsList.IndexOf(currentLevel)].ClientHappy = 1;
-            PlayerPrefs.SetInt("levelsList[levelsList.IndexOf(currentLevel)].ClientHappy", 1);
-        }
-        else if(NumberHappy == 0)
-        {
-            levelsList[levelsList.IndexOf(currentLevel)].ClientHappy = 0;
-            PlayerPrefs.SetInt("levelsList[levelsList.IndexOf(currentLevel)].ClientHappy", 0);
-        }
+
+        SaveSystem.Save(saveData);
+
         DayFinish = false;
         finishLevel = false;
-        StartCoroutine(changement());
         NumberHappy = 0;
+        StartCoroutine(changement());
     }
-
-
 
     IEnumerator changement()
     {

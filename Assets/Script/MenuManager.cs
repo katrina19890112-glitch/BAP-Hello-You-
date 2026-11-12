@@ -1,11 +1,13 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.Collections;
 
 public class MenuManager : MonoBehaviour
 {
     public GameObject menuCredits;
     public GameObject menuSettings;
     public GameObject menuSecurity;
+    public GameObject menuexit;
 
     public void Settings()
     {
@@ -34,8 +36,9 @@ public class MenuManager : MonoBehaviour
 
     public void ResetPlayerData()
     {
-        PlayerPrefs.DeleteAll();
+        SaveSystem.Delete();
         menuSecurity.SetActive(false);
+        StartCoroutine(ExitSave());
     }
 
     public void Security()
@@ -51,6 +54,13 @@ public class MenuManager : MonoBehaviour
     public void LevelSelectorMenu()
     {
         SceneManager.LoadScene("LevelSelector");
+    }
+
+    IEnumerator ExitSave()
+    {
+        menuexit.SetActive(true);
+        yield return new WaitForSeconds(3f);
+        ExitGame();
     }
 
     public void ExitGame()
