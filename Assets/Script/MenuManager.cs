@@ -60,7 +60,7 @@ public class MenuManager : MonoBehaviour
     {
         menuexit.SetActive(true);
         yield return new WaitForSeconds(3f);
-        ExitGame();
+        Application.Quit();
     }
 
     public void ExitGame()
