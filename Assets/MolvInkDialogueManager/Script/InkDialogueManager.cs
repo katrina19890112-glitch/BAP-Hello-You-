@@ -192,13 +192,10 @@ public class InkDialogueManager : MonoBehaviour
             if (number == 1) 
             {
                 animCharacter.SetTrigger("Arrive");
-                yield return new WaitForSeconds(1f);
-                animCharacter.SetBool("Arriver", true);
             }
             else if (number == 2) 
             {
                 animCharacter.SetTrigger("Part");
-                animCharacter.SetBool("Arriver", false);
             }
             else if (number == 3) animCharacter.SetTrigger("fade");
             else if (number == 4) animCharacter.SetTrigger("fadeVS");
@@ -393,7 +390,6 @@ public class InkDialogueManager : MonoBehaviour
         tmp.text = "";
         canContinueToNextLine = false;
         canContinueIcon.gameObject.SetActive(false);
-        animCharacter.SetTrigger("Typing");
         try
         {
             foreach (char letter in line.ToCharArray())
