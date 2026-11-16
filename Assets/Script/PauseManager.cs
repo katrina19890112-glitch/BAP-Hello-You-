@@ -30,16 +30,16 @@ public class PauseManager : MonoBehaviour
 
     public void Reprendre()
     {
-        menuPause.SetActive(false);
         Time.timeScale = 1f;
+        menuPause.SetActive(false);
     }
 
 
     public void ClosePauseMenu()
     {
+        Time.timeScale = 1f;
         menuPause.SetActive(false);
         menuSettings.SetActive(false);
-        Time.timeScale = 1f;
     }
     public void Settings()
     {

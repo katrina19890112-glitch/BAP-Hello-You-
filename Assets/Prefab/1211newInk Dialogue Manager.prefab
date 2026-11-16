@@ -3685,6 +3685,8 @@ MonoBehaviour:
     - expression: Happy
       img: {fileID: 0}
   typingSpeed: 0.04
+  animCharacter: {fileID: 0}
+  Picture: {fileID: 0}
   sfxSource: {fileID: 0}
   explosionClip: {fileID: 8300000, guid: ddfc1ffd257e82f49ab034987a6f0f93, type: 3}
   explosionVideo: {fileID: 880107719820700733}
