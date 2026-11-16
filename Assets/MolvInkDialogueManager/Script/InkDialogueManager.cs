@@ -67,6 +67,8 @@ public class InkDialogueManager : MonoBehaviour
 
     }
 
+    public GameObject Picture;
+
     [Header("SFX")]
     [SerializeField] private AudioSource sfxSource;
     [SerializeField] private AudioClip explosionClip;
@@ -128,6 +130,8 @@ public class InkDialogueManager : MonoBehaviour
         JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
         if (jaugeManager != null)
         {
+            //story.BindExternalFunction<>("FirstAnim", PremAnim);
+            story.BindExternalFunction<int>("ChangeImage", ChangeImage);
             story.BindExternalFunction<int>("ChangeValue", jaugeManager.ChangeValue);
             story.BindExternalFunction<int>("SetComfortThisPNJ", jaugeManager.InialiseComfort);
         }
@@ -141,6 +145,23 @@ public class InkDialogueManager : MonoBehaviour
         if (OnCreateStory != null) OnCreateStory(story);
         ContinueStory();
     }
+
+    public void ChangeImage(int number)
+    {
+        if(number == 1)
+        {
+            Picture.SetActive(true);
+        }
+        else if(number == 2)
+        {
+            Picture.SetActive(false);
+        }
+    }
+
+    //public void PremAnim()
+    //{
+        
+    //}
 
     public void ContinueStory()
     {

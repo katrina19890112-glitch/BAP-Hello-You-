@@ -1,12 +1,15 @@
 VAR comfort = 3
+EXTERNAL ChangeImage(amount)
 EXTERNAL ChangeValue(amount)
 EXTERNAL SetComfortThisPNJ(amount)
 
 ~SetComfortThisPNJ(comfort)
 Hello, You ! est un jeu visual novel de choix de dialogues dans lequel le joueur accueille les nouveaux voyageurs qui arrivent sur l’île de Catacoac dans un aéroport.Le gameplay repose sur un jeu de choix et de mémoire : utilisez les informations sur chaque passager pour interagir judicieusement, maintenir sa jauge de confort et le convaincre de rester.Hello, You ! cherche à avoir une ambiance complètement absurde et des situations inédites entre les personnages, dans le but de passer un bon moment sans prise de tête. #CV:
 Phrase2 pour test plus longue et longue et longue et longue #CHAR:A:Happy 
+~ChangeImage(1)
 Phrase3 pour test plus longue et longue et longue et longue #CHAR:VOUS:Happy 
 Phrase4-question1 #CHAR:A:Happy 
+~ChangeImage(2)
  * 1er choix (bon)
     reaction de 1er choix( bon! content!)  #CHAR:A:Happy 
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant1}
