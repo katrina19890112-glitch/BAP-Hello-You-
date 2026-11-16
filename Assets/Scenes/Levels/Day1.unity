@@ -256,7 +256,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 435847886}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
@@ -265,7 +265,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -5.0838, y: 385.00006}
+  m_AnchoredPosition: {x: -5.0838, y: 384.99997}
   m_SizeDelta: {x: 1204.6, y: 1850}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &435847888
@@ -1152,6 +1152,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 954790093}
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
+      propertyPath: typingSpeed
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: animCharacter
       value: 
       objectReference: {fileID: 251940995}
@@ -1248,7 +1252,7 @@ PrefabInstance:
     - {fileID: 8747098496602984597, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 5269763883119364171, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
-      insertIndex: -1
+      insertIndex: 6
       addedObject: {fileID: 435847887}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 794842042696200166, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}

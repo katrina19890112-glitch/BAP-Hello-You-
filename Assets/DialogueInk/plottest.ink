@@ -3,6 +3,7 @@ EXTERNAL ChangeImage(amount)
 EXTERNAL AnimPerso(amount)
 EXTERNAL ChangeValue(amount)
 EXTERNAL SetComfortThisPNJ(amount)
+EXTERNAL HappyPlus()
 
 ~SetComfortThisPNJ(comfort)
 Hello, You ! est un jeu visual novel de choix de dialogues dans lequel le joueur accueille les nouveaux voyageurs qui arrivent sur l’île de Catacoac dans un aéroport.Le gameplay repose sur un jeu de choix et de mémoire : utilisez les informations sur chaque passager pour interagir judicieusement, maintenir sa jauge de confort et le convaincre de rester.Hello, You ! cherche à avoir une ambiance complètement absurde et des situations inédites entre les personnages, dans le but de passer un bon moment sans prise de tête. #CV:
@@ -50,7 +51,6 @@ Phrase8-question2 #CHAR:A:Happy
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant2}
 ===phraseGenegaleSuivant2===
 Phrase9 #CHAR:A:Happy
-~AnimPerso(2)
 Phrase10 #CHAR:A:Happy 
 Phrase11 #CHAR:A:Happy
 Phrase12-question3 #CHAR:A:Happy 
@@ -72,9 +72,14 @@ Phrase12-question3 #CHAR:A:Happy
 ===phraseGenegaleSuivant3===
 phrase generale suivant 3-1 #CHAR:B:Happy
 phrase generale suivant 3-2 #CHAR:A:Happy 
+~AnimPerso(2)
 Tes Notes de comfort est{comfort}!
-JE SUIS 2EM PNJ！！Change le jauge manuellemment pour test #CV:
+JE SUIS 2EM PNJ！！Change le jauge manuellemment pour test #CV:#CHAR:B:Happy
 
+~AnimPerso(1)
+phrase generale suivant 4-1 #CHAR:B:Happy
+phrase generale suivant 4-2 #CHAR:B:Happy 
+~AnimPerso(2)
 ~comfort = 2
 ~SetComfortThisPNJ(comfort)
 #FX:ShowJauge

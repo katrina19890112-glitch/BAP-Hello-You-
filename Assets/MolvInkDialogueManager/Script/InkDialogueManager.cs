@@ -133,20 +133,34 @@ public class InkDialogueManager : MonoBehaviour
     void StartStory()
     {
         story = new Story(inkJSONAsset.text);
+
+        // Toujours disponibles
+        story.BindExternalFunction<int>("ChangeImage", ChangeImage);
+        story.BindExternalFunction<int>("AnimPerso", AnimPerso);
+        story.BindExternalFunction("PlayExplosion", () => PlayExplosion());
+
         JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
+        LevelManager levelManager = FindAnyObjectByType<LevelManager>();
         if (jaugeManager != null)
         {
-            story.BindExternalFunction<int>("ChangeImage", ChangeImage);
-            story.BindExternalFunction<int>("AnimPerso", AnimPerso);
             story.BindExternalFunction<int>("ChangeValue", jaugeManager.ChangeValue);
             story.BindExternalFunction<int>("SetComfortThisPNJ", jaugeManager.InialiseComfort);
         }
         else
         {
-            Debug.LogError("JaugeManager not found in the scene, external function binding failed!");
+            Debug.LogError("JaugeManager not found in the scene!");
+        }
+        if (levelManager != null)
+        {
+            story.BindExternalFunction("HappyPlus", levelManager.ClientHappy);
+        }
+        else
+        {
+            Debug.LogError("JaugeManager not found in the scene!");
         }
         // Bind the PlayExplosion function to the story ink file, so it can be called from the ink script
         story.BindExternalFunction("PlayExplosion", () => PlayExplosion());
+        story.BindExternalFunction<int>("AnimPerso", AnimPerso);
         jaugeListener.StartListening(story);
         if (OnCreateStory != null) OnCreateStory(story);
         ContinueStory();
@@ -164,28 +178,31 @@ public class InkDialogueManager : MonoBehaviour
         }
     }
 
-    public void AnimPerso(int number)
-    {
-        if (animCharacter == null)
+        public void AnimPerso(int number)
         {
-            Debug.LogError("animCharacter n'est pas assigné dans l'Inspector !");
-            return;
-        }
-        if (animCharacter.runtimeAnimatorController == null)
-        {
-            Debug.LogError("L'Animator de '" + animCharacter.name + "' n'a pas de Controller assigné !", animCharacter);
-            return;
+            StartCoroutine(AnimPersoDelayed(number));
         }
 
-        if (number == 1)
+        private IEnumerator AnimPersoDelayed(int number)
         {
-            animCharacter.SetTrigger("Arrive");
+            yield return null;
+
+            if (!animCharacter.gameObject.activeInHierarchy) yield break;
+
+            if (number == 1) 
+            {
+                animCharacter.SetTrigger("Arrive");
+                yield return new WaitForSeconds(1f);
+                animCharacter.SetBool("Arriver", true);
+            }
+            else if (number == 2) 
+            {
+                animCharacter.SetTrigger("Part");
+                animCharacter.SetBool("Arriver", false);
+            }
+            else if (number == 3) animCharacter.SetTrigger("fade");
+            else if (number == 4) animCharacter.SetTrigger("fadeVS");
         }
-        else if (number == 2)
-        {
-            animCharacter.SetTrigger("Part");
-        }
-}
 
     public void ContinueStory()
     {
@@ -376,12 +393,14 @@ public class InkDialogueManager : MonoBehaviour
         tmp.text = "";
         canContinueToNextLine = false;
         canContinueIcon.gameObject.SetActive(false);
+        animCharacter.SetTrigger("Typing");
         try
         {
             foreach (char letter in line.ToCharArray())
             {
                 tmp.text += letter;
                 await Awaitable.WaitForSecondsAsync(typingSpeed, token);
+                
             }
         }
 
