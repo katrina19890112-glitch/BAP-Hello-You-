@@ -12,7 +12,7 @@ Phrase2 pour test plus longue et longue et longue et longue #CHAR:A:Happy
 ~ChangeImage(1)
 Phrase3 pour test plus longue et longue et longue et longue #CHAR:VOUS:Happy 
 Phrase4-question1 #CHAR:A:Happy 
-~ChangeImage(2)
+~ChangeImage(0)
  * 1er choix (bon)
     reaction de 1er choix( bon! content!)  #CHAR:A:Happy 
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant1}

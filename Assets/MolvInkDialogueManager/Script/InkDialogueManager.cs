@@ -71,7 +71,16 @@ public class InkDialogueManager : MonoBehaviour
 
     }
 
-    public GameObject Picture;
+    [Header("Pictures")]
+    [SerializeField] private Image pictureDisplay;          // L'Image UI qui affiche l'illustration
+    [SerializeField] private List<PictureEntry> pictures = new List<PictureEntry>();
+
+    [Serializable]
+    public class PictureEntry
+    {
+        public int id;          // Le numéro appelé depuis Ink
+        public Sprite sprite;   // L'image associée
+    }
 
     [Header("SFX")]
     [SerializeField] private AudioSource sfxSource;
@@ -168,15 +177,24 @@ public class InkDialogueManager : MonoBehaviour
 
     public void ChangeImage(int number)
     {
-        if(number == 1)
+        if (number <= 0)
         {
-            Picture.SetActive(true);
+            pictureDisplay.gameObject.SetActive(false);
+            return;
         }
-        else if(number == 2)
+
+        foreach (PictureEntry entry in pictures)
         {
-            Picture.SetActive(false);
+            if (entry.id == number)
+            {
+                pictureDisplay.sprite = entry.sprite;
+                pictureDisplay.gameObject.SetActive(true);
+                return;
+            }
         }
-    }
+
+    Debug.LogWarning("ChangeImage : aucune image avec l'id " + number);
+}
 
         public void AnimPerso(int number)
         {
