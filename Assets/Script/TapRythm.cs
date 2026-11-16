@@ -1,111 +1,110 @@
-using System.Collections;
+using System;
 using System.Collections.Generic;
+using System.Threading;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class ButtonColorList : MonoBehaviour
+public class TapRythm : MonoBehaviour
 {
-    [SerializeField] private Button[] buttons = new Button[4];
-    [SerializeField] private Color[] colors = { Color.red, Color.blue, Color.yellow, Color.magenta };
-    [SerializeField] private Color flashColor = Color.green;
-    [SerializeField] private Color errorColor = Color.black;
-    [SerializeField] private float flashDuration = 0.4f;
-    [SerializeField] private float pauseBetween = 0.2f;
-    [SerializeField] private int maxRounds = 4;
-
+    [SerializeField] private Button[] boutons = new Button[4];
+    private Color couleurClignotement = Color.green;
+    private Color couleurErreur = Color.black;
+    private float dureeClignotement = 0.4f;
+    private float pauseEntreCouleurs = 0.2f;
+    public int nombreMaximumManches = 4;
+    public bool TimePause = true;
     private readonly List<int> sequence = new List<int>();
-    private int inputIndex;
-    private bool acceptInput;
+    private AwaitableCompletionSource<int> clicEnAttente;
 
     private void Start()
     {
-        for (int i = 0; i < buttons.Length; i++)
+        for (int i = 0; i < boutons.Length; i++)
         {
-            int index = i;
-            buttons[index].onClick.AddListener(() => OnButtonClicked(index));
+            int indice = i;
+            boutons[indice].onClick.AddListener(
+                () => clicEnAttente?.TrySetResult(indice)
+            );
         }
-
-        StartGame();
+        if (TimePause)
+        {
+        Time.timeScale = 0f;
+        }
+        _ = GameLoop(destroyCancellationToken);
     }
 
-    private void StartGame()
+    private async Awaitable GameLoop(CancellationToken token)
     {
-        StopAllCoroutines();
-        sequence.Clear();
-        StartCoroutine(NextRound());
-    }
-
-    private IEnumerator NextRound()
-    {
-        acceptInput = false;
-        sequence.Add(Random.Range(0, buttons.Length));
-        yield return new WaitForSeconds(0.6f);
-
-        foreach (int index in sequence)
+        try
         {
-            yield return Flash(index, flashColor);
-            yield return new WaitForSeconds(pauseBetween);
-        }
-
-        inputIndex = 0;
-        acceptInput = true;
-    }
-
-    private void OnButtonClicked(int index)
-    {
-        if (!acceptInput) return;
-
-        if (index != sequence[inputIndex])
-        {
-            acceptInput = false;
-            StartCoroutine(FailAndRestart(index));
-            return;
-        }
-
-        StartCoroutine(Flash(index, flashColor));
-        inputIndex++;
-
-        if (inputIndex >= sequence.Count)
-        {
-            acceptInput = false;
-
-            if (sequence.Count >= maxRounds)
+            while (true)
             {
-                Debug.Log("Gagné !");
-                StartCoroutine(RestartAfterDelay());
-                gameObject.SetActive(false);
+                sequence.Clear();
+                bool erreur = false;
+                while (!erreur && sequence.Count < nombreMaximumManches)
+                {
+                    sequence.Add(UnityEngine.Random.Range(0, boutons.Length));
+                    await Attendre(0.6f, token);
+                    foreach (int indice in sequence)
+                    {
+                        await Clignoter(indice, couleurClignotement, token);
+                        await Attendre(pauseEntreCouleurs, token);
+                    }
+                    foreach (int indiceAttendu in sequence)
+                    {
+                        int indiceClique = await AttendreClic();
+                        if (indiceClique != indiceAttendu)
+                        {
+                            await Clignoter(indiceClique, couleurErreur, token);
+                            erreur = true;
+                            break;
+                        }
+                        _ = Clignoter(indiceClique, couleurClignotement, token);
+                    }
+                }
+
+                if (!erreur)
+                    break;
             }
-            else
-            {
-                StartCoroutine(NextRound());
-            }
+
+            Debug.Log("Gagné !");
+            Time.timeScale = 1f;
+            gameObject.SetActive(false);
+        }
+        catch (OperationCanceledException) { }
+    }
+    private async Awaitable<int> AttendreClic()
+    {
+        clicEnAttente = new AwaitableCompletionSource<int>();
+        int resultat = await clicEnAttente.Awaitable;
+        clicEnAttente = null;
+        return resultat;
+    }
+
+    private async Awaitable Clignoter(int indice, Color couleur, CancellationToken jeton)
+    {
+        ChangerCouleur(indice, couleur);
+        await Attendre(dureeClignotement, jeton);
+        ChangerCouleur(indice, Color.white);
+    }
+
+    private static async Awaitable Attendre(float secondes, CancellationToken jeton)
+    {
+        float tempsFin = Time.unscaledTime + secondes;
+        while (Time.unscaledTime < tempsFin)
+        {
+            await Awaitable.NextFrameAsync(jeton);
         }
     }
 
-    private IEnumerator FailAndRestart(int index)
+    public void ChangerCouleur(int indice, Color couleur)
     {
-        yield return Flash(index, errorColor);
-        sequence.Clear();
-        StartCoroutine(NextRound());
+        Image image = boutons[indice].GetComponent<Image>();
+        if (image != null)
+            image.color = couleur;
     }
 
-    private IEnumerator RestartAfterDelay()
+    private void OnDestroy()
     {
-        yield return new WaitForSeconds(1f);
-        sequence.Clear();
-        StartCoroutine(NextRound());
-    }
-
-    private IEnumerator Flash(int index, Color color)
-    {
-        SetColor(index, color);
-        yield return new WaitForSeconds(flashDuration);
-        SetColor(index, colors[index % colors.Length]);
-    }
-
-    public void SetColor(int index, Color color)
-    {
-        Image img = buttons[index].GetComponent<Image>();
-        if (img != null) img.color = color;
+        clicEnAttente?.TrySetCanceled();
     }
 }
