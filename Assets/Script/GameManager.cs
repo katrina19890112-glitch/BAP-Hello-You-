@@ -43,7 +43,7 @@ public class GameManager : MonoBehaviour
     public void ToNextScene()
     {
         // Load the menu screen scene
-        SceneManager.LoadScene("Menu");
+        SceneManager.LoadScene("LevelSelector");
     }
 
     // Update is called once per frame
