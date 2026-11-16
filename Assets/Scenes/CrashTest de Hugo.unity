@@ -822,7 +822,7 @@ MonoBehaviour:
   zoomPrefab: {fileID: 5077219080014651167}
   timerPrefab: {fileID: 3001438381961901929}
   rythmePrefab: {fileID: 2003726174}
-  timerDuration: 30
+  timerDuration: 120
   onZoom:
     m_PersistentCalls:
       m_Calls: []
