@@ -49,6 +49,9 @@ public class InkDialogueManager : MonoBehaviour
     private const string SaveFileName = "01.json";
     private bool hideJauge = false;
 
+    [Header("Animations")]
+    public Animator animCharacter;
+
     [Serializable]
     public class AllExpressions
     {
@@ -130,8 +133,8 @@ public class InkDialogueManager : MonoBehaviour
         JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
         if (jaugeManager != null)
         {
-            //story.BindExternalFunction<>("FirstAnim", PremAnim);
             story.BindExternalFunction<int>("ChangeImage", ChangeImage);
+            story.BindExternalFunction<int>("AnimPerso", AnimPerso);
             story.BindExternalFunction<int>("ChangeValue", jaugeManager.ChangeValue);
             story.BindExternalFunction<int>("SetComfortThisPNJ", jaugeManager.InialiseComfort);
         }
@@ -158,10 +161,28 @@ public class InkDialogueManager : MonoBehaviour
         }
     }
 
-    //public void PremAnim()
-    //{
-        
-    //}
+    public void AnimPerso(int number)
+    {
+        if (animCharacter == null)
+        {
+            Debug.LogError("animCharacter n'est pas assigné dans l'Inspector !");
+            return;
+        }
+        if (animCharacter.runtimeAnimatorController == null)
+        {
+            Debug.LogError("L'Animator de '" + animCharacter.name + "' n'a pas de Controller assigné !", animCharacter);
+            return;
+        }
+
+        if (number == 1)
+        {
+            animCharacter.SetTrigger("Arrive");
+        }
+        else if (number == 2)
+        {
+            animCharacter.SetTrigger("Part");
+        }
+}
 
     public void ContinueStory()
     {
