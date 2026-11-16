@@ -396,7 +396,7 @@ public class InkDialogueManager : MonoBehaviour
     private void StartTyping(string line)
     {
         CancelTyping();
-        typingCts = CancellationTokenSource.CreateLinkedTokenSource(destroyCancellationToken);
+        typingCts = new CancellationTokenSource();
         _ = DisplayLineAsync(line, typingCts.Token);
     }
 
