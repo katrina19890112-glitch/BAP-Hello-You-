@@ -8,6 +8,7 @@ using TMPro;
 using Path = System.IO.Path;
 using System.IO;
 using UnityEngine.Video;
+using System.Threading;
 
 
 public class InkDialogueManager : MonoBehaviour
@@ -82,9 +83,11 @@ public class InkDialogueManager : MonoBehaviour
     [SerializeField] private float explosionDelay = 0.5f;
 
     private JaugeListener jaugeListener;
-    private Coroutine displayLineCoroutine;
+    //private Coroutine displayLineCoroutine;
     private bool canContinueToNextLine = true;
     private string currentLineText = "";
+    //token call the stop of awaitable animation of texttyping
+    private CancellationTokenSource typingCts;
 
 
     void Awake()
@@ -344,11 +347,14 @@ public class InkDialogueManager : MonoBehaviour
                 }
 
                 //Change text
-                if (displayLineCoroutine != null)
-                {
-                    StopCoroutine(displayLineCoroutine);
-                }
-                displayLineCoroutine = StartCoroutine(DisplayLine(content));
+                StartTyping(content);
+
+                //old coroutine methode
+                //if (displayLineCoroutine != null)
+                //{
+                //    StopCoroutine(displayLineCoroutine);
+                //}
+                //displayLineCoroutine = StartCoroutine(DisplayLine(content));
                 LogText.GetComponent<TMP_Text>().text += "<color=red>" + characterName + "</color=red>" + "    " + content + " <br>";
 
             }
@@ -364,21 +370,60 @@ public class InkDialogueManager : MonoBehaviour
     }
 
     //display text with typing effect animation
-    private IEnumerator DisplayLine(string line)
+    private async Awaitable DisplayLineAsync(string line, CancellationToken token)
     {
-        //empty the dialogue text
-        dialogueBoxText.GetComponent<TMP_Text>().text ="";
+        TMP_Text tmp = dialogueBoxText.GetComponent<TMP_Text>();
+        tmp.text = "";
         canContinueToNextLine = false;
         canContinueIcon.gameObject.SetActive(false);
-        //display each letter one at a time
-        foreach (char letter in line.ToCharArray())
+        try
         {
-            dialogueBoxText.GetComponent<TMP_Text>().text += letter;
-            yield return new WaitForSeconds(typingSpeed);
+            foreach (char letter in line.ToCharArray())
+            {
+                tmp.text += letter;
+                await Awaitable.WaitForSecondsAsync(typingSpeed, token);
+            }
+        }
+
+        catch (OperationCanceledException)
+        {
+            return;
         }
         canContinueToNextLine = true;
         canContinueIcon.gameObject.SetActive(true);
     }
+
+    private void StartTyping(string line)
+    {
+        CancelTyping();
+        typingCts = CancellationTokenSource.CreateLinkedTokenSource(destroyCancellationToken);
+        _ = DisplayLineAsync(line, typingCts.Token);
+    }
+
+    private void CancelTyping()
+    {
+        if (typingCts == null) return;
+        typingCts.Cancel();     
+        typingCts.Dispose();
+        typingCts = null;
+    }
+
+    //old coroutine methode
+    //private IEnumerator DisplayLine(string line)
+    //{
+    //    //empty the dialogue text
+    //    dialogueBoxText.GetComponent<TMP_Text>().text ="";
+    //    canContinueToNextLine = false;
+    //    canContinueIcon.gameObject.SetActive(false);
+    //    //display each letter one at a time
+    //    foreach (char letter in line.ToCharArray())
+    //    {
+    //        dialogueBoxText.GetComponent<TMP_Text>().text += letter;
+    //        yield return new WaitForSeconds(typingSpeed);
+    //    }
+    //    canContinueToNextLine = true;
+    //    canContinueIcon.gameObject.SetActive(true);
+    //}
 
 
     // after press choice
@@ -398,13 +443,19 @@ public class InkDialogueManager : MonoBehaviour
         {
             // first click: triggered while typing
             // action: stop the typing coroutine, instantly display the entire sentence, and change the state to active "completed"
-            if (displayLineCoroutine != null)
-            {
-                StopCoroutine(displayLineCoroutine);
-            }
+            CancelTyping();   
             dialogueBoxText.GetComponent<TMP_Text>().text = currentLineText;
             canContinueToNextLine = true;
             canContinueIcon.gameObject.SetActive(true);
+
+            //old coroutine methode
+            //if (displayLineCoroutine != null)
+            //{
+            //    StopCoroutine(displayLineCoroutine);
+            //}
+            //dialogueBoxText.GetComponent<TMP_Text>().text = currentLineText;
+            //canContinueToNextLine = true;
+            //canContinueIcon.gameObject.SetActive(true);
         }
         else
         {
@@ -444,6 +495,7 @@ public class InkDialogueManager : MonoBehaviour
 
     void OnDestroy()
     {
+        CancelTyping();
         if (explosionVideo != null)
             explosionVideo.loopPointReached -= OnExplosionVideoEnd;
     }
