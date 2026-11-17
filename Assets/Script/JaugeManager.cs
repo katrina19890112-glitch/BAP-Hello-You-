@@ -7,10 +7,11 @@ public class JaugeManager : MonoBehaviour
 {
     private enum States
     {
-        Sadness = 0,
-        Sad = 1,
-        Simp = 2,
-        Happy = 3,
+        Angry = 0,
+        Sadness = 1,
+        Sad = 2,
+        Simp = 3,
+        Happy = 4,
     }
 
     [Header("Jauge Variables")]
@@ -18,7 +19,7 @@ public class JaugeManager : MonoBehaviour
 
     private class Jauge
     {
-        public const int Min = (int)States.Sadness;
+        public const int Min = (int)States.Angry;
         public const int Max = (int)States.Happy;
 
         private readonly int startValue;
@@ -44,9 +45,11 @@ public class JaugeManager : MonoBehaviour
 
     [Header("UI")]
     public Image uiImage;
-    public GameObject smile;
-    public GameObject simp;
-    public GameObject bad;
+    public GameObject Angry;
+    public GameObject Sadness;
+    public GameObject Sad;
+    public GameObject Simp;
+    public GameObject Happy;
 
     private Jauge jauge;
     private bool defaite = false;
@@ -82,19 +85,23 @@ public class JaugeManager : MonoBehaviour
         {
             case States.Happy:
                 uiImage.color = new Color(0f, 0.5f, 0f, 1f);
-                SetFace(smile);
+                SetFace(Happy);
                 break;
             case States.Simp:
-                uiImage.color = new Color(1f, 1f, 0f, 1f);
-                SetFace(simp);
+                uiImage.color = new Color(0f, 0.5f, 0f, 1f);
+                SetFace(Simp);
                 break;
             case States.Sad:
-                uiImage.color = new Color(1f, 0.5f, 0f, 1f);
-                SetFace(bad);
+                uiImage.color = new Color(1f, 1f, 0f, 1f);
+                SetFace(Sad);
                 break;
             case States.Sadness:
+                uiImage.color = new Color(1f, 0.5f, 0f, 1f);
+                SetFace(Sadness);
+                break;
+            case States.Angry:
                 uiImage.color = new Color(1f, 0f, 0f, 1f);
-                SetFace(bad);
+                SetFace(Angry);
                 StartCoroutine(Defaite());
                 break;
         }
@@ -102,9 +109,11 @@ public class JaugeManager : MonoBehaviour
 
     private void SetFace(GameObject face)
     {
-        smile.SetActive(face == smile);
-        simp.SetActive(face == simp);
-        bad.SetActive(face == bad);
+        Happy.SetActive(face == Happy);
+        Simp.SetActive(face == Simp);
+        Sad.SetActive(face == Sad);
+        Sadness.SetActive(face == Sadness);
+        Angry.SetActive(face == Angry);
     }
 
     private IEnumerator Defaite()

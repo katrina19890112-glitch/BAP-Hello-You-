@@ -146,6 +146,17 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &251940997 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4591958448650765463, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
+  m_PrefabInstance: {fileID: 6783925009265680627}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 251940991}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &256260840
 GameObject:
   m_ObjectHideFlags: 0
@@ -422,7 +433,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseManager
   menuPause: {fileID: 265608617}
-  menuSettings: {fileID: 0}
+  menuSettings: {fileID: 265608617}
   animators:
   - {fileID: 817585792}
   - {fileID: 1363248248}
@@ -466,7 +477,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 3252146959301656801, guid: 516d1e5c49cbf414691910a3081c7fcb, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: ddfc1ffd257e82f49ab034987a6f0f93, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -899,9 +910,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::JaugeManager
   startingJauge: 1
   uiImage: {fileID: 873112354}
-  smile: {fileID: 1600610154}
-  simp: {fileID: 1002252399}
-  bad: {fileID: 2005519953}
+  Angry: {fileID: 2005519953}
+  Sadness: {fileID: 1002252399}
+  Sad: {fileID: 1002252399}
+  Simp: {fileID: 1600610154}
+  Happy: {fileID: 1600610154}
 --- !u!1 &2005519953 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7366860268105891035, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
@@ -1174,7 +1187,7 @@ PrefabInstance:
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: pictureDisplay
       value: 
-      objectReference: {fileID: 435847888}
+      objectReference: {fileID: 251940997}
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: pictures.Array.size
       value: 3
@@ -1254,6 +1267,14 @@ PrefabInstance:
     - target: {fileID: 7111895594895878004, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_Name
       value: Ink Dialogue Manager
+      objectReference: {fileID: 0}
+    - target: {fileID: 7349201716314071131, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: -2087.5537
+      objectReference: {fileID: 0}
+    - target: {fileID: 7349201716314071131, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 1033.7764
       objectReference: {fileID: 0}
     - target: {fileID: 7649148585888387185, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_Type
