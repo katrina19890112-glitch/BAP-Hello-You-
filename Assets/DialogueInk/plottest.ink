@@ -11,8 +11,9 @@ Hello, You ! est un jeu visual novel de choix de dialogues dans lequel le joueur
 Phrase2 pour test plus longue et longue et longue et longue #CHAR:A:Happy 
 ~ChangeImage(1)
 Phrase3 pour test plus longue et longue et longue et longue #CHAR:VOUS:Happy 
-Phrase4-question1 #CHAR:A:Happy 
 ~ChangeImage(0)
+Phrase4-question1 #CHAR:A:Happy 
+~ChangeImage(2)
  * 1er choix (bon)
     reaction de 1er choix( bon! content!)  #CHAR:A:Happy 
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant1}
@@ -30,11 +31,14 @@ Phrase4-question1 #CHAR:A:Happy
 
 ===phraseGenegaleSuivant1===
 phrase generale suivant 1-1 #CHAR:A:Happy 
+~ChangeImage(0)
 phrase generale suivant 1-2 #CHAR:A:Happy 
 Phrase5 #CHAR:A:Happy 
 Phrase6 #CHAR:A:Happy 
+~ChangeImage(3)
 Phrase7 #CHAR:A:Happy 
-Phrase8-question2 #CHAR:A:Happy 
+Phrase8-question2 #CHAR:A:Happy
+~ChangeImage(0)
  * 1er choix q2 (bon)
     reaction de 1er choix( bon! content!)  #CHAR:A:Happy 
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant2}
