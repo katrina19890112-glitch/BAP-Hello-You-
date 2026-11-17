@@ -38,6 +38,7 @@ public class SceneFader : MonoBehaviour
         rt.anchorMax = Vector2.one;
         rt.offsetMin = rt.offsetMax = Vector2.zero;
     }
+
     public static void Load(string sceneName, float fadeOut = 0.2f, float fadeIn = 0.6f)
     {
         if (instance == null || instance.busy) return;

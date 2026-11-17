@@ -132,8 +132,8 @@ public class LevelManager : MonoBehaviour
 
     IEnumerator changement()
     {
-        SceneManager.LoadScene("ScenePostLevel");
+        SceneFader.Load("ScenePostLevel");
         yield return new WaitForSeconds(2);
-        SceneManager.LoadScene("LevelSelector");
+        SceneFader.Load("LevelSelector");
     }
 }

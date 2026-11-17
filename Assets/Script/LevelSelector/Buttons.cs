@@ -21,7 +21,7 @@ public class Buttons : MonoBehaviour
         if (levelNum > 0)
         {
             LevelManager.instance.currentLevel = LevelManager.instance.levelsList[levelNum - 1];
-            SceneManager.LoadScene("Day" + levelNum.ToString());
+            SceneFader.Load("Day" + levelNum.ToString());
         }
     }
 
