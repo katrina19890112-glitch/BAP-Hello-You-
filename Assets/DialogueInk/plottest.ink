@@ -76,6 +76,9 @@ Phrase12-question3 #CHAR:A:Happy
 ===phraseGenegaleSuivant3===
 phrase generale suivant 3-1 #CHAR:B:Happy
 phrase generale suivant 3-2 #CHAR:A:Happy 
+{ comfort > 0: 
+    ~ HappyPlus() 
+}
 ~AnimPerso(2)
 Tes Notes de comfort est{comfort}!
 JE SUIS 2EM PNJ！！Change le jauge manuellemment pour test #CV:#CHAR:B:Happy
@@ -89,6 +92,9 @@ phrase generale suivant 4-2 #CHAR:B:Happy
 #FX:ShowJauge
 Change le jauge manuellemment pour test #CHAR:B:Happy 
 Tes Notes de comfort est{comfort}! #CHAR:A:Happy 
+{ comfort > 0: 
+    ~ HappyPlus() 
+}
 
 -> DONE
 
