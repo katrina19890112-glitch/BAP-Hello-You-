@@ -962,6 +962,22 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -3210677116829738895, guid: fac2ae948f9616441bfc5c062940fb6b, type: 3}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_text
       value: Jour 4
@@ -1050,6 +1066,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
       value: 4
       objectReference: {fileID: 0}
+    - target: {fileID: 4364447044754534807, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 035a5331c385e814db66a71d6cd8a960, type: 3}
     - target: {fileID: 4364447044754534807, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_Color.a
       value: 0.39215687
@@ -1392,12 +1412,28 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_AnchoredPosition.x
       value: 252
       objectReference: {fileID: 0}
     - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_AnchoredPosition.y
       value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_text
@@ -1487,6 +1523,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
       value: 5
       objectReference: {fileID: 0}
+    - target: {fileID: 4364447044754534807, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 035a5331c385e814db66a71d6cd8a960, type: 3}
     - target: {fileID: 4364447044754534807, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_Color.a
       value: 0.39215687
@@ -1997,6 +2037,22 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -3210677116829738895, guid: fac2ae948f9616441bfc5c062940fb6b, type: 3}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_text
       value: Jour 2
@@ -2085,6 +2141,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
       value: 2
       objectReference: {fileID: 0}
+    - target: {fileID: 4364447044754534807, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 035a5331c385e814db66a71d6cd8a960, type: 3}
     - target: {fileID: 4364447044754534807, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_Color.a
       value: 0.39215687
@@ -2523,6 +2583,22 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -3210677116829738895, guid: fac2ae948f9616441bfc5c062940fb6b, type: 3}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 1632935932535676190, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1845274100360286160, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_text
       value: Jour 3
@@ -2611,6 +2687,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_IntArgument
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 4364447044754534807, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 035a5331c385e814db66a71d6cd8a960, type: 3}
     - target: {fileID: 4364447044754534807, guid: d5d8d2780ae987649b25a873e16e85b8, type: 3}
       propertyPath: m_Color.a
       value: 0.39215687

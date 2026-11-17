@@ -1,6 +1,7 @@
 VAR comfort = 3
 EXTERNAL ChangeImage(amount)
 EXTERNAL AnimPerso(amount)
+EXTERNAL Timide(amount)
 EXTERNAL ChangeValue(amount)
 EXTERNAL SetComfortThisPNJ(amount)
 EXTERNAL HappyPlus()

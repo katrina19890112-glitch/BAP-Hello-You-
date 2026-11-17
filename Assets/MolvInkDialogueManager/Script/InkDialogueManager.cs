@@ -72,7 +72,7 @@ public class InkDialogueManager : MonoBehaviour
     }
 
     [Header("Pictures")]
-    [SerializeField] private Image pictureDisplay;          // L'Image UI qui affiche l'illustration
+    [SerializeField] private Image pictureDisplay;
     [SerializeField] private List<PictureEntry> pictures = new List<PictureEntry>();
 
     [Serializable]
@@ -146,6 +146,7 @@ public class InkDialogueManager : MonoBehaviour
         // Toujours disponibles
         story.BindExternalFunction<int>("ChangeImage", ChangeImage);
         story.BindExternalFunction<int>("AnimPerso", AnimPerso);
+        story.BindExternalFunction<int>("Timide", Timide);
         story.BindExternalFunction("PlayExplosion", () => PlayExplosion());
 
         JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
@@ -218,7 +219,19 @@ public class InkDialogueManager : MonoBehaviour
             else if (number == 3) animCharacter.SetTrigger("fade");
             else if (number == 4) animCharacter.SetTrigger("fadeVS");
         }
+        public void Timide(int number)
+        {
+            TMP_Text tmp = dialogueBoxText.GetComponent<TMP_Text>();
+            if(number == 0)
+            {
+            tmp.fontSizeMax = 72;
+            }
+            else if(number == 1)
+            {
+            tmp.fontSizeMax = 54;
+            }
 
+        }
     public void ContinueStory()
     {
         if (story.canContinue)
