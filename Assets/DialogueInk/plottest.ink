@@ -33,11 +33,13 @@ Phrase4-question1 #CHAR:A:Happy
 ===phraseGenegaleSuivant1===
 phrase generale suivant 1-1 #CHAR:A:Happy 
 ~ChangeImage(0)
+~Timide(1)
 phrase generale suivant 1-2 #CHAR:A:Happy 
 Phrase5 #CHAR:A:Happy 
 Phrase6 #CHAR:A:Happy 
 ~ChangeImage(3)
 Phrase7 #CHAR:A:Happy 
+~Timide(0)
 Phrase8-question2 #CHAR:A:Happy
 ~ChangeImage(0)
  * 1er choix q2 (bon)
