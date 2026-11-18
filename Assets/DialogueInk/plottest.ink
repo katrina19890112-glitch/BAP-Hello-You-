@@ -9,7 +9,7 @@ EXTERNAL HappyPlus()
 ~SetComfortThisPNJ(comfort)
 Hello, You ! est un jeu visual novel de choix de dialogues dans lequel le joueur accueille les nouveaux voyageurs qui arrivent sur l’île de Catacoac dans un aéroport.Le gameplay repose sur un jeu de choix et de mémoire : utilisez les informations sur chaque passager pour interagir judicieusement, maintenir sa jauge de confort et le convaincre de rester.Hello, You ! cherche à avoir une ambiance complètement absurde et des situations inédites entre les personnages, dans le but de passer un bon moment sans prise de tête. #CV:
 ~AnimPerso(1)
-Phrase2 pour test plus longue et longue et longue et longue uzefiuzifhzeuifizefihzefhzefizefhuizehfihzeifhzuefhzhifuizhefihzfihzuifhizhefuhzefhzuifhuizhfuizhfuizfuizfizhfhzhfuhzifzifhziufufzihfuiezhfizhfuihfuizuiezuizfuiizuifzuifzifzfuifhzhfuizfuihzufhzuihfizhuif #CHAR:A:Happy 
+Phrase2 pour test plus longue et longue et longue et longue uzefiuzifhz euifizefihzefhzefi zefhuizehfihzeifhzu efhzhifuizhefihzfihzuifh izhefuhzefh zuifhuizhfuiz hfuizfuizf izhfhzhfuhzifzifh ziufufzihfu iezhfizhfuihfu izuiezuiz fuiizuifz uifzifzfuifhzhf uizfui hzufhzuihfizhuif #CHAR:A:Happy 
 ~ChangeImage(1)
 Phrase3 pour test plus longue et longue et longue et longue #CHAR:VOUS:Happy 
 ~ChangeImage(0)
