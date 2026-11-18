@@ -502,7 +502,7 @@ PrefabInstance:
       objectReference: {fileID: 850963359}
     - target: {fileID: 5508561259350601184, guid: 30a0efce1c3af3c4683ab2b84ee704a9, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: ClosePauseMenu
+      value: BackToHome
       objectReference: {fileID: 0}
     - target: {fileID: 6505480692113649717, guid: 30a0efce1c3af3c4683ab2b84ee704a9, type: 3}
       propertyPath: m_Sprite
