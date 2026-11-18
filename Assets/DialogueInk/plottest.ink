@@ -35,12 +35,12 @@ phrase generale suivant 1-1 #CHAR:A:Happy
 ~ChangeImage(0)
 ~Timide(1)
 phrase generale suivant 1-2 #CHAR:A:Happy 
-Phrase5 #CHAR:A:Happy 
-Phrase6 #CHAR:A:Happy 
+Phrase5 #CHAR:A:Sad 
+Phrase6 #CHAR:A:Sad
 ~ChangeImage(3)
-Phrase7 #CHAR:A:Happy 
+Phrase7 #CHAR:A:Sad
 ~Timide(0)
-Phrase8-question2 #CHAR:A:Happy
+Phrase8-question2 #CHAR:A:Sad
 ~ChangeImage(0)
  * 1er choix q2 (bon)
     reaction de 1er choix( bon! content!)  #CHAR:A:Happy 
@@ -54,12 +54,12 @@ Phrase8-question2 #CHAR:A:Happy
  * 4em choix (mauvaise)
      ~comfort -= 1
     ~ChangeValue(-1)
-    reaction de 4er choix( mauvaise! va en colere!)  #CHAR:A:CloseEye
+    reaction de 4er choix( mauvaise! va en colere!)  #CHAR:A:Sad
     {comfort < 1: ->ColereDialogue|->phraseGenegaleSuivant2}
 ===phraseGenegaleSuivant2===
-Phrase9 #CHAR:A:Happy
-Phrase10 #CHAR:A:Happy 
-Phrase11 #CHAR:A:Happy
+Phrase9 #CHAR:A:Sad
+Phrase10 #CHAR:A:Annoyed 
+Phrase11 #CHAR:A:Annoyed
 Phrase12-question3 #CHAR:A:Happy 
  * 1er choix q2 (bon)
     reaction de 1er choix( bon! content!)  #CHAR:A:Happy
