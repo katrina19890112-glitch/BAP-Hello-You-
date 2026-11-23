@@ -6,6 +6,8 @@ using System;
 
 public class JaugeManager : MonoBehaviour
 {
+    public enum JaugeMode { Normal = 0, Coeur = 1 }
+
     private enum States
     {
         Angry = 0,
@@ -17,6 +19,15 @@ public class JaugeManager : MonoBehaviour
 
     [Header("Jauge Variables")]
     [SerializeField] private int startingJauge = 3;
+
+    [Header("Mode")]
+    [SerializeField] private JaugeMode mode = JaugeMode.Normal;
+    [SerializeField] private GameObject normalRoot;
+
+    [Header("Coeur")]
+    public GameObject CoeurContainer;
+    [SerializeField] private Image[] hearts;          // coeurs
+    [SerializeField] private Color heartOff = new Color32(68, 82, 125, 171);
 
     private class Jauge
     {
@@ -59,6 +70,7 @@ public class JaugeManager : MonoBehaviour
     public GameObject UIDouble;
     public Animator DoubleAnim;
 
+
     void Awake()
     {
         jauge = new Jauge(startingJauge);
@@ -66,6 +78,12 @@ public class JaugeManager : MonoBehaviour
 
     void Start()
     {
+        Refresh();
+    }
+
+    public void SetMode(int m)
+    {
+        mode = (JaugeMode)m;
         Refresh();
     }
 
@@ -92,8 +110,34 @@ public class JaugeManager : MonoBehaviour
         DoubleAnim.SetTrigger("JaugeDvide2");
     }
 
+
     private void Refresh()
     {
+        bool coeur = mode == JaugeMode.Coeur;
+        if (normalRoot != null) normalRoot.SetActive(!coeur);
+        if (CoeurContainer != null) CoeurContainer.SetActive(coeur);
+
+        if (uiImage != null) uiImage.enabled = !coeur;
+
+        if (coeur) { RefreshCoeur(); HideAllFaces(); }
+        else RefreshNormal();
+
+        if (jauge.State == States.Angry)
+            StartCoroutine(Defaite());
+    }
+
+    private void HideAllFaces()
+    {
+        Happy.SetActive(false);
+        Simp.SetActive(false);
+        Sad.SetActive(false);
+        Sadness.SetActive(false);
+        Angry.SetActive(false);
+    }
+
+    private void RefreshNormal()
+    {
+
         switch (jauge.State)
         {
             case States.Happy:
@@ -115,9 +159,14 @@ public class JaugeManager : MonoBehaviour
             case States.Angry:
                 uiImage.color = new Color(1f, 0f, 0f, 1f);
                 SetFace(Angry);
-                StartCoroutine(Defaite());
                 break;
         }
+    }
+
+    private void RefreshCoeur()
+    {
+        for (int i = 0; i < hearts.Length; i++)
+            hearts[i].color = i < jauge.Value ? Color.white : heartOff;
     }
 
     private void SetFace(GameObject face)

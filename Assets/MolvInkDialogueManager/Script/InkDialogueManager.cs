@@ -159,6 +159,7 @@ public class InkDialogueManager : MonoBehaviour
         {
             story.BindExternalFunction<int>("ChangeValue", jaugeManager.ChangeValue);
             story.BindExternalFunction<int>("SetComfortThisPNJ", jaugeManager.InialiseComfort);
+            story.BindExternalFunction<int>("SetJaugeMode", jaugeManager.SetMode);
         }
         else
         {
@@ -172,9 +173,7 @@ public class InkDialogueManager : MonoBehaviour
         {
             Debug.LogError("JaugeManager not found in the scene!");
         }
-        // Bind the PlayExplosion function to the story ink file, so it can be called from the ink script
-        story.BindExternalFunction("PlayExplosion", () => PlayExplosion());
-        story.BindExternalFunction<int>("AnimPerso", AnimPerso);
+
         jaugeListener.StartListening(story);
         if (OnCreateStory != null) OnCreateStory(story);
         ContinueStory();

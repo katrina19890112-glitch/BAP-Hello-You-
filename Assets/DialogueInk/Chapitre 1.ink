@@ -1,12 +1,14 @@
-VAR comfort = 3
+VAR comfort = 4
 EXTERNAL ChangeImage(amount)
 EXTERNAL AnimPerso(amount)
 EXTERNAL Timide(amount)
 EXTERNAL ChangeValue(amount)
 EXTERNAL SetComfortThisPNJ(amount)
 EXTERNAL HappyPlus()
+EXTERNAL SetJaugeMode(amount)
 
 ~SetComfortThisPNJ(comfort)
+~SetJaugeMode(1)
 Hello, You ! est un jeu visual novel de choix de dialogues dans lequel le joueur accueille les nouveaux voyageurs qui arrivent sur l’île de Catacoac dans un aéroport.Le gameplay repose sur un jeu de choix et de mémoire : utilisez les informations sur chaque passager pour interagir judicieusement, maintenir sa jauge de confort et le convaincre de rester.Hello, You ! cherche à avoir une ambiance complètement absurde et des situations inédites entre les personnages, dans le but de passer un bon moment sans prise de tête. #CV: 
 
 ~AnimPerso(1)
@@ -67,5 +69,13 @@ Parce qu'ils ont peur du net.#CHAR:EmoBoy:Happy
 Parce que moi carrément ?#CHAR:VOUS:Happy
 Par exemple.#CHAR:VOUS:Happy
 Moi j'ai l'habitude de regarder pleins de vidéos de Notubers, c'est quand même trop sympa quand genre d'un coup sans que tu te rendes compte, d'un coup ton Notuber préféré fait une vidéo sur ton jeu préféré c'est genre CARRÉMENT TROP BIEN !! Parce que dès que je rentre, bonjour monsieur l'ordinateur devant le p'tit goûter c'est la meilleure chose du monde...#CHAR:VOUS:Happy #OVERTALK:
+~AnimPerso(2)
 
-Moi j'ai l'habitude de regarder pleins de vidéos de Notubers, c'est quand même trop sympa quand genre d'un coup sans que tu te rendes compte, d'un coup ton Notuber préféré fait une vidéo sur ton jeu préféré c'est genre CARRÉMENT TROP BIEN !! Parce que dès que je rentre, bonjour monsieur l'ordinateur devant le p'tit goûter c'est la meilleure chose du monde...#CHAR:VOUS:Happy #ENDOVERTALK:
+
+~comfort = 4
+~SetComfortThisPNJ(comfort)
+~SetJaugeMode(0)
+
+Moi j'ai l'habitude de regarder pleins de vidéos de Notubers, c'est quand même trop sympa quand genre d'un coup sans que tu te rendes compte, d'un coup ton Notuber préféré fait une vidéo sur ton jeu préféré c'est genre CARRÉMENT TROP BIEN !! Parce que dès que je rentre, bonjour monsieur l'ordinateur devant le p'tit goûter c'est la meilleure chose du monde...#CV: 
+~AnimPerso(1)
+Salut monsieur de l'accueil ! Tu m'aides à réviser ? #CHAR:B:Happy
