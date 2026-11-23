@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
 using Ink.Runtime;
+using System;
 
 public class JaugeManager : MonoBehaviour
 {
@@ -50,9 +51,13 @@ public class JaugeManager : MonoBehaviour
     public GameObject Sad;
     public GameObject Simp;
     public GameObject Happy;
+    public Animator Anim;
 
     private Jauge jauge;
-    private bool defaite = false;
+    [Header("Le double")]
+    public GameObject Double;
+    public GameObject UIDouble;
+    public Animator DoubleAnim;
 
     void Awake()
     {
@@ -77,6 +82,14 @@ public class JaugeManager : MonoBehaviour
         jauge = new Jauge(comfort);
         Refresh();
         Debug.Log("Default comfort pour cette PNJ est" + jauge.Value);
+    }
+
+    public void DivideJauge()
+    {
+        UIDouble.SetActive(true);
+        Double.SetActive(true);
+        Anim.SetTrigger("JaugeDivide");
+        DoubleAnim.SetTrigger("JaugeDvide2");
     }
 
     private void Refresh()
@@ -118,12 +131,10 @@ public class JaugeManager : MonoBehaviour
 
     private IEnumerator Defaite()
     {
-        defaite = true;
 
         yield return new WaitForSeconds(2f);
 
         jauge.Reset();
-        defaite = false;
         Refresh();
     }
 }

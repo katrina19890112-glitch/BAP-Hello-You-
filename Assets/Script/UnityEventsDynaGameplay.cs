@@ -8,6 +8,7 @@ public class UnityEventsDynaGameplay : MonoBehaviour
     public GameObject zoomPrefab;
     public GameObject timerPrefab;
     public GameObject rythmePrefab;
+    public JaugeManager Jauge;
 
     [Header("Réglages Timer")]
     public float timerDuration = 30f;  
@@ -16,11 +17,13 @@ public class UnityEventsDynaGameplay : MonoBehaviour
     public UnityEvent onZoom;
     public UnityEvent onTimer;
     public UnityEvent onRythme;
+    public UnityEvent onJauge;
 
     void Start()
     {
         onZoom.AddListener(() => zoomPrefab.SetActive(true));
         onTimer.AddListener(ShowTimerObject);
+        onJauge.AddListener(Jauge.DivideJauge);
         onRythme.AddListener(() => rythmePrefab.SetActive(true));
     }
 
@@ -40,9 +43,11 @@ public class UnityEventsDynaGameplay : MonoBehaviour
         if (Keyboard.current.digit1Key.wasPressedThisFrame) onZoom.Invoke();
         if (Keyboard.current.digit2Key.wasPressedThisFrame) onTimer.Invoke();
         if (Keyboard.current.digit3Key.wasPressedThisFrame) onRythme.Invoke();
+        if (Keyboard.current.digit4Key.wasPressedThisFrame) onJauge.Invoke();
     }
 
     public void ShowZoom()   => onZoom.Invoke();
     public void ShowTimer()  => onTimer.Invoke();
     public void ShowRythme() => onRythme.Invoke();
+    public void ShowJauge() => onJauge.Invoke();
 }

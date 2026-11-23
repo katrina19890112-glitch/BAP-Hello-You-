@@ -71,6 +71,9 @@ public class InkDialogueManager : MonoBehaviour
 
     }
 
+    [Header("Timer")]  
+    public GameObject timerPrefab;
+
     [Header("Pictures")]
     [SerializeField] private Image pictureDisplay;
     [SerializeField] private List<PictureEntry> pictures = new List<PictureEntry>();
@@ -147,6 +150,7 @@ public class InkDialogueManager : MonoBehaviour
         story.BindExternalFunction<int>("ChangeImage", ChangeImage);
         story.BindExternalFunction<int>("AnimPerso", AnimPerso);
         story.BindExternalFunction<int>("Timide", Timide);
+        story.BindExternalFunction<int>("TimerStart", ShowTimerObject);
         story.BindExternalFunction("PlayExplosion", () => PlayExplosion());
 
         JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
@@ -174,6 +178,15 @@ public class InkDialogueManager : MonoBehaviour
         jaugeListener.StartListening(story);
         if (OnCreateStory != null) OnCreateStory(story);
         ContinueStory();
+    }
+
+    public void ShowTimerObject(int time)
+    {
+        timerPrefab.SetActive(true);
+
+        Timer timer = timerPrefab.GetComponent<Timer>();
+        if (timer != null)
+            timer.ActivateTimer(time);
     }
 
     public void ChangeImage(int number)
