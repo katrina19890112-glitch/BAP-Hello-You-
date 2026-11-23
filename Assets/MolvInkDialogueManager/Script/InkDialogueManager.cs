@@ -154,12 +154,23 @@ public class InkDialogueManager : MonoBehaviour
         story.BindExternalFunction("PlayExplosion", () => PlayExplosion());
 
         JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
+        JaugeManagerDouble jaugeManager2 = FindAnyObjectByType<JaugeManagerDouble>();
         LevelManager levelManager = FindAnyObjectByType<LevelManager>();
         if (jaugeManager != null)
         {
             story.BindExternalFunction<int>("ChangeValue", jaugeManager.ChangeValue);
             story.BindExternalFunction<int>("SetComfortThisPNJ", jaugeManager.InialiseComfort);
             story.BindExternalFunction<int>("SetJaugeMode", jaugeManager.SetMode);
+            story.BindExternalFunction("DivideJauge", () => jaugeManager.DivideJauge());
+        }
+        else
+        {
+            Debug.LogError("JaugeManager not found in the scene!");
+        }
+        if (jaugeManager2 != null)
+        {
+            story.BindExternalFunction<int>("ChangeValue2", jaugeManager2.ChangeValueDouble);
+            story.BindExternalFunction<int>("SetComfortThisPNJ2", jaugeManager2.InialiseComfortDouble);
         }
         else
         {

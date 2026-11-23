@@ -7,15 +7,19 @@ EXTERNAL SetComfortThisPNJ(amount)
 EXTERNAL HappyPlus()
 EXTERNAL SetJaugeMode(amount)
 
+EXTERNAL DivideJauge()
+EXTERNAL ChangeValue2(amount)
+EXTERNAL SetComfortThisPNJ2(amount)
+
 ~SetComfortThisPNJ(comfort)
 ~SetJaugeMode(1)
 Hello, You ! est un jeu visual novel de choix de dialogues dans lequel le joueur accueille les nouveaux voyageurs qui arrivent sur l’île de Catacoac dans un aéroport.Le gameplay repose sur un jeu de choix et de mémoire : utilisez les informations sur chaque passager pour interagir judicieusement, maintenir sa jauge de confort et le convaincre de rester.Hello, You ! cherche à avoir une ambiance complètement absurde et des situations inédites entre les personnages, dans le but de passer un bon moment sans prise de tête. #CV: 
 
 ~AnimPerso(1)
-Excusez moi, j'ai perdu mon journal, est-ce que vous l'aurez vu ? #CHAR:EmoBoy:Happy
+Excusez moi, j'ai perdu mon journal, est-ce que vous l'aurez vu ? #CHAR:EmoBoy:Sad
 Effectivement, tenez il est là ! #CHAR:VOUS:Happy
-Merci...#CHAR:EmoBoy:Happy
-Dites vous l'avez pas regardé ?#CHAR:A:Happy
+Merci...#CHAR:EmoBoy:Sad
+Dites vous l'avez pas regardé ?#CHAR:EmoBoy:Sad
 
     *Dire la vérité
     ~comfort += 1
@@ -27,7 +31,7 @@ Dites vous l'avez pas regardé ?#CHAR:A:Happy
     ~comfort -= 1
     ~ChangeValue(-1)
     Euuuuh nan pourquoi ? Qui ferait ça ?#CHAR:VOUS:Happy
-    Je vous ai vu le lire avant d'arriver...#CHAR:EmoBoy:Happy
+    Je vous ai vu le lire avant d'arriver...#CHAR:EmoBoy:Sad
 
 - Et bien en tout casbienvenue à l'île de Katamari !#CHAR:VOUS:Happy
 Ici vous pourrez trouver...#CHAR:VOUS:Happy
@@ -43,7 +47,7 @@ Que penses-tu de ça ?!#CHAR:VOUS:Happy
     Qu'est-ce qui est jaune et qui attend ?#CHAR:VOUS:Happy
     Jonathan !#CHAR:VOUS:Happy
     ...#CHAR:EmoBoy:Happy
-    c'est#CHAR:EmoBoy:Happy
+    c'est#CHAR:EmoBoy:Sad
     LA MEILLEURE BLAGUE QUE J'AI ENTENDU DE MA VIE MDR \|*tombe par terre* +#CHAR:EmoBoy:Happy
 
     *Abandonner la blague  \->
@@ -63,7 +67,7 @@ Parce qu'ils ont peur du net.#CHAR:EmoBoy:Happy
     *Je la connaissais déjà.
     ~comfort -= 1
     ~ChangeValue(-1)
-    Ah...#CHAR:EmoBoy:Happy
+    Ah...#CHAR:EmoBoy:Annoyed
     
 - D'ailleurs en parlant d'Internet vous vous y intéressez ?#CHAR:VOUS:Happy
 Parce que moi carrément ?#CHAR:VOUS:Happy

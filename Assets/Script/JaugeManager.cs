@@ -3,11 +3,11 @@ using UnityEngine;
 using UnityEngine.UI;
 using Ink.Runtime;
 using System;
+using Unity.VisualScripting;
 
 public class JaugeManager : MonoBehaviour
 {
     public enum JaugeMode { Normal = 0, Coeur = 1 }
-
     private enum States
     {
         Angry = 0,
@@ -70,6 +70,8 @@ public class JaugeManager : MonoBehaviour
     public GameObject UIDouble;
     public Animator DoubleAnim;
 
+    [Header("Le Bar")]
+    public int Drink = 0;
 
     void Awake()
     {
@@ -78,12 +80,6 @@ public class JaugeManager : MonoBehaviour
 
     void Start()
     {
-        Refresh();
-    }
-
-    public void SetMode(int m)
-    {
-        mode = (JaugeMode)m;
         Refresh();
     }
 
@@ -110,29 +106,10 @@ public class JaugeManager : MonoBehaviour
         DoubleAnim.SetTrigger("JaugeDvide2");
     }
 
-
-    private void Refresh()
+    public void SetMode(int m)
     {
-        bool coeur = mode == JaugeMode.Coeur;
-        if (normalRoot != null) normalRoot.SetActive(!coeur);
-        if (CoeurContainer != null) CoeurContainer.SetActive(coeur);
-
-        if (uiImage != null) uiImage.enabled = !coeur;
-
-        if (coeur) { RefreshCoeur(); HideAllFaces(); }
-        else RefreshNormal();
-
-        if (jauge.State == States.Angry)
-            StartCoroutine(Defaite());
-    }
-
-    private void HideAllFaces()
-    {
-        Happy.SetActive(false);
-        Simp.SetActive(false);
-        Sad.SetActive(false);
-        Sadness.SetActive(false);
-        Angry.SetActive(false);
+        mode = (JaugeMode)m;
+        Refresh();
     }
 
     private void RefreshNormal()
@@ -163,12 +140,6 @@ public class JaugeManager : MonoBehaviour
         }
     }
 
-    private void RefreshCoeur()
-    {
-        for (int i = 0; i < hearts.Length; i++)
-            hearts[i].color = i < jauge.Value ? Color.white : heartOff;
-    }
-
     private void SetFace(GameObject face)
     {
         Happy.SetActive(face == Happy);
@@ -185,5 +156,47 @@ public class JaugeManager : MonoBehaviour
 
         jauge.Reset();
         Refresh();
+    }
+
+
+    private void Refresh()
+    {
+        bool coeur = mode == JaugeMode.Coeur;
+        if (normalRoot != null) normalRoot.SetActive(!coeur);
+        if (CoeurContainer != null) CoeurContainer.SetActive(coeur);
+
+        if (uiImage != null) uiImage.enabled = !coeur;
+
+        if (coeur) { RefreshCoeur(); HideAllFaces(); }
+        else RefreshNormal();
+
+        if (jauge.State == States.Angry)
+            StartCoroutine(Defaite());
+    }
+
+    private void HideAllFaces()
+    {
+        Happy.SetActive(false);
+        Simp.SetActive(false);
+        Sad.SetActive(false);
+        Sadness.SetActive(false);
+        Angry.SetActive(false);
+    }
+
+    private void RefreshCoeur()
+    {
+        for (int i = 0; i < hearts.Length; i++)
+            hearts[i].color = i < jauge.Value ? Color.white : heartOff;
+    }
+
+    public void Boisson(int mélange)
+    {
+        Drink += mélange;
+    }
+
+    public void servir()
+    {
+        ChangeValue(Drink);
+        Drink = 0;
     }
 }
