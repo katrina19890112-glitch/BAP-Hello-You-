@@ -1,0 +1,71 @@
+VAR comfort = 3
+EXTERNAL ChangeImage(amount)
+EXTERNAL AnimPerso(amount)
+EXTERNAL Timide(amount)
+EXTERNAL ChangeValue(amount)
+EXTERNAL SetComfortThisPNJ(amount)
+EXTERNAL HappyPlus()
+
+~SetComfortThisPNJ(comfort)
+Hello, You ! est un jeu visual novel de choix de dialogues dans lequel le joueur accueille les nouveaux voyageurs qui arrivent sur l’île de Catacoac dans un aéroport.Le gameplay repose sur un jeu de choix et de mémoire : utilisez les informations sur chaque passager pour interagir judicieusement, maintenir sa jauge de confort et le convaincre de rester.Hello, You ! cherche à avoir une ambiance complètement absurde et des situations inédites entre les personnages, dans le but de passer un bon moment sans prise de tête. #CV: 
+
+~AnimPerso(1)
+Excusez moi, j'ai perdu mon journal, est-ce que vous l'aurez vu ? #CHAR:EmoBoy:Happy
+Effectivement, tenez il est là ! #CHAR:VOUS:Happy
+Merci...#CHAR:EmoBoy:Happy
+Dites vous l'avez pas regardé ?#CHAR:A:Happy
+
+    *Dire la vérité
+    ~comfort += 1
+    ~ChangeValue(1)
+    Oui, désolé, il était par terre et je l'ai ramassé déjà ouvert.#CHAR:VOUS:Happy
+    C'est pas grave, j'aime bien votre honnêteté.#CHAR:EmoBoy:Happy
+
+    *Mentir
+    ~comfort -= 1
+    ~ChangeValue(-1)
+    Euuuuh nan pourquoi ? Qui ferait ça ?#CHAR:VOUS:Happy
+    Je vous ai vu le lire avant d'arriver...#CHAR:EmoBoy:Happy
+
+- Et bien en tout casbienvenue à l'île de Katamari !#CHAR:VOUS:Happy
+Ici vous pourrez trouver...#CHAR:VOUS:Happy
+...#CHAR:VOUS:Happy
+(Il n'a pas l'ai très emballé parce que ce que je dis...)#CHAR:VOUS:Happy
+Et si je vous en racontais une bonne ?#CHAR:VOUS:Happy
+À vrai dire je ne voulais pas-#CHAR:EmoBoy:Happy
+Que penses-tu de ça ?!#CHAR:VOUS:Happy
+
+    *Faire une blague malgré votre piètre humour
+    ~comfort += 1
+    ~ChangeValue(1)
+    Qu'est-ce qui est jaune et qui attend ?#CHAR:VOUS:Happy
+    Jonathan !#CHAR:VOUS:Happy
+    ...#CHAR:EmoBoy:Happy
+    c'est#CHAR:EmoBoy:Happy
+    LA MEILLEURE BLAGUE QUE J'AI ENTENDU DE MA VIE MDR \|*tombe par terre* +#CHAR:EmoBoy:Happy
+
+    *Abandonner la blague  \->
+    ~comfort -= 1
+    ~ChangeValue(-1)
+    Ok nan elle est pas si drôle que ça...#CHAR:VOUS:Happy
+    Ah j'avais quand même envie de l'entendre, toutes les blagues sont bonnes...#CHAR:EmoBoy:Happy
+
+- Okay attendez moi j'en ai une bonne.#CHAR:EmoBoy:Happy
+Pourquoi les poissons n'aiment pas Internet ? #CHAR:EmoBoy:Happy
+Parce qu'ils ont peur du net.#CHAR:EmoBoy:Happy
+
+    *Ah, pas mal.
+    *TROP DROLEEEEEEE!!!!!
+    ~comfort += 2
+    ~ChangeValue(2)
+    *Je la connaissais déjà.
+    ~comfort -= 1
+    ~ChangeValue(-1)
+    Ah...#CHAR:EmoBoy:Happy
+    
+- D'ailleurs en parlant d'Internet vous vous y intéressez ?#CHAR:VOUS:Happy
+Parce que moi carrément ?#CHAR:VOUS:Happy
+Par exemple.#CHAR:VOUS:Happy
+Moi j'ai l'habitude de regarder pleins de vidéos de Notubers, c'est quand même trop sympa quand genre d'un coup sans que tu te rendes compte, d'un coup ton Notuber préféré fait une vidéo sur ton jeu préféré c'est genre CARRÉMENT TROP BIEN !! Parce que dès que je rentre, bonjour monsieur l'ordinateur devant le p'tit goûter c'est la meilleure chose du monde...#CHAR:VOUS:Happy #OVERTALK:
+
+Moi j'ai l'habitude de regarder pleins de vidéos de Notubers, c'est quand même trop sympa quand genre d'un coup sans que tu te rendes compte, d'un coup ton Notuber préféré fait une vidéo sur ton jeu préféré c'est genre CARRÉMENT TROP BIEN !! Parce que dès que je rentre, bonjour monsieur l'ordinateur devant le p'tit goûter c'est la meilleure chose du monde...#CHAR:VOUS:Happy #ENDOVERTALK:

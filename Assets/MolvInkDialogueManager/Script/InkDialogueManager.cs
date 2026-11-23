@@ -343,7 +343,6 @@ public class InkDialogueManager : MonoBehaviour
 
                 //display the cv text of this line in the cv panel
                 cvPanel.Find("Text").GetComponent<TMP_Text>().text = content;
-
                 continue;
             }
 
@@ -379,6 +378,13 @@ public class InkDialogueManager : MonoBehaviour
                 {
                     characterPos = Int32.Parse(tagSplit[1]);
                 }
+
+                //if it is overtalk tag
+                else if (tagSplit[0] == "OVERTALK")
+                { EnterOvertTalk(); }
+
+                else if (tagSplit[0] == "ENDOVERTALK")
+                { ExitOverTalk(); }
 
                 //display character image in the character box
                 if (characterImage != null)
@@ -558,6 +564,24 @@ public class InkDialogueManager : MonoBehaviour
         if (explosionVideo != null)
             explosionVideo.loopPointReached -= OnExplosionVideoEnd;
     }
+
+    void EnterOvertTalk()
+    {
+        //get dialogue component and its child which contains text field(text meshpro)
+        TMP_Text overtalkText = dialogueBoxText.GetComponent<TMP_Text>();
+        //autosize diabled
+        overtalkText.enableAutoSizing = false;
+        overtalkText.fontSize = 72;
+    }
+
+    void ExitOverTalk()
+    {
+        TMP_Text overtalkText = dialogueBoxText.GetComponent<TMP_Text>();
+        overtalkText.enableAutoSizing = true;
+    }
+
+
+
     #region  SL
     public string SaveInk()
     {
