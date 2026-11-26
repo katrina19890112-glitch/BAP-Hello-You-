@@ -5,6 +5,11 @@ EXTERNAL Timide(amount)
 EXTERNAL ChangeValue(amount)
 EXTERNAL SetComfortThisPNJ(amount)
 EXTERNAL HappyPlus()
+EXTERNAL SetJaugeMode(amount)
+
+EXTERNAL DivideJauge()
+EXTERNAL ChangeValue2(amount)
+EXTERNAL SetComfortThisPNJ2(amount)
 
 ~SetComfortThisPNJ(comfort)
 Hello, You ! est un jeu visual novel de choix de dialogues dans lequel le joueur accueille les nouveaux voyageurs qui arrivent sur l’île de Catacoac dans un aéroport.Le gameplay repose sur un jeu de choix et de mémoire : utilisez les informations sur chaque passager pour interagir judicieusement, maintenir sa jauge de confort et le convaincre de rester.Hello, You ! cherche à avoir une ambiance complètement absurde et des situations inédites entre les personnages, dans le but de passer un bon moment sans prise de tête. #CV:
