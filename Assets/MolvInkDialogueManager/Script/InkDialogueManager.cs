@@ -41,8 +41,8 @@ public class InkDialogueManager : MonoBehaviour
     private Transform jaugePanel;
     private Transform pausePanel;
     private Transform canContinueIcon;
-    private List<Transform> characterImages=new List<Transform>();
-    private List<string> charactersPos=new List<string>();
+    private List<Transform> characterImages = new List<Transform>();
+    private List<string> charactersPos = new List<string>();
     [SerializeField]
     private float typingSpeed = 0.04f;
 
@@ -59,8 +59,8 @@ public class InkDialogueManager : MonoBehaviour
         //character Name
         public string characterName;
         public Expression[] expressions;
-
     }
+
     [Serializable]
     public class Expression
     {
@@ -68,10 +68,9 @@ public class InkDialogueManager : MonoBehaviour
         public string expression;
         //sprite
         public Sprite img;
-
     }
 
-    [Header("Timer")]  
+    [Header("Timer")]
     public GameObject timerPrefab;
 
     [Header("Pictures")]
@@ -94,8 +93,13 @@ public class InkDialogueManager : MonoBehaviour
     [SerializeField] private RawImage explosionRawImage;
     [SerializeField] private float explosionDelay = 0.5f;
 
+    [Header("Timer Progress Bar")]
+    public TimerProgressBar Timer;
+    public GameObject Bar;
+
     private JaugeListener jaugeListener;
-    //private Coroutine displayLineCoroutine;
+    [Header("Jauge")]
+    public GameObject JaugeUI;
     private bool canContinueToNextLine = true;
     private string currentLineText = "";
     //token call the stop of awaitable animation of texttyping
@@ -108,20 +112,20 @@ public class InkDialogueManager : MonoBehaviour
         //Find the components
         canvas = transform.Find("UI Canvas");
         dialogueBox = canvas.Find("Dialogue Box");
-        dialogueBoxText=dialogueBox.Find("Text");
+        dialogueBoxText = dialogueBox.Find("Text");
         characterNameBox = dialogueBox.Find("Character Name Box");
-        characterNameText=characterNameBox.Find("Text");
-        choiceBox = canvas.Find("Choice Box");  
-        choiceButton=choiceBox.Find("Choice Button");
+        characterNameText = characterNameBox.Find("Text");
+        choiceBox = canvas.Find("Choice Box");
+        choiceButton = choiceBox.Find("Choice Button");
         characterBox = canvas.Find("Character Box");
         LogBox = canvas.Find("Log Box");
-        LogText=LogBox.Find("Viewport/Content/Text");
+        LogText = LogBox.Find("Viewport/Content/Text");
         cvPanel = canvas.Find("CV Panel");
         jaugePanel = canvas.Find("Jauge");
         pausePanel = canvas.Find("Pause");
         canContinueIcon = dialogueBox.Find("ContinueIcon");
 
-        for (int i = 0; i < characterBox.childCount;i++)
+        for (int i = 0; i < characterBox.childCount; i++)
         {
             characterImages.Add(characterBox.GetChild(i));
             charactersPos.Add("");
@@ -132,6 +136,16 @@ public class InkDialogueManager : MonoBehaviour
             explosionRawImage.enabled = false;
             explosionVideo.Prepare();
             explosionVideo.loopPointReached += OnExplosionVideoEnd;
+        }
+
+        // Quand le timer CV se termine, on passe à la suite du dialogue
+        if (Timer != null)
+        {
+            Timer.OnTimerEnd += OnCVTimerEnd;
+        }
+        else
+        {
+            Debug.LogError("Timer (TimerProgressBar) non assigné dans l'Inspector !");
         }
     }
 
@@ -152,6 +166,7 @@ public class InkDialogueManager : MonoBehaviour
         story.BindExternalFunction<int>("Timide", Timide);
         story.BindExternalFunction<int>("TimerStart", ShowTimerObject);
         story.BindExternalFunction("PlayExplosion", () => PlayExplosion());
+        story.BindExternalFunction<int>("TimerCV", launch);
 
         JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
         JaugeManagerDouble jaugeManager2 = FindAnyObjectByType<JaugeManagerDouble>();
@@ -174,7 +189,7 @@ public class InkDialogueManager : MonoBehaviour
         }
         else
         {
-            Debug.LogError("JaugeManager not found in the scene!");
+            Debug.LogError("JaugeManager2 not found in the scene!");
         }
         if (levelManager != null)
         {
@@ -182,7 +197,7 @@ public class InkDialogueManager : MonoBehaviour
         }
         else
         {
-            Debug.LogError("JaugeManager not found in the scene!");
+            Debug.LogError("LevelManager not found in the scene!");
         }
 
         jaugeListener.StartListening(story);
@@ -197,6 +212,27 @@ public class InkDialogueManager : MonoBehaviour
         Timer timer = timerPrefab.GetComponent<Timer>();
         if (timer != null)
             timer.ActivateTimer(time);
+    }
+
+    // Appelée depuis Ink : ~ TimerCV(10)
+    public void launch(int time)
+    {
+        if (time <= 0)
+        {
+            Timer.Stop();
+            Bar.SetActive(false);
+            return;
+        }
+
+        Bar.SetActive(true);
+        Timer.StartTimer(time, true);
+    }
+
+    // Appelée automatiquement quand le timer arrive à 0
+    private void OnCVTimerEnd()
+    {
+        Bar.SetActive(false);
+        ContinueStory();
     }
 
     public void ChangeImage(int number)
@@ -217,44 +253,45 @@ public class InkDialogueManager : MonoBehaviour
             }
         }
 
-    Debug.LogWarning("ChangeImage : aucune image avec l'id " + number);
-}
+        Debug.LogWarning("ChangeImage : aucune image avec l'id " + number);
+    }
 
-        public void AnimPerso(int number)
+    public void AnimPerso(int number)
+    {
+        StartCoroutine(AnimPersoDelayed(number));
+    }
+
+    private IEnumerator AnimPersoDelayed(int number)
+    {
+        yield return null;
+
+        if (!animCharacter.gameObject.activeInHierarchy) yield break;
+
+        if (number == 1)
         {
-            StartCoroutine(AnimPersoDelayed(number));
+            animCharacter.SetTrigger("Arrive");
         }
-
-        private IEnumerator AnimPersoDelayed(int number)
+        else if (number == 2)
         {
-            yield return null;
-
-            if (!animCharacter.gameObject.activeInHierarchy) yield break;
-
-            if (number == 1) 
-            {
-                animCharacter.SetTrigger("Arrive");
-            }
-            else if (number == 2) 
-            {
-                animCharacter.SetTrigger("Part");
-            }
-            else if (number == 3) animCharacter.SetTrigger("fade");
-            else if (number == 4) animCharacter.SetTrigger("fadeVS");
+            animCharacter.SetTrigger("Part");
         }
-        public void Timide(int number)
+        else if (number == 3) animCharacter.SetTrigger("fade");
+        else if (number == 4) animCharacter.SetTrigger("fadeVS");
+    }
+
+    public void Timide(int number)
+    {
+        TMP_Text tmp = dialogueBoxText.GetComponent<TMP_Text>();
+        if (number == 0)
         {
-            TMP_Text tmp = dialogueBoxText.GetComponent<TMP_Text>();
-            if(number == 0)
-            {
             tmp.fontSizeMax = 72;
-            }
-            else if(number == 1)
-            {
-            tmp.fontSizeMax = 54;
-            }
-
         }
+        else if (number == 1)
+        {
+            tmp.fontSizeMax = 54;
+        }
+    }
+
     public void ContinueStory()
     {
         if (story.canContinue)
@@ -269,29 +306,28 @@ public class InkDialogueManager : MonoBehaviour
             // Display the text on screen!
             PrintContent(text, tags);
         }
-        else if ((story.currentChoices.Count > 0))
+        else if (story.currentChoices.Count > 0)
         {
-            choiceBox.gameObject.SetActive(true) ;
+            choiceBox.gameObject.SetActive(true);
             dialogueBox.gameObject.SetActive(false);
             if (story.currentChoices.Count > choiceBox.childCount)
             {
-                Transform newButton = Instantiate(choiceButton,choiceBox);
+                Transform newButton = Instantiate(choiceButton, choiceBox);
             }
             for (int i = 0; i < choiceBox.childCount; i++)
             {
-                if (i < (story.currentChoices.Count))
+                if (i < story.currentChoices.Count)
                 {
                     Choice choice = story.currentChoices[i];
                     choiceBox.GetChild(i).gameObject.SetActive(true);
                     choiceBox.GetChild(i).GetComponent<Button>().onClick.RemoveAllListeners();
                     choiceBox.GetChild(i).GetComponent<Button>().onClick.AddListener(delegate { OnClickChoiceButton(choice); });
                     choiceBox.GetChild(i).GetChild(0).GetComponent<TMP_Text>().text = choice.text.Trim();
-
                 }
-                else {
+                else
+                {
                     choiceBox.GetChild(i).gameObject.SetActive(false);
                 }
-                
             }
         }
         else
@@ -332,7 +368,7 @@ public class InkDialogueManager : MonoBehaviour
             {
                 continue;
             }
-            
+
             tagSplit = tags[i].Trim().Split(":");
 
             if (tagSplit[0] == "FX")
@@ -345,6 +381,7 @@ public class InkDialogueManager : MonoBehaviour
             //if the tag is named CV, then display the CV panel and inactive dialogue box and jauge panel
             if (tagSplit[0] == "CV")
             {
+                JaugeUI.SetActive(false);
                 cvPanel.gameObject.SetActive(true);
                 dialogueBox.gameObject.SetActive(false);
                 jaugePanel.gameObject.SetActive(false);
@@ -358,6 +395,11 @@ public class InkDialogueManager : MonoBehaviour
 
             else
             {
+                // On quitte le mode CV : on annule le timer (sans déclencher OnTimerEnd)
+                if (Timer != null) Timer.Stop();
+                if (Bar != null) Bar.SetActive(false);
+
+                JaugeUI.SetActive(true);
                 cvPanel.gameObject.SetActive(false);
                 dialogueBox.gameObject.SetActive(true);
                 jaugePanel.gameObject.SetActive(!hideJauge);
@@ -423,16 +465,8 @@ public class InkDialogueManager : MonoBehaviour
                 //Change text
                 StartTyping(content);
 
-                //old coroutine methode
-                //if (displayLineCoroutine != null)
-                //{
-                //    StopCoroutine(displayLineCoroutine);
-                //}
-                //displayLineCoroutine = StartCoroutine(DisplayLine(content));
                 LogText.GetComponent<TMP_Text>().text += "<color=red>" + characterName + "</color=red>" + "    " + content + " <br>";
-
             }
-
         }
 
         if (explode)
@@ -456,10 +490,8 @@ public class InkDialogueManager : MonoBehaviour
             {
                 tmp.text += letter;
                 await Awaitable.WaitForSecondsAsync(typingSpeed, token);
-                
             }
         }
-
         catch (OperationCanceledException)
         {
             return;
@@ -478,28 +510,10 @@ public class InkDialogueManager : MonoBehaviour
     private void CancelTyping()
     {
         if (typingCts == null) return;
-        typingCts.Cancel();     
+        typingCts.Cancel();
         typingCts.Dispose();
         typingCts = null;
     }
-
-    //old coroutine methode
-    //private IEnumerator DisplayLine(string line)
-    //{
-    //    //empty the dialogue text
-    //    dialogueBoxText.GetComponent<TMP_Text>().text ="";
-    //    canContinueToNextLine = false;
-    //    canContinueIcon.gameObject.SetActive(false);
-    //    //display each letter one at a time
-    //    foreach (char letter in line.ToCharArray())
-    //    {
-    //        dialogueBoxText.GetComponent<TMP_Text>().text += letter;
-    //        yield return new WaitForSeconds(typingSpeed);
-    //    }
-    //    canContinueToNextLine = true;
-    //    canContinueIcon.gameObject.SetActive(true);
-    //}
-
 
     // after press choice
     void OnClickChoiceButton(Choice choice)
@@ -517,20 +531,11 @@ public class InkDialogueManager : MonoBehaviour
         if (!canContinueToNextLine)
         {
             // first click: triggered while typing
-            // action: stop the typing coroutine, instantly display the entire sentence, and change the state to active "completed"
-            CancelTyping();   
+            // action: stop the typing, instantly display the entire sentence, and change the state to "completed"
+            CancelTyping();
             dialogueBoxText.GetComponent<TMP_Text>().text = currentLineText;
             canContinueToNextLine = true;
             canContinueIcon.gameObject.SetActive(true);
-
-            //old coroutine methode
-            //if (displayLineCoroutine != null)
-            //{
-            //    StopCoroutine(displayLineCoroutine);
-            //}
-            //dialogueBoxText.GetComponent<TMP_Text>().text = currentLineText;
-            //canContinueToNextLine = true;
-            //canContinueIcon.gameObject.SetActive(true);
         }
         else
         {
@@ -573,6 +578,8 @@ public class InkDialogueManager : MonoBehaviour
         CancelTyping();
         if (explosionVideo != null)
             explosionVideo.loopPointReached -= OnExplosionVideoEnd;
+        if (Timer != null)
+            Timer.OnTimerEnd -= OnCVTimerEnd;
     }
 
     void EnterOvertTalk()
@@ -591,7 +598,6 @@ public class InkDialogueManager : MonoBehaviour
     }
 
 
-
     #region  SL
     public string SaveInk()
     {
@@ -599,11 +605,11 @@ public class InkDialogueManager : MonoBehaviour
         return savedJson;
     }
 
-
     public void LoadInk(string savedJson)
     {
         story.state.LoadJson(savedJson);
     }
+
     public void OnSave()
     {
         try
@@ -648,14 +654,15 @@ public class InkDialogueManager : MonoBehaviour
     public void OnLog()
     {
         LogBox.gameObject.SetActive(true);
-
     }
     #endregion
+
     #region RPG
     public void OnCheck()
     {
 
     }
+
     public void SetCurrentIndex(string ChoiceText)
     {
         bool isFind = false;
@@ -665,9 +672,8 @@ public class InkDialogueManager : MonoBehaviour
             {
                 if (isFind)
                 {
-                    Debug.Log("BUG��Can't have duplicate choices����" + ChoiceText);
+                    Debug.Log("BUG: Can't have duplicate choices : " + ChoiceText);
                     break;
-
                 }
                 story.ChooseChoiceIndex(story.currentChoices[i].index);
                 isFind = true;
@@ -676,16 +682,13 @@ public class InkDialogueManager : MonoBehaviour
 
         if (!isFind)
         {
-            Debug.Log("Warning��Choice does not exist����" + ChoiceText);
+            Debug.Log("Warning: Choice does not exist : " + ChoiceText);
         }
         else
         {
             ContinueStory();
         }
-
     }
     #endregion
 
 }
-
-
