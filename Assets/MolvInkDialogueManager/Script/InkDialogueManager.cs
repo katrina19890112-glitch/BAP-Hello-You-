@@ -105,7 +105,6 @@ public class InkDialogueManager : MonoBehaviour
     //token call the stop of awaitable animation of texttyping
     private CancellationTokenSource typingCts;
 
-
     void Awake()
     {
         savePath = Path.Combine(Application.persistentDataPath, SaveFileName);
