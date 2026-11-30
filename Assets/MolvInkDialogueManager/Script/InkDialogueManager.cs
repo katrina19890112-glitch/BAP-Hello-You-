@@ -78,6 +78,7 @@ public class InkDialogueManager : MonoBehaviour
 
     [Header("Pictures")]
     [SerializeField] private Image pictureDisplay;
+    [SerializeField] private Image Verre;
     [SerializeField] private List<PictureEntry> pictures = new List<PictureEntry>();
 
     [Serializable]
@@ -163,7 +164,8 @@ public class InkDialogueManager : MonoBehaviour
         story = new Story(inkJSONAsset.text);
 
         // Toujours disponibles
-        story.BindExternalFunction<int>("ChangeImage", ChangeImage);
+        story.BindExternalFunction<int>("ImageAnimation", ChangeImage);
+        story.BindExternalFunction<int>("ServiceAnim", AnimService);
         story.BindExternalFunction<int>("AnimPerso", AnimPerso);
         story.BindExternalFunction<int>("Timide", Timide);
         story.BindExternalFunction<int>("TimerStart", ShowTimerObject);
@@ -186,6 +188,10 @@ public class InkDialogueManager : MonoBehaviour
             story.BindExternalFunction<int>("ChangeValue", jaugeManager.ChangeValue);
             story.BindExternalFunction<int>("SetComfortThisPNJ", jaugeManager.InialiseComfort);
             story.BindExternalFunction<int>("SetJaugeMode", jaugeManager.SetMode);
+
+            story.BindExternalFunction<int>("Boisson", jaugeManager.Boisson);
+            story.BindExternalFunction("ServirBoisson", () => jaugeManager.servir());
+
             story.BindExternalFunction("DivideJauge", () => jaugeManager.DivideJauge());
         }
         else
@@ -262,6 +268,24 @@ public class InkDialogueManager : MonoBehaviour
                 return;
             }
         }
+
+        Debug.LogWarning("ChangeImage : aucune image avec l'id " + number);
+    }
+
+    public void AnimService(int number)
+    {
+        if (number == 0)
+        {
+            Verre.gameObject.SetActive(false);
+            return;
+        }
+
+        else if (number == 1)
+        {
+            Verre.gameObject.SetActive(true);
+            return;
+        }
+
 
         Debug.LogWarning("ChangeImage : aucune image avec l'id " + number);
     }

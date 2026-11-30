@@ -3,7 +3,6 @@ using UnityEngine;
 using UnityEngine.UI;
 using Ink.Runtime;
 using System;
-using Unity.VisualScripting;
 
 public class JaugeManager : MonoBehaviour
 {
@@ -153,6 +152,7 @@ public class JaugeManager : MonoBehaviour
     {
 
         yield return new WaitForSeconds(2f);
+        SceneFader.Load("LevelSelector");
 
         jauge.Reset();
         Refresh();
