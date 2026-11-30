@@ -1,12 +1,11 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.UI;
-using Ink.Runtime;
-using System;
 
 public class JaugeManager : MonoBehaviour
 {
     public enum JaugeMode { Normal = 0, Coeur = 1 }
+    
     private enum States
     {
         Angry = 0,
@@ -25,8 +24,33 @@ public class JaugeManager : MonoBehaviour
 
     [Header("Coeur")]
     public GameObject CoeurContainer;
-    [SerializeField] private Image[] hearts;          // coeurs
+    [SerializeField] private Image[] hearts;
     [SerializeField] private Color heartOff = new Color32(68, 82, 125, 171);
+
+    [Header("Son")]
+    [SerializeField] private AudioSource audioSource;
+    public AudioClip NotValid;
+    public AudioClip Valid;
+
+    [Header("UI")]
+    public Image uiImage;
+    public GameObject Angry;
+    public GameObject Sadness;
+    public GameObject Sad;
+    public GameObject Simp;
+    public GameObject Happy;
+    public Animator Anim;
+
+    [Header("Le double")]
+    public GameObject Double;
+    public GameObject UIDouble;
+    public Animator DoubleAnim;
+
+    [Header("Le Bar")]
+    public int Drink = 0;
+
+    private Jauge jauge;
+    private bool isDefeated = false; // Empêche de lancer la défaite en boucle
 
     private class Jauge
     {
@@ -54,27 +78,13 @@ public class JaugeManager : MonoBehaviour
         }
     }
 
-    [Header("UI")]
-    public Image uiImage;
-    public GameObject Angry;
-    public GameObject Sadness;
-    public GameObject Sad;
-    public GameObject Simp;
-    public GameObject Happy;
-    public Animator Anim;
-
-    private Jauge jauge;
-    [Header("Le double")]
-    public GameObject Double;
-    public GameObject UIDouble;
-    public Animator DoubleAnim;
-
-    [Header("Le Bar")]
-    public int Drink = 0;
-
     void Awake()
     {
         jauge = new Jauge(startingJauge);
+        
+        // Sécurité : récupère l'AudioSource sur l'objet s'il n'est pas assigné dans l'inspecteur
+        if (audioSource == null)
+            audioSource = GetComponent<AudioSource>();
     }
 
     void Start()
@@ -84,35 +94,73 @@ public class JaugeManager : MonoBehaviour
 
     public void ChangeValue(int comfortChange)
     {
+        if (audioSource != null)
+        {
+            if (comfortChange > 0 && Valid != null) 
+                audioSource.PlayOneShot(Valid);
+            else if (comfortChange < 0 && NotValid != null) 
+                audioSource.PlayOneShot(NotValid);
+        }
+
         jauge.Add(comfortChange);
         Refresh();
-        Debug.Log("comfort value changed, jauge value: " + jauge.Value);
+        Debug.Log("Comfort value changed, jauge value: " + jauge.Value);
     }
 
-    public void InialiseComfort(int comfort)
+    // Attention : si tu appelles cette fonction depuis Ink ou un bouton, mets à jour le nom !
+    public void InitialiseComfort(int comfort)
     {
         startingJauge = comfort;
         jauge = new Jauge(comfort);
+        isDefeated = false;
         Refresh();
-        Debug.Log("Default comfort pour cette PNJ est" + jauge.Value);
+        Debug.Log("Default comfort pour ce PNJ est : " + jauge.Value);
     }
 
     public void DivideJauge()
     {
-        UIDouble.SetActive(true);
-        Double.SetActive(true);
-        Anim.SetTrigger("JaugeDivide");
-        DoubleAnim.SetTrigger("JaugeDvide2");
+        if (UIDouble != null) UIDouble.SetActive(true);
+        if (Double != null) Double.SetActive(true);
+        if (Anim != null) Anim.SetTrigger("JaugeDivide");
+        if (DoubleAnim != null) DoubleAnim.SetTrigger("JaugeDivide2"); // Vérifie l'orthographe dans ton Animator ("JaugeDvide2" dans ton ancien code)
     }
 
     public void SetMode(int m)
     {
-        mode = (JaugeMode)m;
-        Refresh();
+        if (System.Enum.IsDefined(typeof(JaugeMode), m))
+        {
+            mode = (JaugeMode)m;
+            Refresh();
+        }
+    }
+
+    private void Refresh()
+    {
+        bool isCoeur = (mode == JaugeMode.Coeur);
+        
+        if (normalRoot != null) normalRoot.SetActive(!isCoeur);
+        if (CoeurContainer != null) CoeurContainer.SetActive(isCoeur);
+        if (uiImage != null) uiImage.enabled = !isCoeur;
+
+        if (isCoeur) 
+        { 
+            RefreshCoeur(); 
+            HideAllFaces(); 
+        }
+        else 
+        {
+            RefreshNormal();
+        }
+
+        if (jauge.State == States.Angry && !isDefeated)
+        {
+            StartCoroutine(Defaite());
+        }
     }
 
     private void RefreshNormal()
     {
+        if (uiImage == null) return;
 
         switch (jauge.State)
         {
@@ -139,62 +187,49 @@ public class JaugeManager : MonoBehaviour
         }
     }
 
-    private void SetFace(GameObject face)
+    private void SetFace(GameObject activeFace)
     {
-        Happy.SetActive(face == Happy);
-        Simp.SetActive(face == Simp);
-        Sad.SetActive(face == Sad);
-        Sadness.SetActive(face == Sadness);
-        Angry.SetActive(face == Angry);
-    }
-
-    private IEnumerator Defaite()
-    {
-
-        yield return new WaitForSeconds(2f);
-        SceneFader.Load("LevelSelector");
-
-        jauge.Reset();
-        Refresh();
-    }
-
-
-    private void Refresh()
-    {
-        bool coeur = mode == JaugeMode.Coeur;
-        if (normalRoot != null) normalRoot.SetActive(!coeur);
-        if (CoeurContainer != null) CoeurContainer.SetActive(coeur);
-
-        if (uiImage != null) uiImage.enabled = !coeur;
-
-        if (coeur) { RefreshCoeur(); HideAllFaces(); }
-        else RefreshNormal();
-
-        if (jauge.State == States.Angry)
-            StartCoroutine(Defaite());
+        if (Happy != null) Happy.SetActive(activeFace == Happy);
+        if (Simp != null) Simp.SetActive(activeFace == Simp);
+        if (Sad != null) Sad.SetActive(activeFace == Sad);
+        if (Sadness != null) Sadness.SetActive(activeFace == Sadness);
+        if (Angry != null) Angry.SetActive(activeFace == Angry);
     }
 
     private void HideAllFaces()
     {
-        Happy.SetActive(false);
-        Simp.SetActive(false);
-        Sad.SetActive(false);
-        Sadness.SetActive(false);
-        Angry.SetActive(false);
+        SetFace(null);
     }
 
     private void RefreshCoeur()
     {
+        if (hearts == null) return;
+
         for (int i = 0; i < hearts.Length; i++)
-            hearts[i].color = i < jauge.Value ? Color.white : heartOff;
+        {
+            if (hearts[i] != null)
+                hearts[i].color = i < jauge.Value ? Color.white : heartOff;
+        }
     }
 
-    public void Boisson(int mélange)
+    private IEnumerator Defaite()
     {
-        Drink += mélange;
+        isDefeated = true;
+        yield return new WaitForSeconds(2f);
+        
+        SceneFader.Load("LevelSelector");
+
+        jauge.Reset();
+        isDefeated = false;
+        Refresh();
     }
 
-    public void servir()
+    public void Boisson(int melange)
+    {
+        Drink += melange;
+    }
+
+    public void Servir()
     {
         ChangeValue(Drink);
         Drink = 0;

@@ -186,11 +186,11 @@ public class InkDialogueManager : MonoBehaviour
         if (jaugeManager != null)
         {
             story.BindExternalFunction<int>("ChangeValue", jaugeManager.ChangeValue);
-            story.BindExternalFunction<int>("SetComfortThisPNJ", jaugeManager.InialiseComfort);
+            story.BindExternalFunction<int>("SetComfortThisPNJ", jaugeManager.InitialiseComfort);
             story.BindExternalFunction<int>("SetJaugeMode", jaugeManager.SetMode);
 
             story.BindExternalFunction<int>("Boisson", jaugeManager.Boisson);
-            story.BindExternalFunction("ServirBoisson", () => jaugeManager.servir());
+            story.BindExternalFunction("ServirBoisson", () => jaugeManager.Servir());
 
             story.BindExternalFunction("DivideJauge", () => jaugeManager.DivideJauge());
         }
