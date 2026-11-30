@@ -45,6 +45,9 @@ public class InkDialogueManager : MonoBehaviour
     private List<string> charactersPos = new List<string>();
     [SerializeField]
     private float typingSpeed = 0.04f;
+    private int[] motionStyles = { 0 };
+    private float motionSpeed = 1f;
+    private float motionPhaseStep = 0.25f;
 
     private string savePath;
     private const string SaveFileName = "01.json";
@@ -166,6 +169,14 @@ public class InkDialogueManager : MonoBehaviour
         story.BindExternalFunction<int>("TimerStart", ShowTimerObject);
         story.BindExternalFunction("PlayExplosion", () => PlayExplosion());
         story.BindExternalFunction<int>("TimerCV", launch);
+        story.BindExternalFunction<string, float, float>("ChoiceMotion", (styles, speed, phase) =>
+        {
+            string[] parts = styles.Split(',');
+            motionStyles = new int[parts.Length];
+            for (int i = 0; i < parts.Length; i++) int.TryParse(parts[i].Trim(), out motionStyles[i]);
+            motionSpeed = speed;
+            motionPhaseStep = phase;
+        });
 
         JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
         JaugeManagerDouble jaugeManager2 = FindAnyObjectByType<JaugeManagerDouble>();
@@ -318,10 +329,13 @@ public class InkDialogueManager : MonoBehaviour
                 if (i < story.currentChoices.Count)
                 {
                     Choice choice = story.currentChoices[i];
-                    choiceBox.GetChild(i).gameObject.SetActive(true);
-                    choiceBox.GetChild(i).GetComponent<Button>().onClick.RemoveAllListeners();
-                    choiceBox.GetChild(i).GetComponent<Button>().onClick.AddListener(delegate { OnClickChoiceButton(choice); });
-                    choiceBox.GetChild(i).GetChild(0).GetComponent<TMP_Text>().text = choice.text.Trim();
+                    Transform slot = choiceBox.GetChild(i);
+                    slot.gameObject.SetActive(true);
+                    Button btn = slot.GetComponentInChildren<Button>(true);
+                    btn.onClick.RemoveAllListeners();
+                    btn.onClick.AddListener(delegate { OnClickChoiceButton(choice); });
+                    slot.GetComponentInChildren<TMP_Text>(true).text = choice.text.Trim();
+                    PlayChoiceMotion(btn.GetComponent<Animator>(), i);
                 }
                 else
                 {
@@ -512,6 +526,13 @@ public class InkDialogueManager : MonoBehaviour
         typingCts.Cancel();
         typingCts.Dispose();
         typingCts = null;
+    }
+
+    private void PlayChoiceMotion(Animator anim, int index)
+    {
+        int style = motionStyles[Mathf.Min(index, motionStyles.Length - 1)];
+        anim.speed = motionSpeed;
+        anim.Play("Motion" + style, 0, (index * motionPhaseStep) % 1f);
     }
 
     // after press choice
