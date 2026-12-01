@@ -16,9 +16,9 @@ EXTERNAL DivideJauge()
 EXTERNAL ChangeValue2(amount)
 EXTERNAL SetComfortThisPNJ2(amount)
 EXTERNAL ChoiceMotion(style, speed, phase)
+EXTERNAL ScatterChoices()
 
 EXTERNAL TimerCV(amount)
-EXTERNAL TimerQuestion(amount)
 
 ~TimerCV(10)
 ~SetJaugeMode(0)
@@ -32,7 +32,7 @@ Effectivement, tenez il est là ! #CHAR:VOUS:Happy
 Merci...#CHAR:EmoBoy:Sad
 Dites vous l'avez pas regardé ?#CHAR:EmoBoy:Sad
 
-~ChoiceMotion("1,2,3,4", 1.0, 0.25)
+    ~ ScatterChoices()
     *Dire la vérité
     ~comfort += 1
     ~ChangeValue(1)
@@ -43,17 +43,6 @@ Dites vous l'avez pas regardé ?#CHAR:EmoBoy:Sad
     ~ChangeValue(-1)
     Euuuuh nan pourquoi ? Qui ferait ça ?#CHAR:VOUS:Happy
     Je vous ai vu le lire avant d'arriver...#CHAR:EmoBoy:Sad
-    
-    *Dire la vérité 2
-    ~comfort += 1
-    ~ChangeValue(1)
-    Oui, désolé, il était par terre et je l'ai ramassé déjà ouvert.#CHAR:VOUS:Happy
-    C'est pas grave, j'aime bien votre honnêteté.#CHAR:EmoBoy:Happy    
-    *Mentir2 
-    ~comfort -= 1
-    ~ChangeValue(-1)
-    Euuuuh nan pourquoi ? Qui ferait ça ?#CHAR:VOUS:Happy
-    Je vous ai vu le lire avant d'arriver...#CHAR:EmoBoy:Sad    
 
 - Et bien en tout casbienvenue à l'île de Katamari !#CHAR:VOUS:Happy
 Ici vous pourrez trouver...#CHAR:VOUS:Happy
@@ -63,7 +52,7 @@ Et si je vous en racontais une bonne ?#CHAR:VOUS:Happy
 À vrai dire je ne voulais pas-#CHAR:EmoBoy:Happy
 Que penses-tu de ça ?!#CHAR:VOUS:Happy
 
-~ChoiceMotion(0, 1.0, 0)
+    ~ChoiceMotion("1,2", 1.0, 0)
     *Faire une blague malgré votre piètre humour
     ~comfort += 1
     ~ChangeValue(1)
@@ -90,7 +79,6 @@ Parce qu'ils ont peur du net.#CHAR:EmoBoy:Happy
     
 - D'ailleurs tu viens de mettre quoi dans mon verre ?#CHAR:VOUS:Happy
 
-    ~TimerQuestion(10)
     *Bon!!!!!
     ~Boisson(2)
     *Mauvais.

@@ -53,6 +53,8 @@ public class InkDialogueManager : MonoBehaviour
     private const string SaveFileName = "01.json";
     private bool hideJauge = false;
 
+    private ChoiceScatter scatter;
+
     [Header("Animations")]
     public Animator animCharacter;
 
@@ -119,6 +121,7 @@ public class InkDialogueManager : MonoBehaviour
         characterNameBox = dialogueBox.Find("Character Name Box");
         characterNameText = characterNameBox.Find("Text");
         choiceBox = canvas.Find("Choice Box");
+        scatter = choiceBox.GetComponent<ChoiceScatter>();
         choiceButton = choiceBox.Find("Choice Button");
         characterBox = canvas.Find("Character Box");
         LogBox = canvas.Find("Log Box");
@@ -180,6 +183,7 @@ public class InkDialogueManager : MonoBehaviour
             motionSpeed = speed;
             motionPhaseStep = phase;
         });
+        story.BindExternalFunction("ScatterChoices", () => scatter.Request());
 
         JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
         JaugeManagerDouble jaugeManager2 = FindAnyObjectByType<JaugeManagerDouble>();
@@ -382,6 +386,7 @@ public class InkDialogueManager : MonoBehaviour
                     choiceBox.GetChild(i).gameObject.SetActive(false);
                 }
             }
+            scatter.Apply(story.currentChoices.Count);
         }
         else
         {
