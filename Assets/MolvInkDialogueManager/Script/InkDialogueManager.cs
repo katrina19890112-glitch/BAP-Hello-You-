@@ -171,6 +171,7 @@ public class InkDialogueManager : MonoBehaviour
         story.BindExternalFunction<int>("TimerStart", ShowTimerObject);
         story.BindExternalFunction("PlayExplosion", () => PlayExplosion());
         story.BindExternalFunction<int>("TimerCV", launch);
+        story.BindExternalFunction<int>("TimerQuestion", launchQuestion);
         story.BindExternalFunction<string, float, float>("ChoiceMotion", (styles, speed, phase) =>
         {
             string[] parts = styles.Split(',');
@@ -244,10 +245,25 @@ public class InkDialogueManager : MonoBehaviour
         Timer.StartTimer(time, true);
     }
 
+    public void launchQuestion(int time)
+    {
+        if (time <= 0)
+        { 
+            Timer.Stop();
+            return;
+        }
+
+        Bar.SetActive(true);
+        Timer.StartTimer(time, true);
+    }
+
     // Appelée automatiquement quand le timer arrive à 0
     private void OnCVTimerEnd()
     {
         Bar.SetActive(false);
+        choiceBox.gameObject.SetActive(false);
+        JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
+        jaugeManager.ChangeValue(-1);
         ContinueStory();
     }
 

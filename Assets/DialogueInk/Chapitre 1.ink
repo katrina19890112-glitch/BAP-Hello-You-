@@ -18,6 +18,7 @@ EXTERNAL SetComfortThisPNJ2(amount)
 EXTERNAL ChoiceMotion(style, speed, phase)
 
 EXTERNAL TimerCV(amount)
+EXTERNAL TimerQuestion(amount)
 
 ~TimerCV(10)
 ~SetJaugeMode(0)
@@ -89,6 +90,7 @@ Parce qu'ils ont peur du net.#CHAR:EmoBoy:Happy
     
 - D'ailleurs tu viens de mettre quoi dans mon verre ?#CHAR:VOUS:Happy
 
+    ~TimerQuestion(10)
     *Bon!!!!!
     ~Boisson(2)
     *Mauvais.
