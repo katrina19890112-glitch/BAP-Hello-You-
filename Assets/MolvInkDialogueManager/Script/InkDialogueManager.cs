@@ -172,6 +172,7 @@ public class InkDialogueManager : MonoBehaviour
         story.BindExternalFunction<int>("AnimPerso", AnimPerso);
         story.BindExternalFunction<int>("Timide", Timide);
         story.BindExternalFunction<int>("TimerStart", ShowTimerObject);
+        story.BindExternalFunction("TimerStop",() => DeleteTimerObject());
         story.BindExternalFunction("PlayExplosion", () => PlayExplosion());
         story.BindExternalFunction<int>("TimerCV", launch);
         story.BindExternalFunction<int>("TimerQuestion", launchQuestion);
@@ -233,6 +234,10 @@ public class InkDialogueManager : MonoBehaviour
         Timer timer = timerPrefab.GetComponent<Timer>();
         if (timer != null)
             timer.ActivateTimer(time);
+    }
+    public void DeleteTimerObject()
+    {
+        timerPrefab.SetActive(true);
     }
 
     // Appelée depuis Ink : ~ TimerCV(10)
