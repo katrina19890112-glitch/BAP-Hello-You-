@@ -14,6 +14,7 @@ EXTERNAL Boisson(amount)
 EXTERNAL ServirBoisson()
 
 EXTERNAL DivideJauge()
+EXTERNAL MergeJauge()
 EXTERNAL ChangeValue2(amount)
 EXTERNAL SetComfortThisPNJ2(amount)
 EXTERNAL ChoiceMotion(style, speed, phase)
@@ -30,6 +31,10 @@ Hello, You ! est un jeu visual novel de choix de dialogues dans lequel le joueur
 ~AnimPerso(1)
 Excusez moi, j'ai perdu mon journal, est-ce que vous l'aurez vu ? #CHAR:EmoBoy:Sad
 Effectivement, tenez il est là ! #CHAR:VOUS:Happy
+~DivideJauge()
+Excusez moi, j'ai perdu mon journal, est-ce que vous l'aurez vu ? #CHAR:EmoBoy:Sad
+Effectivement, tenez il est là ! #CHAR:VOUS:Happy
+~MergeJauge()
 Merci...#CHAR:EmoBoy:Sad
 Dites vous l'avez pas regardé ?#CHAR:EmoBoy:Sad
 

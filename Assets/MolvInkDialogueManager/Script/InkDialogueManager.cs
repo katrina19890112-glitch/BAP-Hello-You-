@@ -199,6 +199,7 @@ public class InkDialogueManager : MonoBehaviour
             story.BindExternalFunction("ServirBoisson", () => jaugeManager.Servir());
 
             story.BindExternalFunction("DivideJauge", () => jaugeManager.DivideJauge());
+            story.BindExternalFunction("MergeJauge", () => jaugeManager.MergeJauge());
         }
         else
         {

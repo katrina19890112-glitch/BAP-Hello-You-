@@ -46,11 +46,18 @@ public class JaugeManager : MonoBehaviour
     public GameObject UIDouble;
     public Animator DoubleAnim;
 
+    [Header("Animation inverse")]
+    [SerializeField] private string mergeTrigger = "JaugeMerge";
+    [SerializeField] private string mergeTriggerDouble = "JaugeMerge2";
+    [SerializeField] private float mergeDuration = 1f;
+
+private Coroutine mergeRoutine;
+
     [Header("Le Bar")]
     public int Drink = 0;
 
     private Jauge jauge;
-    private bool isDefeated = false; // Empêche de lancer la défaite en boucle
+    private bool isDefeated = false; 
 
     private class Jauge
     {
@@ -82,7 +89,6 @@ public class JaugeManager : MonoBehaviour
     {
         jauge = new Jauge(startingJauge);
         
-        // Sécurité : récupère l'AudioSource sur l'objet s'il n'est pas assigné dans l'inspecteur
         if (audioSource == null)
             audioSource = GetComponent<AudioSource>();
     }
@@ -107,7 +113,6 @@ public class JaugeManager : MonoBehaviour
         Debug.Log("Comfort value changed, jauge value: " + jauge.Value);
     }
 
-    // Attention : si tu appelles cette fonction depuis Ink ou un bouton, mets à jour le nom !
     public void InitialiseComfort(int comfort)
     {
         startingJauge = comfort;
@@ -122,7 +127,29 @@ public class JaugeManager : MonoBehaviour
         if (UIDouble != null) UIDouble.SetActive(true);
         if (Double != null) Double.SetActive(true);
         if (Anim != null) Anim.SetTrigger("JaugeDivide");
-        if (DoubleAnim != null) DoubleAnim.SetTrigger("JaugeDivide2"); // Vérifie l'orthographe dans ton Animator ("JaugeDvide2" dans ton ancien code)
+        if (DoubleAnim != null) DoubleAnim.SetTrigger("JaugeDivide2");
+    }
+
+
+    public void MergeJauge()
+    {
+        if (mergeRoutine != null) return;
+        if (Double == null || !Double.activeSelf) return;
+
+        mergeRoutine = StartCoroutine(MergeJaugeRoutine());
+    }
+
+    private IEnumerator MergeJaugeRoutine()
+    {
+        if (Anim != null) Anim.SetTrigger(mergeTrigger);
+        if (DoubleAnim != null) DoubleAnim.SetTrigger(mergeTriggerDouble);
+
+        yield return new WaitForSeconds(mergeDuration);
+
+        if (Double != null) Double.SetActive(false);
+        if (UIDouble != null) UIDouble.SetActive(false);
+
+        mergeRoutine = null;
     }
 
     public void SetMode(int m)

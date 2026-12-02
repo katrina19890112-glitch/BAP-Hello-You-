@@ -18,12 +18,14 @@ public class UnityEventsDynaGameplay : MonoBehaviour
     public UnityEvent onTimer;
     public UnityEvent onRythme;
     public UnityEvent onJauge;
+    public UnityEvent onJaugeRe;
 
     void Start()
     {
         onZoom.AddListener(() => zoomPrefab.SetActive(true));
         onTimer.AddListener(ShowTimerObject);
         onJauge.AddListener(Jauge.DivideJauge);
+        onJaugeRe.AddListener(Jauge.MergeJauge);
         onRythme.AddListener(() => rythmePrefab.SetActive(true));
     }
 
@@ -44,10 +46,12 @@ public class UnityEventsDynaGameplay : MonoBehaviour
         if (Keyboard.current.digit2Key.wasPressedThisFrame) onTimer.Invoke();
         if (Keyboard.current.digit3Key.wasPressedThisFrame) onRythme.Invoke();
         if (Keyboard.current.digit4Key.wasPressedThisFrame) onJauge.Invoke();
+        if (Keyboard.current.digit5Key.wasPressedThisFrame) onJaugeRe.Invoke();
     }
 
     public void ShowZoom()   => onZoom.Invoke();
     public void ShowTimer()  => onTimer.Invoke();
     public void ShowRythme() => onRythme.Invoke();
     public void ShowJauge() => onJauge.Invoke();
+    public void MaskJauge() => onJaugeRe.Invoke();
 }
