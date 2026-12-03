@@ -41,7 +41,7 @@ public class Buttons : MonoBehaviour
         {
             TMP_Text m_TextComponent = UIbossText.GetComponent<TMP_Text>();
             StartCoroutine(BossAffichage());
-            m_TextComponent.text = $"Boss Rush verrouillé ! Clients heureux actuels : {totalClientsHeureux}/12";
+            m_TextComponent.text = $"La journée spéciale est verrouillée ! Clients heureux actuels : {totalClientsHeureux}/12";
             
             Debug.Log("Boss Rush verrouillé ! Clients heureux actuels : " + totalClientsHeureux + "/12");
         }
