@@ -260,9 +260,9 @@ Bonne journée !! #CHAR:Cadum:Normal
 ~SetComfortThisPNJ(comfort)
 ~SetJaugeMode(0)
 
-Le CV de 3em client #CV: 
-~AnimPerso(1)
+Le CV de 3em client #CV:
 Bonjour cher-#CHAR:VOUS:Happy
+~AnimPerso(1)
 BONJOUR À TOUS MESDAMES ET MESSIEURS !!! #CHAR:EmoBoy:Happy
 Attendez q-#CHAR:VOUS:Happy
 Aujourd'hui est un programme spéciale puisque dans cette nouvelle édition, nous aurons un nouveau participant ! #CHAR:EmoBoy:Happy
