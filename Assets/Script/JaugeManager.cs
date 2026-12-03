@@ -41,6 +41,11 @@ public class JaugeManager : MonoBehaviour
     public GameObject Happy;
     public Animator Anim;
 
+    [Header("Secousse UI")]
+    [SerializeField] private RectTransform jaugeRect;
+    [SerializeField] private float shakeDuration = 5f;
+    [SerializeField] private float shakeMagnitude = 15f;
+
     [Header("Le double")]
     public GameObject Double;
     public GameObject UIDouble;
@@ -51,10 +56,12 @@ public class JaugeManager : MonoBehaviour
     [SerializeField] private string mergeTriggerDouble = "JaugeMerge2";
     [SerializeField] private float mergeDuration = 1f;
 
-private Coroutine mergeRoutine;
-
     [Header("Le Bar")]
     public int Drink = 0;
+
+    private Coroutine mergeRoutine;
+    private Coroutine shakeRoutine;
+    private Vector2 originalAnchoredPos;
 
     private Jauge jauge;
     private bool isDefeated = false; 
@@ -91,6 +98,12 @@ private Coroutine mergeRoutine;
         
         if (audioSource == null)
             audioSource = GetComponent<AudioSource>();
+
+        if (jaugeRect == null)
+            jaugeRect = GetComponent<RectTransform>();
+
+        if (jaugeRect != null)
+            originalAnchoredPos = jaugeRect.anchoredPosition;
     }
 
     void Start()
@@ -109,9 +122,46 @@ private Coroutine mergeRoutine;
         }
 
         jauge.Add(comfortChange);
+
+        if (comfortChange != 0)
+            TriggerShake(shakeDuration, shakeMagnitude);
+
         Refresh();
         Debug.Log("Comfort value changed, jauge value: " + jauge.Value);
     }
+
+    public void TriggerShake(float duration, float magnitude)
+    {
+        if (jaugeRect == null) return;
+
+        if (shakeRoutine != null)
+            StopCoroutine(shakeRoutine);
+        Debug.Log("Shake");
+
+        shakeRoutine = StartCoroutine(ShakeCoroutine(duration, magnitude));
+    }
+
+    private IEnumerator ShakeCoroutine(float duration, float magnitude)
+    {
+        float elapsed = 0.0f;
+        if (Anim != null)
+            Anim.enabled = false;
+
+        while (elapsed < duration)
+        {
+            float x = Random.Range(-1f, 1f) * magnitude;
+            float y = Random.Range(-1f, 1f) * magnitude;
+            jaugeRect.anchoredPosition = originalAnchoredPos + new Vector2(x, y);
+            elapsed += Time.unscaledDeltaTime;
+            yield return null;
+        }
+
+        jaugeRect.anchoredPosition = originalAnchoredPos;
+        if (Anim != null)
+            Anim.enabled = true;
+        shakeRoutine = null;
+    }
+
 
     public void InitialiseComfort(int comfort)
     {
@@ -129,7 +179,6 @@ private Coroutine mergeRoutine;
         if (Anim != null) Anim.SetTrigger("JaugeDivide");
         if (DoubleAnim != null) DoubleAnim.SetTrigger("JaugeDivide2");
     }
-
 
     public void MergeJauge()
     {

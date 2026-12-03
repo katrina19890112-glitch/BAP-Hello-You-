@@ -113,6 +113,13 @@ public class InkDialogueManager : MonoBehaviour
     //token call the stop of awaitable animation of texttyping
     private CancellationTokenSource typingCts;
 
+    [Header("Secousse UI")]
+    [SerializeField] private RectTransform CharacterRect;
+    [SerializeField] private float shakeMagnitude = 15f;
+    
+    private Coroutine shakeRoutine;
+    private Vector2 originalAnchoredPos;
+
     void Awake()
     {
         savePath = Path.Combine(Application.persistentDataPath, SaveFileName);
@@ -155,6 +162,12 @@ public class InkDialogueManager : MonoBehaviour
         {
             Debug.LogError("Timer (TimerProgressBar) non assigné dans l'Inspector !");
         }
+
+        if(CharacterRect == null)
+            CharacterRect = GetComponent<RectTransform>();
+
+        if (CharacterRect != null)
+            originalAnchoredPos = CharacterRect.anchoredPosition;
     }
 
     void Start()
@@ -369,10 +382,32 @@ public class InkDialogueManager : MonoBehaviour
         }
     }
 
+    public void TriggerShake(float magnitude)
+    {
+        if (CharacterRect == null) return;
+
+        if (shakeRoutine != null)
+            StopCoroutine(shakeRoutine);
+        Debug.Log("Shake");
+
+        shakeRoutine = StartCoroutine(ShakeCoroutine(magnitude));
+    }
+
+    private IEnumerator ShakeCoroutine(float magnitude)
+    {
+        float x = originalAnchoredPos.x;
+        float y = 1f * magnitude;
+        CharacterRect.anchoredPosition = originalAnchoredPos + new Vector2(x, y);
+        yield return new WaitForSeconds(0.1f);
+        CharacterRect.anchoredPosition = originalAnchoredPos;
+        shakeRoutine = null;
+    }
+
     public void ContinueStory()
     {
         if (story.canContinue)
         {
+            TriggerShake(shakeMagnitude);
             dialogueBox.gameObject.SetActive(true);
             choiceBox.gameObject.SetActive(false);
             string text = story.Continue();
