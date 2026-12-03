@@ -3313,7 +3313,7 @@ PrefabInstance:
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: inkJSONAsset
       value: 
-      objectReference: {fileID: 4900000, guid: 55aac5b44ab1cc6458a34be0a1d1c157, type: 3}
+      objectReference: {fileID: 4900000, guid: d83deda959612424c96de5f990eac40a, type: 3}
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: AnimCharacter
       value: 
