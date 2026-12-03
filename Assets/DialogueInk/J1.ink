@@ -22,6 +22,7 @@ EXTERNAL Simon()
 EXTERNAL TimerCV(amount)
 
 ~SetJaugeMode(0)
+~TimerCV(30)
 est bon public, rigole bcp<br>aime bien le rose<br>Aime bien les gens qui n'en disent jamais trop<br>aime les gens sincères #CV: 
 
 ~SetComfortThisPNJ(comfort)
