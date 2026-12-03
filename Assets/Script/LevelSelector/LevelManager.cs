@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using Unity.VisualScripting;
 
 public class LevelManager : MonoBehaviour
 {
@@ -127,13 +128,14 @@ public class LevelManager : MonoBehaviour
         DayFinish = false;
         finishLevel = false;
         NumberHappy = 0;
-        StartCoroutine(changement());
+        changement();
     }
 
-    IEnumerator changement()
+    private void changement()
     {
-        SceneFader.Load("ScenePostLevel");
-        yield return new WaitForSeconds(2);
-        SceneFader.Load("LevelSelector");
+        string sceneName = string.IsNullOrEmpty(currentLevel.postLevelSceneName)
+            ? "ScenePostLevel"
+            : currentLevel.postLevelSceneName;
+        SceneFader.Load(sceneName);
     }
 }

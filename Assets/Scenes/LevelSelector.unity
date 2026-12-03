@@ -3506,6 +3506,26 @@ PrefabInstance:
       propertyPath: levelsList.Array.data[4].levelID
       value: 5
       objectReference: {fileID: 0}
+    - target: {fileID: 1232719008953473114, guid: abaff3f746aea72469d9d94fe98962e8, type: 3}
+      propertyPath: levelsList.Array.data[0].postLevelSceneName
+      value: ScenePostLevel 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1232719008953473114, guid: abaff3f746aea72469d9d94fe98962e8, type: 3}
+      propertyPath: levelsList.Array.data[1].postLevelSceneName
+      value: ScenePostLevel 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1232719008953473114, guid: abaff3f746aea72469d9d94fe98962e8, type: 3}
+      propertyPath: levelsList.Array.data[2].postLevelSceneName
+      value: ScenePostLevel 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1232719008953473114, guid: abaff3f746aea72469d9d94fe98962e8, type: 3}
+      propertyPath: levelsList.Array.data[3].postLevelSceneName
+      value: ScenePostLevel 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 1232719008953473114, guid: abaff3f746aea72469d9d94fe98962e8, type: 3}
+      propertyPath: levelsList.Array.data[4].postLevelSceneName
+      value: ScenePostLevel 5
+      objectReference: {fileID: 0}
     - target: {fileID: 1633075833448132472, guid: abaff3f746aea72469d9d94fe98962e8, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.35772

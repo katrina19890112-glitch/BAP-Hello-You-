@@ -32,5 +32,14 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Menu.unity
     guid: cda3392a0ca08e942b7fa7fc75cf04de
+  - enabled: 1
+    path: Assets/Scenes/ScenesPostLevels/ScenePostLevel 1.unity
+    guid: c715a6b170b7a594c8324a9fae84548a
+  - enabled: 1
+    path: Assets/Scenes/ScenesPostLevels/ScenePostLevel 2.unity
+    guid: 570600aaeba1c474c986f9738693536d
+  - enabled: 1
+    path: Assets/Scenes/ScenesPostLevels/ScenePostLevel 3.unity
+    guid: b9edaf34ab2c27847b34d6f4ca0b57a8
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

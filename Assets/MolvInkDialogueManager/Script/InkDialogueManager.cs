@@ -9,6 +9,7 @@ using Path = System.IO.Path;
 using System.IO;
 using UnityEngine.Video;
 using System.Threading;
+using UnityEngine.Rendering;
 
 
 public class InkDialogueManager : MonoBehaviour
@@ -189,6 +190,8 @@ public class InkDialogueManager : MonoBehaviour
         story.BindExternalFunction<int>("TimerStart", ShowTimerObject);
         story.BindExternalFunction("TimerStop",() => DeleteTimerObject());
         story.BindExternalFunction("PlayExplosion", () => PlayExplosion());
+        story.BindExternalFunction("Post", () => PostLevelTime());
+        story.BindExternalFunction("PostFinish", () => PostFinish());
         story.BindExternalFunction<int>("TimerCV", launch);
         story.BindExternalFunction<int>("TimerQuestion", launchQuestion);
         story.BindExternalFunction<string, float, float>("ChoiceMotion", (styles, speed, phase) =>
@@ -403,6 +406,21 @@ public class InkDialogueManager : MonoBehaviour
         shakeRoutine = null;
     }
 
+    public void PostLevelTime()
+    {
+        JaugeUI.SetActive(false);
+        cvPanel.gameObject.SetActive(false);
+        dialogueBox.gameObject.SetActive(true);
+        jaugePanel.gameObject.SetActive(false);
+        pausePanel.gameObject.SetActive(true);
+        characterBox.gameObject.SetActive(true);
+    }
+
+    public void PostFinish()
+    {
+        SceneFader.Load("LevelSelector");
+    }
+
     public void ContinueStory()
     {
         if (story.canContinue)
@@ -501,7 +519,7 @@ public class InkDialogueManager : MonoBehaviour
                 cvPanel.gameObject.SetActive(true);
                 dialogueBox.gameObject.SetActive(false);
                 jaugePanel.gameObject.SetActive(false);
-                pausePanel.gameObject.SetActive(false);
+                pausePanel.gameObject.SetActive(true);
                 characterBox.gameObject.SetActive(false);
 
                 //display the cv text of this line in the cv panel

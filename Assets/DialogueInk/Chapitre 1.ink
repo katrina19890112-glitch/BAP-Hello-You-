@@ -42,7 +42,6 @@ Effectivement, tenez il est là ! #CHAR:VOUS:Happy
 ~MergeJauge()
 Merci...#CHAR:EmoBoy:Sad
 Dites vous l'avez pas regardé ?#CHAR:EmoBoy:Sad
-
     ~ ScatterChoices()
     *Dire la vérité
     ~comfort += 1
@@ -52,6 +51,8 @@ Dites vous l'avez pas regardé ?#CHAR:EmoBoy:Sad
     *Mentir
     ~comfort -= 1
     ~ChangeValue(-1)
+    *Simon
+    ~Simon()
     Euuuuh nan pourquoi ? Qui ferait ça ?#CHAR:VOUS:Happy
     Je vous ai vu le lire avant d'arriver...#CHAR:EmoBoy:Sad
 
@@ -62,7 +63,6 @@ Ici vous pourrez trouver...#CHAR:VOUS:Happy
 Et si je vous en racontais une bonne ?#CHAR:VOUS:Happy
 À vrai dire je ne voulais pas-#CHAR:EmoBoy:Happy
 Que penses-tu de ça ?!#CHAR:VOUS:Happy
-
     ~ChoiceMotion("1,2", 1.0, 0)
     *Faire une blague malgré votre piètre humour
     ~comfort += 1
