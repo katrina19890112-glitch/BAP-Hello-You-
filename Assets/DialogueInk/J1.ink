@@ -168,6 +168,9 @@ J'aimerais bien me faire un nouveau look, mais j'aime pas trop en parler avec le
 Coiffeur, magasin de vêtements et tout ce genre de choses !#CHAR:VOUS:Happy
 Il faudra que vous vous dirigeriez droit vers ScraperVille !#CHAR:VOUS:Happy
 Merci.#CHAR:EmoBoy:Happy
+{ comfort > 2:
+    ~HappyPlus()
+}
 
 ~AnimPerso(2)
 ->2emclient
@@ -244,7 +247,9 @@ Au moins une dernière monsieur de l'accueil ! #CHAR:Cadum:Normal
 - Je crois que je suis prêt pour l'éval !! #CHAR:Cadum:Normal
 Merci beaucoup monsieur de l'accueil ! #CHAR:Cadum:Normal
 Bonne journée !! #CHAR:Cadum:Normal
-
+{ comfort > 2:
+    ~HappyPlus()
+}
 ~AnimPerso(2)
 
 ->3emclient
@@ -370,5 +375,8 @@ Tu veux seulement te divertir ? N'est-ce pas ?#CHAR:???:Happy
 ...#CHAR:VOUS:Happy
 Merci à vous d'être passé, je vous prie d'utiliser la porte de droite pour continuer.#CHAR:VOUS:Happy
 Je crois que j'ai besoin de me reposer.#CHAR:VOUS:Happy
+{ comfort > 2:
+    ~HappyPlus()
+}
 
 ->END
