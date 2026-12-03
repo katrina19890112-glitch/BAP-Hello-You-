@@ -98,6 +98,8 @@ public class InkDialogueManager : MonoBehaviour
     [SerializeField] private VideoPlayer explosionVideo;
     [SerializeField] private RawImage explosionRawImage;
     [SerializeField] private float explosionDelay = 0.5f;
+    [Header("Simon")]
+    public GameObject Tap;
 
     [Header("Timer Progress Bar")]
     public TimerProgressBar Timer;
@@ -185,10 +187,12 @@ public class InkDialogueManager : MonoBehaviour
             motionPhaseStep = phase;
         });
         story.BindExternalFunction("ScatterChoices", () => scatter.Request());
+        story.BindExternalFunction("Simon",() => Simon());
 
         JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
         JaugeManagerDouble jaugeManager2 = FindAnyObjectByType<JaugeManagerDouble>();
         LevelManager levelManager = FindAnyObjectByType<LevelManager>();
+        Coloriage coloriage = FindAnyObjectByType<Coloriage>();
         if (jaugeManager != null)
         {
             story.BindExternalFunction<int>("ChangeValue", jaugeManager.ChangeValue);
@@ -221,6 +225,14 @@ public class InkDialogueManager : MonoBehaviour
         else
         {
             Debug.LogError("LevelManager not found in the scene!");
+        }
+        if (coloriage != null)
+        {
+            story.BindExternalFunction<string, int, int, int>("colorier", coloriage.Colorier);
+        }
+        else
+        {
+            Debug.LogError("Coloriage not found in the scene!");
         }
 
         jaugeListener.StartListening(story);
@@ -314,6 +326,11 @@ public class InkDialogueManager : MonoBehaviour
 
 
         Debug.LogWarning("ChangeImage : aucune image avec l'id " + number);
+    }
+
+    public void Simon()
+    {
+        Tap.SetActive(true);
     }
 
     public void AnimPerso(int number)

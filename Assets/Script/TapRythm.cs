@@ -7,6 +7,8 @@ using UnityEngine.UI;
 public class TapRythm : MonoBehaviour
 {
     [SerializeField] private Button[] boutons = new Button[4];
+    [SerializeField] private GameObject DialogueBox;
+    [SerializeField] private GameObject CharacterBox;
     private Color couleurClignotement = Color.green;
     private Color couleurErreur = Color.black;
     private float dureeClignotement = 0.4f;
@@ -38,6 +40,8 @@ public class TapRythm : MonoBehaviour
         {
             while (true)
             {
+                DialogueBox.SetActive(false);
+                CharacterBox.SetActive(false);
                 sequence.Clear();
                 bool erreur = false;
                 while (!erreur && sequence.Count < nombreMaximumManches)
@@ -68,6 +72,8 @@ public class TapRythm : MonoBehaviour
 
             Debug.Log("Gagné !");
             Time.timeScale = 1f;
+            DialogueBox.SetActive(true);
+            CharacterBox.SetActive(true);
             gameObject.SetActive(false);
         }
         catch (OperationCanceledException) { }

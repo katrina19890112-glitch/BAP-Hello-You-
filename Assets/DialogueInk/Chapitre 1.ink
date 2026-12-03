@@ -17,8 +17,13 @@ EXTERNAL DivideJauge()
 EXTERNAL MergeJauge()
 EXTERNAL ChangeValue2(amount)
 EXTERNAL SetComfortThisPNJ2(amount)
+
 EXTERNAL ChoiceMotion(style, speed, phase)
 EXTERNAL ScatterChoices()
+
+EXTERNAL colorier(Corp, R, G, B)
+
+EXTERNAL Simon()
 
 EXTERNAL TimerCV(amount)
 
