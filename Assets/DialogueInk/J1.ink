@@ -57,7 +57,7 @@ Que penses-tu de ça ?!#CHAR:VOUS:Happy
     Jonathan !#CHAR:VOUS:Happy
     ...#CHAR:EmoBoy:Happy
     c'est#CHAR:EmoBoy:Sad
-    LA MEILLEURE BLAGUE QUE J'AI ENTENDU DE MA VIE MDR \|*tombe par terre* +Explosion\|#CHAR:EmoBoy:Happy
+    LA MEILLEURE BLAGUE QUE J'AI ENTENDU DE MA VIE MDR #CHAR:EmoBoy:Happy
     *Abandonner la blague  \->
     ~comfort -= 1
     ~ChangeValue(-1)
@@ -154,7 +154,7 @@ J'aimerais bien me faire un nouveau look, mais j'aime pas trop en parler avec le
     ~comfort -= 2
     ~ChangeValue(-2)
     Ah tu voudrais peut-être porter du rose ?#CHAR:VOUS:Happy
-    Euh  \|*personnage avec des goûtes d'eau en mode gêné* \|#CHAR:EmoBoy:Annoyed
+    Euh#CHAR:EmoBoy:Annoyed
     J'ai dis que je ne voulais pas en parler...#CHAR:EmoBoy:Annoyed
     *Ne pas trop en dire
     ~comfort += 1
@@ -363,10 +363,10 @@ Quelle est la recette secrète pour une bonne journée ?#CHAR:EmoBoy:Happy
     *Rester jouer à des jeux vidéos toute la journée
     *Se reconnecter à la réalité
 
-- Non, non, non, NON ! Ce n'est pas bien.
-Tu ne dois pas changer qui tu es !
-C'est bien ce que tu veux ?
-Tu veux seulement te divertir ? N'est-ce pas ?
+- Non, non, non, NON ! Ce n'est pas bien.#CHAR:???:Happy
+Tu ne dois pas changer qui tu es !#CHAR:???:Happy
+C'est bien ce que tu veux ?#CHAR:???:Happy
+Tu veux seulement te divertir ? N'est-ce pas ?#CHAR:???:Happy
 ...#CHAR:VOUS:Happy
 Merci à vous d'être passé, je vous prie d'utiliser la porte de droite pour continuer.#CHAR:VOUS:Happy
 Je crois que j'ai besoin de me reposer.#CHAR:VOUS:Happy
