@@ -18,8 +18,12 @@ public class TapRythm : MonoBehaviour
     private readonly List<int> sequence = new List<int>();
     private AwaitableCompletionSource<int> clicEnAttente;
 
+    [SerializeField] private InkDialogueManager inkManager;  
+    private bool success = false;
+
     private void Start()
     {
+        inkManager = FindAnyObjectByType<InkDialogueManager>();
         for (int i = 0; i < boutons.Length; i++)
         {
             int indice = i;
@@ -65,16 +69,16 @@ public class TapRythm : MonoBehaviour
                         _ = Clignoter(indiceClique, couleurClignotement, token);
                     }
                 }
-
-                if (!erreur)
-                    break;
+                success = !erreur;
+                break;
             }
 
-            Debug.Log("Gagné !");
+            Debug.Log(success ? "Gagné !" : "Perdu !");
             Time.timeScale = 1f;
             DialogueBox.SetActive(true);
             CharacterBox.SetActive(true);
             gameObject.SetActive(false);
+            inkManager.OnSimonFinished(success);
         }
         catch (OperationCanceledException) { }
     }

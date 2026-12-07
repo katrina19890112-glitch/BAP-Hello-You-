@@ -99,9 +99,11 @@ public class InkDialogueManager : MonoBehaviour
     [SerializeField] private VideoPlayer explosionVideo;
     [SerializeField] private RawImage explosionRawImage;
     [SerializeField] private float explosionDelay = 0.5f;
+
     [Header("Simon")]
     public GameObject Tap;
-
+    private bool simonRunning = false;
+    
     [Header("Timer Progress Bar")]
     public TimerProgressBar Timer;
     public GameObject Bar;
@@ -346,7 +348,15 @@ public class InkDialogueManager : MonoBehaviour
 
     public void Simon()
     {
+        simonRunning = true;
         Tap.SetActive(true);
+    }
+
+    public void OnSimonFinished(bool success)
+    {
+        story.variablesState["simonSuccess"] = success;
+        simonRunning = false;
+        ContinueStory();           
     }
 
     public void AnimPerso(int number)
@@ -423,6 +433,8 @@ public class InkDialogueManager : MonoBehaviour
 
     public void ContinueStory()
     {
+        if (simonRunning) return;
+
         if (story.canContinue)
         {
             TriggerShake(shakeMagnitude);
