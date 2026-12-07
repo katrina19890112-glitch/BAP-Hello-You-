@@ -23,6 +23,7 @@ EXTERNAL Simon()
 EXTERNAL TimerCV(amount)
 
 ~SetJaugeMode(0)
+~TimerCV(30)
 ticket de concert#CV:
 
 ~SetComfortThisPNJ(comfort)

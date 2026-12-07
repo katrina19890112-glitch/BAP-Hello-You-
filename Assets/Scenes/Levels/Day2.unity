@@ -2035,6 +2035,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4179117877761006506, guid: d8ff0366d24257c4dbae8a0a5bd590c1, type: 3}
+      propertyPath: inkManager
+      value: 
+      objectReference: {fileID: 2105366972}
+    - target: {fileID: 4179117877761006506, guid: d8ff0366d24257c4dbae8a0a5bd590c1, type: 3}
       propertyPath: DialogueBox
       value: 
       objectReference: {fileID: 1736946656}
@@ -2594,6 +2598,17 @@ MonoBehaviour:
   m_ChildScaleWidth: 0
   m_ChildScaleHeight: 0
   m_ReverseArrangement: 0
+--- !u!114 &2105366972 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
+  m_PrefabInstance: {fileID: 6783925009265680627}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57e3e37287df66f4fa607cb5646eafc8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &6783925009265680627
 PrefabInstance:
   m_ObjectHideFlags: 0
