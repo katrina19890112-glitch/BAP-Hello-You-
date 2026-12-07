@@ -88,14 +88,29 @@ Yep! Allez, impressionne-moi ! #CHAR:Guitare:Happy
     ->perdu
 }
 ===gagne===
-Wo♫w, t'as le rythme ! #CHAR:Nonimitation:Happy
+Wo🎵🎵w, t'as le rythme d🎵ns la peau, je reconnais ! #CHAR:Nonimitation:Happy
 ->generale
 ===perdu===
-Hm... T'as fait de ton mieux. #CHAR:Nonimitation:Sad
+Hm... T'as fait de ton mieux, on va dire ça c🎵mme ça... #CHAR:Nonimitation:Sad
 ->generale
 ===generale===
-Fin brillant, je suis une vraie fan ! #CHAR:Nonimitation:Happy
 
+fin maintenant tu comprends, la mus🎶que c'est aussi de la mém🎵risation !#CHAR:Nonimitation:Happy
+Ils sont un peu comm🎶 le piano d'un orch🎶stre, tu vois ?#CHAR:Nonimitation:Happy
+Y a pas 2 gr🎵upes comme eux !#CHAR:Nonimitation:Happy
+Tu peux me dire où je dois partir pour me rendre à M🎵dia?#CHAR:Nonimitation:Happy
 
+    *[J'espère que tu deviendras connu bientôt ! Vers Modia, c'est porte 4.]
+    ~comfort -= 2
+    ~ChangeValue(-2)
+    He🎶n ? Mais je le suis déjà ! Br🎵f... à plus.#CHAR:Nonimitation:Sad
+    *[Porte 4, tout droit direction Modiaaaa!!]
+    ~comfort += 1
+    ~ChangeValue(1)
+    T’as tout compris, à plus mon p🎵t🎶🎶!#CHAR:Nonimitation:Happy
+    *[Hall 3, puis Hall 1, puis Porte 3, puis Hall 5, puis porte 8, puis...]
+    J’écrirais une chanson sur ta folie, en attendant, CIA🎵🎵!#CHAR:Nonimitation:Happy
+
+- Yep yep, comme tu dis. Ciao!#CHAR:VOUS:Happy
 
 -> END
