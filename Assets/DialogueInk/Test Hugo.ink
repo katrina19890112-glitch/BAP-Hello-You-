@@ -1,4 +1,5 @@
-VAR comfort = 3
+VAR comfort = 1
+VAR client_actuel = 1
 EXTERNAL ImageAnimation(amount)
 EXTERNAL ServiceAnim(amount)
 EXTERNAL AnimPerso(amount)
@@ -23,6 +24,28 @@ EXTERNAL TimerCV(amount)
 EXTERNAL SFXManager(amount)
 EXTERNAL SetChoiceRotation(actif, Pair, vitesse)
 
+~client_actuel = 1
+-> 1emclient
+
+=== LOSE ===
+{ client_actuel:
+    - 1:
+        ~AnimPerso(2)
+        Euh... en fait je crois que je vais y aller. #CHAR:EmoBoy:Annoyed
+        (Mince, j'ai fait fuir EmoBoy...) #CHAR:VOUS:Sad
+        -> 2emclient
+    - 2:
+        ~AnimPerso(2)
+        Vous êtes beaucoup trop bizarre, au revoir ! #CHAR:Client2:Angry
+        (Bon, celui-là non plus n'est pas convaincu...) #CHAR:VOUS:Sad
+        -> 3emclient
+    - 3:
+        Je préfère aller voir ailleurs. #CHAR:Client3:Sad
+        -> END
+}
+
+
+===1emclient===
 ~SetJaugeMode(0)
 ~TimerCV(30)
 est bon public, rigole bcp<br>aime bien le rose<br>Aime bien les gens qui n'en disent jamais trop<br>aime les gens sincères #CV: 
@@ -190,7 +213,9 @@ Merci.#CHAR:EmoBoy:Happy
 }
 
 ~AnimPerso(2)
-->2emclient
+
+~client_actuel = 2
+-> 2emclient
 
 
 ===2emclient===
@@ -269,7 +294,8 @@ Bonne journée !! #CHAR:Cadum:Normal
 }
 ~AnimPerso(2)
 
-->3emclient
+~client_actuel = 3
+-> 3emclient
 
 ===3emclient===
 ~comfort = 3
@@ -397,20 +423,5 @@ Je crois que j'ai besoin de me reposer.#CHAR:VOUS:Happy
 }
 ->END
 
-=== LOSE ===
-    client_actuel:
-        - 1:
-            ~AnimPerso(2)
-            Euh... en fait je crois que je vais y aller. #CHAR:EmoBoy:Annoyed
-            (Mince, j'ai fait fuir EmoBoy...) #CHAR:VOUS:Sad
-            ->2emclient
-        - 2:
-            ~AnimPerso(2)
-            Vous êtes beaucoup trop bizarre, au revoir ! #CHAR:Client2:Angry
-            (Bon, celui-là non plus n'est pas convaincu...) #CHAR:VOUS:Sad
-            ->3emclient
-        - 3:
-            Je préfère aller voir ailleurs. #CHAR:Client3:Sad
-            ->END
 
 
