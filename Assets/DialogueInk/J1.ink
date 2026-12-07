@@ -29,16 +29,16 @@ EXTERNAL TimerCV(amount)
 { client_actuel:
     - 1:
         ~AnimPerso(2)
-        Euh... en fait je crois que je vais y aller. #CHAR:EmoBoy:Annoyed
+        Euh... en fait je crois que je vais y aller. #CHAR:EmoBoy:Annoyed #FX:Explosion
         (Mince, j'ai fait fuir EmoBoy...) #CHAR:VOUS:Sad
         -> 2emclient
     - 2:
         ~AnimPerso(2)
-        Vous êtes beaucoup trop bizarre, au revoir ! #CHAR:Client2:Angry
+        Vous êtes beaucoup trop bizarre, au revoir ! #CHAR:Cadum:Angry #FX:Explosion
         (Bon, celui-là non plus n'est pas convaincu...) #CHAR:VOUS:Sad
         -> 3emclient
     - 3:
-        Je préfère aller voir ailleurs. #CHAR:Client3:Sad
+        Je préfère aller voir ailleurs. #CHAR:EmoBoy:Sad #FX:Explosion
         -> END
 }
 
