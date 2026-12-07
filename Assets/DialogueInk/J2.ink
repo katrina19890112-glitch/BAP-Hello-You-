@@ -113,5 +113,99 @@ Tu peux me dire où je dois partir pour me rendre à M🎵dia?#CHAR:Nonimitation
     J’écrirais une chanson sur ta folie, en attendant, CIA🎵🎵!#CHAR:Nonimitation:Happy
 
 - Yep yep, comme tu dis. Ciao!#CHAR:VOUS:Happy
+~AnimPerso(2)
+
+
+~comfort = 2
+~SetComfortThisPNJ(comfort)
+~SetJaugeMode(0)
+
+Ticket d'invitation festival du fromage \(évènement particulier : la présentation de la dernière étape du fromage : l'affinage\)#CV:
+~AnimPerso(1)
+Bonjour....#CHAR:Souris:Happy
+Yo ! #CHAR:VOUS:Happy
+J'ai perdu mon ami le chat, vous pouvez m'aider ? #CHAR:Souris:Happy
+
+    *[Je ne sais pas où le chat est parti, désolé...]
+    Ah ! D'accord... c'est pas grave#CHAR:Souris:Happy
+    *[Euh..... Par là ! Je crois.]
+    ~comfort -= 1
+    ~ChangeValue(-1)
+    Mais je viens de là-bas... Tant pis, je le retrouverais un autre jour.#CHAR:Souris:Sad
+
+- Parlons de fromage à la place! #CHAR:Souris:Happy
+Euh... pourquoi pas?...#CHAR:VOUS:Happy
+Vous aimez ça ?#CHAR:Souris:Happy
+
+    *[Oui ça va, j'en mange de temps en temps.]
+    ~comfort += 1
+    ~ChangeValue(1)
+    Trop bien !! J'en mange tous les jours moi !#CHAR:Souris:Happy
+    *[Ça dépend les occasions !]
+    ~comfort -= 1
+    ~ChangeValue(-1)
+    Ça se mange peu importe l'occasion ! Dis pas n'importe quoi.#CHAR:Souris:Sad
+    *[Ma famille en mange, mais c'est tout.]
+    Je demandais surtout ton avis à toi... Mais ok !#CHAR:Souris:Normal
+    *[Je suis pas très fan, désolé !]
+    ~comfort -= 1
+    ~ChangeValue(-1)
+    Hein ?? Mais ça va pas ? Je vais te faire changer d'avis !#CHAR:Souris:Sad
+
+- Tu sais comment on fait du fromage ?#CHAR:Souris:Normal
+Honnêtement, je sa-#CHAR:VOUS:Happy
+Moi oui !#CHAR:Souris:Normal
+\(Oh non... pas encore quelqu'un qui parle beaucoup...)#CHAR:VOUS:Happy
+C'est super simple, d'abord tu prépares le lait.#CHAR:Souris:Normal
+Ensuite il y a le caillage, c'est pour isoler la matière solide de l'eau !#CHAR:Souris:Normal
+Tu savais que pour 10 litres de lait on obtient seulement 1kg de fromage ?#CHAR:Souris:Normal
+
+    *[Non, je savais pas...]
+    Hmm... ça m'étonne pas trop... Mais c'est pas grave !#CHAR:Souris:Normal
+    *[C'est... intéressant ? ]
+    ~comfort += 1
+    ~ChangeValue(1)
+    Je sais je sais, et c'est pas fini !#CHAR:Souris:Happy
+    *[Oui, je savais..]
+    Mouais... pas besoin de faire semblant...#CHAR:Souris:Normal
+    *[T'es un expert un peu, ça se voit.]
+    Ouais ! T'as l'oeil.#CHAR:Souris:Normal
+
+- Ensuite il y a l'égouttage, c'est pour enlever l'humidité ! #CHAR:Souris:Happy
+S'il est trop humide, il se conserve moins longtemps, c'est nul !#CHAR:Souris:Happy
+\(Comme une impression de déjà-vu...\)#CHAR:VOUS:Happy
+J'aime bien avoir un grand stock de fromage...#CHAR:Souris:Normal
+Puis y a le moulage.#CHAR:Souris:Normal
+Tout est dans le nom, c'est pour lui donner la forme qu'on veut !#CHAR:Souris:Normal
+Puis il y a le-...#CHAR:VOUS:Happy
+Puis y a le salage, c'est pour faire ressortir le goût !#CHAR:Souris:Normal
+Fiouu... Attendez je reprends un peu mon souffle...#CHAR:Souris:Normal
+\(Souffle moins fort... j'arrive à peine à garder mes yeux ouverts là...\)#CHAR:VOUS:Happy
+
+    ~ChoiceMotion("1,2,3", 1.0, 0.25)
+    *[Et enfin, l'affinage !]
+    ~comfort += 1
+    ~ChangeValue(1)
+    Oooh tu t'y connais en fait ! Pas mal#CHAR:Souris:Happy
+    *[C'est quoi la dernière étape ?]
+    C'est l'affinage ! C'est à ce moment que ça devient VRAIMENT du fromage !#CHAR:Souris:Normal
+    *[T'en as du souffle, le chat doit s'amuser en jouant avec toi !]
+    ~comfort -= 1
+    ~ChangeValue(-1)
+    Euh... Oui j'imagine, mais c'est pas le sujet !#CHAR:Souris:Sad
+
+- Enfin bref, j'adore le fromage ! Je sais pas si t'avais remarqué...#CHAR:Souris:Normal
+Tu pourras prévenir le chat que je le cherche ?#CHAR:Souris:Normal
+J'ai du fromage sur le feu, je dois m'absenter !#CHAR:Souris:Happy
+
+    *[Que si tu m'offres du fromage de qualité !]
+    Mouais ça peut se faire, je te ramènerai ça ! À plus !#CHAR:Souris:Sad
+    *[Si j'oublie pas, oui.]
+    ~comfort -= 1
+    ~ChangeValue(-1)
+    Euh... Ouais ! Au revoir !#CHAR:Souris:Normal
+
+- Ouais, au revoir ! #CHAR:VOUS:Happy
+~AnimPerso(2)
 
 -> END
