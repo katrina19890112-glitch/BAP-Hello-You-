@@ -230,7 +230,9 @@ public class JaugeManager : MonoBehaviour
 
         if (jauge.State == States.Angry && !isDefeated)
         {
-            StartCoroutine(Defaite());
+            InkDialogueManager Ink = FindAnyObjectByType<InkDialogueManager>();
+            Ink.LoseAction();
+            jauge.Reset();
         }
     }
 
@@ -293,8 +295,6 @@ public class JaugeManager : MonoBehaviour
         isDefeated = true;
         yield return new WaitForSeconds(2f);
         
-        SceneFader.Load("LevelSelector");
-
         jauge.Reset();
         isDefeated = false;
         Refresh();

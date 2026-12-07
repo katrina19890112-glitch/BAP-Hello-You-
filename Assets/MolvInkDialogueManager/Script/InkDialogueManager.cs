@@ -130,6 +130,7 @@ public class InkDialogueManager : MonoBehaviour
     
     private Coroutine shakeRoutine;
     private Vector2 originalAnchoredPos;
+    private bool pendingLose = false;
 
     void Awake()
     {
@@ -491,21 +492,34 @@ public class InkDialogueManager : MonoBehaviour
         }
     }
 
+    public void LoseAction()
+    {
+        pendingLose = true;
+    }
+
     public void ContinueStory()
     {
         if (simonRunning) return;
+
+        // Le saut se fait ici, quand Ink n'exécute plus rien
+        if (pendingLose)
+        {
+            pendingLose = false;
+            story.ChoosePathString("LOSE");
+        }
 
         if (story.canContinue)
         {
             TriggerShake(shakeMagnitude);
             dialogueBox.gameObject.SetActive(true);
             choiceBox.gameObject.SetActive(false);
-            string text = story.Continue();
-            // This removes any white space from the text.
-            text = text.Trim();
-            //Find the tags of this line
+
+            string text = story.Continue().Trim();
             List<string> tags = story.currentTags;
-            // Display the text on screen!
+
+            // Si la perte a été déclenchée PENDANT ce Continue()
+            // (ex : ~ChangeValue(-1) sur la ligne qui vient d'être lue),
+            // on affiche d'abord la ligne actuelle, le saut aura lieu au clic suivant.
             PrintContent(text, tags);
         }
         else if (story.currentChoices.Count > 0)

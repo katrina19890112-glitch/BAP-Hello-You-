@@ -30,12 +30,12 @@ EXTERNAL SetChoiceRotation(actif, Pair, vitesse)
 === LOSE ===
 { client_actuel:
     - 1:
-        ~AnimPerso(2)
+        ~AnimPerso(3)
         Euh... en fait je crois que je vais y aller. #CHAR:EmoBoy:Annoyed
         (Mince, j'ai fait fuir EmoBoy...) #CHAR:VOUS:Sad
         -> 2emclient
     - 2:
-        ~AnimPerso(2)
+        ~AnimPerso(3)
         Vous êtes beaucoup trop bizarre, au revoir ! #CHAR:Client2:Angry
         (Bon, celui-là non plus n'est pas convaincu...) #CHAR:VOUS:Sad
         -> 3emclient
