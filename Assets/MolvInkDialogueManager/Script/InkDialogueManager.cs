@@ -94,6 +94,9 @@ public class InkDialogueManager : MonoBehaviour
     [Header("SFX")]
     [SerializeField] private AudioSource sfxSource;
     [SerializeField] private AudioClip explosionClip;
+    [SerializeField] private AudioClip SFX_1;
+    [SerializeField] private AudioClip SFX_2;
+    [SerializeField] private AudioClip SFX_3;
 
     [Header("VFX (Video)")]
     [SerializeField] private VideoPlayer explosionVideo;
@@ -244,6 +247,7 @@ public class InkDialogueManager : MonoBehaviour
         story.BindExternalFunction("PostFinish", () => PostFinish());
         story.BindExternalFunction<int>("TimerCV", launch);
         story.BindExternalFunction<int>("TimerQuestion", launchQuestion);
+        story.BindExternalFunction<int>("SFXManager", SFXManager);
         story.BindExternalFunction<string, float, float>("ChoiceMotion", (styles, speed, phase) =>
         {
             string[] parts = styles.Split(',');
@@ -483,6 +487,25 @@ public class InkDialogueManager : MonoBehaviour
     public void PostFinish()
     {
         SceneFader.Load("LevelSelector");
+    }
+
+    public void SFXManager(int numberSFX)
+    {
+        if (sfxSource != null)
+        {
+            if(numberSFX == 1)
+            {
+                sfxSource.PlayOneShot(SFX_1);
+            }
+            else if(numberSFX == 2)
+            {
+                sfxSource.PlayOneShot(SFX_2);
+            }
+            else if(numberSFX == 3)
+            {
+                sfxSource.PlayOneShot(SFX_3);
+            }
+        }
     }
 
     public void ContinueStory()
