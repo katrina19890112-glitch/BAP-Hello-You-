@@ -3367,6 +3367,18 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 191683796}
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
+      propertyPath: SFX_1
+      value: 
+      objectReference: {fileID: 8300000, guid: 07bb74951a35e60458ef2ad06c4908f0, type: 3}
+    - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
+      propertyPath: SFX_2
+      value: 
+      objectReference: {fileID: 8300000, guid: 692ea16e8642cb6489f08bd70ba2f25f, type: 3}
+    - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
+      propertyPath: SFX_3
+      value: 
+      objectReference: {fileID: 8300000, guid: f742a67e9f301af4c83ad19f74ed016c, type: 3}
+    - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: Timer
       value: 
       objectReference: {fileID: 1455443999}

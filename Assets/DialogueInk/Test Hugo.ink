@@ -20,6 +20,7 @@ EXTERNAL ScatterChoices()
 EXTERNAL colorier(Corp, R, G, B)
 EXTERNAL Simon()
 EXTERNAL TimerCV(amount)
+EXTERNAL SFXManager(amount)
 EXTERNAL SetChoiceRotation(actif, Pair, vitesse)
 
 ~SetJaugeMode(0)
@@ -28,8 +29,11 @@ est bon public, rigole bcp<br>aime bien le rose<br>Aime bien les gens qui n'en d
 
 ~SetComfortThisPNJ(comfort)
 ~AnimPerso(1)
+~SFXManager(1)
 Excusez moi, j'ai perdu mon journal, est-ce que vous l'auriez vu ? #CHAR:EmoBoy:Sad
+~SFXManager(2)
 Effectivement, tenez il est là ! #CHAR:VOUS:Happy
+~SFXManager(3)
 Merci...#CHAR:EmoBoy:Sad
 Dites vous l'avez pas regardé ?#CHAR:EmoBoy:Sad
 

@@ -94,9 +94,7 @@ public class InkDialogueManager : MonoBehaviour
     [Header("SFX")]
     [SerializeField] private AudioSource sfxSource;
     [SerializeField] private AudioClip explosionClip;
-    [SerializeField] private AudioClip SFX_1;
-    [SerializeField] private AudioClip SFX_2;
-    [SerializeField] private AudioClip SFX_3;
+    [SerializeField] private AudioClip[] sfxClips;
 
     [Header("VFX (Video)")]
     [SerializeField] private VideoPlayer explosionVideo;
@@ -489,22 +487,13 @@ public class InkDialogueManager : MonoBehaviour
         SceneFader.Load("LevelSelector");
     }
 
-    public void SFXManager(int numberSFX)
+    public void PlaySFX(int numberSFX)
     {
-        if (sfxSource != null)
+        int index = numberSFX - 1;
+    
+        if (sfxSource != null && index >= 0 && index < sfxClips.Length && sfxClips[index] != null)
         {
-            if(numberSFX == 1)
-            {
-                sfxSource.PlayOneShot(SFX_1);
-            }
-            else if(numberSFX == 2)
-            {
-                sfxSource.PlayOneShot(SFX_2);
-            }
-            else if(numberSFX == 3)
-            {
-                sfxSource.PlayOneShot(SFX_3);
-            }
+            sfxSource.PlayOneShot(sfxClips[index]);
         }
     }
 
