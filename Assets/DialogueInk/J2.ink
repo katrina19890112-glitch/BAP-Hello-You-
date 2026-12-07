@@ -115,7 +115,6 @@ Tu peux me dire où je dois partir pour me rendre à M🎵dia?#CHAR:Nonimitation
 - Yep yep, comme tu dis. Ciao!#CHAR:VOUS:Happy
 ~AnimPerso(2)
 
-
 ~comfort = 2
 ~SetComfortThisPNJ(comfort)
 ~SetJaugeMode(0)
@@ -182,7 +181,7 @@ Puis y a le salage, c'est pour faire ressortir le goût !#CHAR:Souris:Normal
 Fiouu... Attendez je reprends un peu mon souffle...#CHAR:Souris:Normal
 \(Souffle moins fort... j'arrive à peine à garder mes yeux ouverts là...\)#CHAR:VOUS:Happy
 
-    ~ChoiceMotion("1,2,3", 1.0, 0.25)
+    ~ChoiceMotion("1,2,3", 0.6, 0.25)
     *[Et enfin, l'affinage !]
     ~comfort += 1
     ~ChangeValue(1)
@@ -198,6 +197,7 @@ Fiouu... Attendez je reprends un peu mon souffle...#CHAR:Souris:Normal
 Tu pourras prévenir le chat que je le cherche ?#CHAR:Souris:Normal
 J'ai du fromage sur le feu, je dois m'absenter !#CHAR:Souris:Happy
 
+    ~ChoiceMotion(0, 0.6, 0.25)
     *[Que si tu m'offres du fromage de qualité !]
     Mouais ça peut se faire, je te ramènerai ça ! À plus !#CHAR:Souris:Sad
     *[Si j'oublie pas, oui.]
@@ -207,5 +207,9 @@ J'ai du fromage sur le feu, je dois m'absenter !#CHAR:Souris:Happy
 
 - Ouais, au revoir ! #CHAR:VOUS:Happy
 ~AnimPerso(2)
+
+
+
+
 
 -> END
