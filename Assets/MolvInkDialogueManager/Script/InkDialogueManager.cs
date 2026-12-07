@@ -601,6 +601,7 @@ public class InkDialogueManager : MonoBehaviour
             //if the tag is named CV, then display the CV panel and inactive dialogue box and jauge panel
             if (tagSplit[0] == "CV")
             {
+                hideJauge = false;
                 JaugeUI.SetActive(false);
                 cvPanel.gameObject.SetActive(true);
                 dialogueBox.gameObject.SetActive(false);
