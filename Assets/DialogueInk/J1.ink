@@ -76,16 +76,6 @@ Parce qu'ils ont peur du net.#CHAR:EmoBoy:Happy
     *[Je la connaissais déjà.]
     ~comfort -= 1
     ~ChangeValue(-1)
-    { comfort == 0:
-        ->pnj1Perdu
-    -else:
-        ->pnj1PasPerdu
-    }
-===pnj1Perdu===
-    Ah...#CHAR:EmoBoy:Annoyed #FX:Explosion
-    ->2emclient
-
-===pnj1PasPerdu===
     Ah...#CHAR:EmoBoy:Annoyed
     
 - D'ailleurs en parlant d'Internet vous vous y intéressez ?#CHAR:VOUS:Happy
@@ -105,18 +95,7 @@ Moi j'ai l'habitude de regarder pleins de vidéos de Notubers, c'est quand même
         *[Continuer alors que tu devrais arrêter]
         ~comfort -= 1
         ~ChangeValue(-1)
-            { comfort == 0:
-                ->pnj1Perdu2
-            -else:
-                ->pnj1PasPerdu2
-            }
-        ===pnj1Perdu2===
-            MAIS ATTENDS C'EST PAS ÇA LE PIRE !!!#CHAR:VOUS:Happy #FX:Explosion
-            ->2emclient
-
-        ===pnj1PasPerdu2===
-            MAIS ATTENDS C'EST PAS ÇA LE PIRE !!!#CHAR:VOUS:Happy
-    
+        MAIS ATTENDS C'EST PAS ÇA LE PIRE !!!#CHAR:VOUS:Happy
         Dans mon jeu devine ce qu'ils ont osé rajouter...#CHAR:VOUS:Happy
         DES LICORNES !!!!#CHAR:VOUS:Happy
         En fait quand j'étais petit, j'étais très fan de licorne, notamment avec ce fameux dessin animé de licornes là c'est quoi déjà... Tu sais genre c'est pas un cheval ni une licorne c'est l'autre là... Et du coup là où je voulais en venir c'est...#CHAR:VOUS:Happy
@@ -132,16 +111,6 @@ Moi j'ai l'habitude de regarder pleins de vidéos de Notubers, c'est quand même
             *[Continuer]
             ~comfort -= 1
             ~ChangeValue(-1)
-            { comfort == 0:
-                ->pnj1Perdu3
-            -else:
-                ->pnj1PasPerdu3
-            }
-        ===pnj1Perdu3===
-            AH MAIS OUIIIIIIIIIIIIIIIIIIIIIII !!!!!!!!!!!#CHAR:VOUS:Happy #FX:Explosion
-            ->2emclient
-
-        ===pnj1PasPerdu3===
             AH MAIS OUIIIIIIIIIIIIIIIIIIIIIII !!!!!!!!!!!#CHAR:VOUS:Happy
             Le nouveau chapitre de Fantaisie ultime est sorti AUJOURD'HUI!!! Pour le coup dis-moi si tu es d'accord mais les OST de Fantaisie Ultime sont de très loin les meilleurs, et je sais de quoi je parle. J'ai commencé à faire de la musique parce que il y avait un compositeur que j'adore qui faisait des tutos sur Internet. Donc j'ai commencé à en faire aussi de mon côté et là RÉVÉLATION DE FOU c'est vraiment devenu une passion de fou mais j'ai arrêté hélas.#CHAR:VOUS:Happy
             ->q4
@@ -155,18 +124,7 @@ Moi j'ai l'habitude de regarder pleins de vidéos de Notubers, c'est quand même
                 *[Continuer]
                 ~comfort -= 1
                 ~ChangeValue(-1)
-                { comfort == 0:
-                    ->pnj1Perdu4
-                -else:
-                    ->pnj1PasPerdu4
-                }
-                ===pnj1Perdu4===
-                En fait, tu sais j'adore les jeux vidéos. Ça me permet d'ignorer tous mes problèmes et genre c'est comme si je me sentais vivant d'une autre manière.#CHAR:VOUS:Happy #FX:Explosion
-                    ->2emclient
-
-                ===pnj1PasPerdu4===
-                En fait, tu sais j'adore les jeux vidéos. Ça me permet d'ignorer tous mes problèmes et genre c'est comme si je me sentais vivant d'une autre manière.#CHAR:VOUS:Happy #CHAR:VOUS:Happy
-
+                En fait, tu sais j'adore les jeux vidéos. Ça me permet d'ignorer tous mes problèmes et genre c'est comme si je me sentais vivant d'une autre manière.#CHAR:VOUS:Happy
                 Ça déprimait un peu ma maman avant.#CHAR:VOUS:Happy
                 Rien qu'hier j'ai encore acheté trois jeux alors que je sais que j'ai encore des trucs à régler.#CHAR:VOUS:Happy
                 Enfin c'est pas pour rien que je fais ce métier mais en vérité je veux juste... tu sais...#CHAR:VOUS:Happy
@@ -179,8 +137,7 @@ Moi j'ai l'habitude de regarder pleins de vidéos de Notubers, c'est quand même
                 
                     ===q5===
                     *[Continuer et subir la conséquence]
-                    #CHAR:VOUS:Happy #FX:Explosion
-                    ->2emclient
+                    ->END
                     
                     *[Stopper]
                     ~comfort += 1

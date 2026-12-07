@@ -395,5 +395,22 @@ Je crois que j'ai besoin de me reposer.#CHAR:VOUS:Happy
 { comfort > 0:
     ~HappyPlus()
 }
-
 ->END
+
+=== LOSE ===
+    client_actuel:
+        - 1:
+            ~AnimPerso(2)
+            Euh... en fait je crois que je vais y aller. #CHAR:EmoBoy:Annoyed
+            (Mince, j'ai fait fuir EmoBoy...) #CHAR:VOUS:Sad
+            ->2emclient
+        - 2:
+            ~AnimPerso(2)
+            Vous êtes beaucoup trop bizarre, au revoir ! #CHAR:Client2:Angry
+            (Bon, celui-là non plus n'est pas convaincu...) #CHAR:VOUS:Sad
+            ->3emclient
+        - 3:
+            Je préfère aller voir ailleurs. #CHAR:Client3:Sad
+            ->END
+
+

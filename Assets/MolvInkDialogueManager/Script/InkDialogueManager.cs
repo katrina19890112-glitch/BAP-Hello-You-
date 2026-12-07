@@ -426,15 +426,9 @@ public class InkDialogueManager : MonoBehaviour
 
         if (!animCharacter.gameObject.activeInHierarchy) yield break;
 
-        if (number == 1)
-        {
-            animCharacter.SetTrigger("Arrive");
-        }
-        else if (number == 2)
-        {
-            animCharacter.SetTrigger("Part");
-        }
-        else if (number == 3) animCharacter.SetTrigger("fade");
+        if (number == 1) animCharacter.SetTrigger("Arrive");
+        else if (number == 2) animCharacter.SetTrigger("Part");
+        else if (number == 3) animCharacter.SetTrigger("PartLose");
         else if (number == 4) animCharacter.SetTrigger("fadeVS");
     }
 
@@ -487,7 +481,7 @@ public class InkDialogueManager : MonoBehaviour
         SceneFader.Load("LevelSelector");
     }
 
-    public void PlaySFX(int numberSFX)
+    public void SFXManager(int numberSFX)
     {
         int index = numberSFX - 1;
     
