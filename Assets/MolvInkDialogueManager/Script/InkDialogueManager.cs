@@ -87,8 +87,8 @@ public class InkDialogueManager : MonoBehaviour
     [Serializable]
     public class PictureEntry
     {
-        public int id;          // Le numéro appelé depuis Ink
-        public Sprite sprite;   // L'image associée
+        public int id;         
+        public Sprite sprite;  
     }
 
     [Header("SFX")]
@@ -99,11 +99,10 @@ public class InkDialogueManager : MonoBehaviour
     [SerializeField] private VideoPlayer explosionVideo;
     [SerializeField] private RawImage explosionRawImage;
     [SerializeField] private float explosionDelay = 0.5f;
-
     [Header("Simon")]
     public GameObject Tap;
     private bool simonRunning = false;
-    
+
     [Header("Timer Progress Bar")]
     public TimerProgressBar Timer;
     public GameObject Bar;
@@ -119,6 +118,15 @@ public class InkDialogueManager : MonoBehaviour
     [Header("Secousse UI")]
     [SerializeField] private RectTransform CharacterRect;
     [SerializeField] private float shakeMagnitude = 15f;
+
+    [Header("Rotation des choix")]
+    [SerializeField] private float rayonRotation = 250f;
+    private float angleRotation = 0f;
+    private bool rotationActive = false;
+    private bool RayonPair = false;
+    private float vitesseRotation = 45f; // °/s, signe = sens
+    [SerializeField] private float xD = 100;
+    [SerializeField] private float yD = 150;
     
     private Coroutine shakeRoutine;
     private Vector2 originalAnchoredPos;
@@ -178,6 +186,47 @@ public class InkDialogueManager : MonoBehaviour
         StartStory();
     }
 
+    void Update()
+    {
+        if (!rotationActive || !choiceBox.gameObject.activeSelf || CharacterRect == null) return;
+        
+        angleRotation += vitesseRotation * Time.deltaTime;
+
+        Vector3 centreMonde = CharacterRect.TransformPoint(CharacterRect.rect.center);
+
+        int total = story.currentChoices.Count;
+        for (int i = 0; i < total; i++)
+        {
+            RectTransform rt = choiceBox.GetChild(i) as RectTransform;
+            if (rt == null || !rt.gameObject.activeSelf) continue;
+
+            float sens = (i % 2 == 0) ? -1f : 1f;
+            float TimeRota = angleRotation * ((3f * i)+ 5f );
+            if(RayonPair!)
+            {
+                TimeRota = angleRotation * ((3f * i)+ 5f );
+            }
+            else
+            {
+                TimeRota = angleRotation * 5f;
+            }
+            float angle = (i * (360f / total) + sens * (TimeRota)) * Mathf.Deg2Rad;
+            float Rayon = (i % 2 == 0) ? 150f : 400f;
+            if(RayonPair!)
+            {
+                Rayon = (i+1)*150f;
+            }
+            else
+            {
+                Rayon = (i % 2 == 0) ? 150f : 400f;
+            }
+
+            Vector3 offset = new Vector3(Mathf.Cos(angle), Mathf.Sin(angle), 0f) * Rayon;
+            Vector3 decalage = new Vector3(xD, yD);
+            rt.localPosition = centreMonde + offset + decalage;
+        }
+    }
+
 
     // Creates a new Story object with the compiled story which we can then play!
     void StartStory()
@@ -206,6 +255,13 @@ public class InkDialogueManager : MonoBehaviour
         });
         story.BindExternalFunction("ScatterChoices", () => scatter.Request());
         story.BindExternalFunction("Simon",() => Simon());
+        story.BindExternalFunction<bool, bool, float>("SetChoiceRotation", (actif, Pair, vitesse) =>
+        {
+            RayonPair = Pair;
+            rotationActive = actif;
+            vitesseRotation = vitesse;
+            if (!actif) angleRotation = 0f;
+        });
 
         JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
         JaugeManagerDouble jaugeManager2 = FindAnyObjectByType<JaugeManagerDouble>();
