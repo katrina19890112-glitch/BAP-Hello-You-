@@ -107,7 +107,6 @@ public class InkDialogueManager : MonoBehaviour
     public TimerProgressBar Timer;
     public GameObject Bar;
 
-    private JaugeListener jaugeListener;
     [Header("Jauge")]
     public GameObject JaugeUI;
     private bool canContinueToNextLine = true;
@@ -156,7 +155,7 @@ public class InkDialogueManager : MonoBehaviour
             characterImages.Add(characterBox.GetChild(i));
             charactersPos.Add("");
         }
-        jaugeListener = new JaugeListener();
+
         if (explosionVideo != null)
         {
             explosionRawImage.enabled = false;
@@ -309,7 +308,6 @@ public class InkDialogueManager : MonoBehaviour
             Debug.LogError("Coloriage not found in the scene!");
         }
 
-        jaugeListener.StartListening(story);
         if (OnCreateStory != null) OnCreateStory(story);
         ContinueStory();
     }
@@ -607,7 +605,6 @@ public class InkDialogueManager : MonoBehaviour
                 jaugePanel.gameObject.SetActive(!hideJauge);
                 pausePanel.gameObject.SetActive(true);
                 characterBox.gameObject.SetActive(true);
-                jaugeListener.StartListening(story);
                 //if it is Character tag
                 if (tagSplit[0] == "CHAR")
                 {
