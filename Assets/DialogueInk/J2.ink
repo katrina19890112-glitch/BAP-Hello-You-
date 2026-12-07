@@ -56,9 +56,9 @@ Tu sais où est le prochain concert du groupe "🎶🎵"?#CHAR:Nonimitation:Happ
 Ah, oui...#CHAR:VOUS:Happy
 Tu l’as bien remarqué, non ? He🎶n ? dis-le! #CHAR:Nonimitation:Happy
 🎵🎶🎵 est un peu ma langue natale! Ça saute aux yeux!#CHAR:Nonimitation:Happy
-\(Je comprends à peu près, ça va.)#CHAR:VOUS:Happy
+\(Je comprends à peu près, ça va.\)#CHAR:VOUS:Happy
 🎶🎶🎵🎵🎶🎵🎶!#CHAR:Nonimitation:Happy
-\(J'aurais mieux fait de me taire...)#CHAR:VOUS:Happy
+\(J'aurais mieux fait de me taire...\)#CHAR:VOUS:Happy
  ‘fin t’as compris 🎶ah🎶a, la prochaine invitation elle viendra de m🎵i! #CHAR:Nonimitation:Happy
  
     *[C'est pas trop mon style mais...]
@@ -208,6 +208,72 @@ J'ai du fromage sur le feu, je dois m'absenter !#CHAR:Souris:Happy
 - Ouais, au revoir ! #CHAR:VOUS:Happy
 ~AnimPerso(2)
 
+~comfort = 2
+~SetComfortThisPNJ(comfort)
+~SetJaugeMode(0)
+
+tableau périodique avec Potassium et Krypton en highlight#CV:
+~AnimPerso(1)
+\*snif\*#CHAR:Krypton:Normal
+
+    *[Vous allez bien ??]
+    Nooon.. \*snif\* On fait que se moquer de moi!!#CHAR:Krypton:Normal
+    *[Doucement! Prenez un mouchoir !]
+    ~comfort -= 1
+    ~ChangeValue(-1)
+    J'en ai pas... \*snif\* Et vous non plus... \*snif\*#CHAR:Krypton:Normal
+
+- Potassium m'a tout pris!!#CHAR:Krypton:Normal
+Qui ?#CHAR:VOUS:Happy
+Potassium ! \*snif\* Il est connu \*snif\* quand même...#CHAR:Krypton:Normal
+C'est injus- \*snif\* -te!! Y a même pas un seul K dans son prénom!!#CHAR:Krypton:Normal
+
+    *[Comment ça ? Explique-moi ! Je comprends pas...]
+    \*snif\* t'es pas le gaz le plus noble du tableau toi...#CHAR:Krypton:Normal
+    *[C'est pas grave de pleurer, ça fait du bien !]
+    Je veux pas pleurer \*snif\*#CHAR:Krypton:Normal
+    *[Je comprends pas tout... mais je pense que t'as raison.]
+    ~comfort += 1
+    ~ChangeValue(1)
+    Tu le *snif* penses vraiment?... \*snif\* #CHAR:Krypton:Normal
+
+- J'aimerais telle- *snif* -ment qu'on m'écoute \*snif\* #CHAR:Krypton:Normal
+\*snif\* \*snif\* Khhhhh \*snif\*#CHAR:Krypton:Normal
+Je le détesteeeeeeeeeeee- \*snif\* -eeeeeee \*snif\* #CHAR:Krypton:Normal
+Je sais \*snif\* pas quoi \*snif\* faire...#CHAR:Krypton:Normal
+\(Il est inconsolable...\)#CHAR:VOUS:Happy
+\(Qu'est qui pourrait lui remonter le moral...?\)#CHAR:VOUS:Happy
+\(Réfléchis réfléchis... ça peut pas être si dur...\)#CHAR:VOUS:Happy
+
+    ~ScatterChoices()
+    *[C'est peut-être pas si grave, je suis sûr que tu peux t'en remettre !]
+    ~comfort -= 1
+    ~ChangeValue(1)
+    Mais c'est impor- \*snif\* -tant pour \*snif\* moi...#CHAR:Krypton:Normal
+    *[Tu devrais en parler à tes supérieurs, j'y peux rien...]
+    ~comfort -= 2
+    \*snif\* \*snif\* Ok... \*snif\*#CHAR:Krypton:Normal
+    *[Ça ira mieux bientôt t'inquiètes pas...]
+    Mais \*snif\* c'est comme \*snif\* ça depuis long- \*snif\* -temps...#CHAR:Krypton:Normal
+    
+- Personne me \*snif\* soutient...#CHAR:Krypton:Normal
+Même vous \*snif\*... \*snif\* alors que \*snif\* c'est votre boulot !!#CHAR:Krypton:Normal
+\(Pas vraiment en fait...\)#CHAR:VOUS:Happy
+\*snif\* je me trompe \*snif\* hein ?#CHAR:Krypton:Normal
+Vous me soutenez \*snif\* vous ?#CHAR:Krypton:Normal
+Je...#CHAR:VOUS:Happy
+
+    *[Hmm.. Dans un certain sens... oui.]
+    C'est vrai? \*snif\* Mer- \*snif\* -ci beaucoup...#CHAR:Krypton:Normal
+    *[Je fais de mon mieux...]
+    \*snif\* C'est pas... \*snif\* assez...#CHAR:Krypton:Normal
+    *[Tu devrais essayer de te relaxer...]
+    Mais \*snif\* je fais de \*snif\* mon mieux ! \*snif\*#CHAR:Krypton:Normal
+    
+- \*snif\* Vous savez pas \*snif\* quoi me \*snif\* dire...#CHAR:Krypton:Normal
+C'est \*snif\* pas grave \*snif\*...#CHAR:Krypton:Normal
+Peut-être \*snif\* vous connaissez \*snif\* quelqu'un qui \*snif\* peut m'aider ?#CHAR:Krypton:Normal
+Bonne chance ! Et au revoir.#CHAR:VOUS:Happy
 
 
 
