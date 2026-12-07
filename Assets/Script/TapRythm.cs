@@ -62,6 +62,8 @@ public class TapRythm : MonoBehaviour
                         int indiceClique = await AttendreClic();
                         if (indiceClique != indiceAttendu)
                         {
+                            JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
+                            jaugeManager.ChangeValue(-1);
                             await Clignoter(indiceClique, couleurErreur, token);
                             erreur = true;
                             break;
