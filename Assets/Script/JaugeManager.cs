@@ -243,7 +243,7 @@ public class JaugeManager : MonoBehaviour
         switch (jauge.State)
         {
             case States.Happy:
-                uiImage.color = new Color(0.5f, 0f, 0f, 1f);
+                uiImage.color = new Color(0f, 0f, 0.5f, 1f);
                 SetFace(Happy);
                 break;
             case States.Simp:
