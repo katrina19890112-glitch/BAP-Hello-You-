@@ -34,6 +34,8 @@ EXTERNAL PostFinish()
 
 ~SetComfortThisPNJ(comfort)
 C'était vraiment une journée épuisante ! #CHAR:VOUS:Happy
+J'ai quand même vu un robinet qui parle et un bébé me parler de la biométrie ! #CHAR:VOUS:Happy
 Quoi comment ça la Jauge me suit encore ici ? #CHAR:VOUS:Happy
-T'en penses quoi Evan ? Impréssioné non ? #CHAR:VOUS:Happy
+Drôle de métier, fin bon tant que je suis payé ! #CHAR:VOUS:Happy
+Je vais pas m'en plaindre ! #CHAR:VOUS:Happy
 ~PostFinish()

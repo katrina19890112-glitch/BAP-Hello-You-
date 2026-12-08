@@ -34,5 +34,9 @@ EXTERNAL PostFinish()
 
 ~SetComfortThisPNJ(comfort)
 Et une autre journée de terminer ! #CHAR:VOUS:Happy
-T'en penses quoi Daf ? Impréssioné non ? #CHAR:VOUS:Happy
+De plus en plus bizarre ce taff. #CHAR:VOUS:Happy
+On dirait plus un jeux vidéo chelou avec ce genre d'intéractions ! #CHAR:VOUS:Happy
+Si ça se trouve c'est juste un rêve hyper réaliste en mode "Inception" ! #CHAR:VOUS:Happy
+Mouais nan carrément pas !!! #CHAR:VOUS:Happy
+... #CHAR:VOUS:Happy
 ~PostFinish()
