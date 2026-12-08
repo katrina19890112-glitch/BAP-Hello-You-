@@ -246,7 +246,7 @@ public class InkDialogueManager : MonoBehaviour
         story.BindExternalFunction("Post", () => PostLevelTime());
         story.BindExternalFunction("PostFinish", () => PostFinish());
         story.BindExternalFunction<int>("TimerCV", launch);
-        story.BindExternalFunction<int>("TimerQuestion", launchQuestion);
+        story.BindExternalFunction<int, Choice>("TimerQuestion", launchQuestion);
         story.BindExternalFunction<int>("SFXManager", SFXManager);
         story.BindExternalFunction<string, float, float>("ChoiceMotion", (styles, speed, phase) =>
         {
@@ -343,11 +343,12 @@ public class InkDialogueManager : MonoBehaviour
         Timer.StartTimer(time, true);
     }
 
-    public void launchQuestion(int time)
+    public void launchQuestion(int time, Choice choice)
     {
         if (time <= 0)
         { 
             Timer.Stop();
+            OnClickChoiceButton(choice);
             return;
         }
 

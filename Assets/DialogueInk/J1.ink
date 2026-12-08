@@ -216,12 +216,12 @@ Merci.#CHAR:EmoBoy:Happy
 
 ===2emclient===
 ~comfort = 3
-~SetComfortThisPNJ(comfort)
 ~SetJaugeMode(0)
 
 ~CVImage(2)
 #CV: 
 
+~SetComfortThisPNJ(comfort)
 ~CVImageStop()
 ~AnimPerso(1)
 Salut monsieur de l'accueil ! Tu m'aides à réviser ? #CHAR:Cadum:Normal #ENDOVERTALK:
@@ -308,16 +308,18 @@ Bonne journée !! #CHAR:Cadum:Normal
 -> 3emclient
 
 ===3emclient===
-~comfort = 3
-~SetComfortThisPNJ(comfort)
+~comfort = 1
 ~SetJaugeMode(0)
 
 ~CVImage(3)
 #CV: 
 
-Bonjour cher-#CHAR:VOUS:Happy
+~SetComfortThisPNJ(comfort)
 ~CVImageStop()
 ~AnimPerso(1)
+Bonjour cher-#CHAR:VOUS:Happy
+
+
 Bonjour... #CHAR:Robinet:Sad
 Bien le bonjour et bienvenu ! #CHAR:VOUS:Sad
 (JE RÊVE OÙ SON CONFORT EST AU PLUS BAS LÀ ?) #CHAR:VOUS:Sad
