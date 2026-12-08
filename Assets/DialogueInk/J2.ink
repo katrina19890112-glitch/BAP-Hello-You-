@@ -1,6 +1,8 @@
 VAR comfort = 3
 VAR simonSuccess = false
-EXTERNAL ImageAnimation(amount)
+VAR client_actuel = 1
+EXTERNAL CVImage(amount)
+EXTERNAL CVImageStop()
 EXTERNAL ServiceAnim(amount)
 EXTERNAL AnimPerso(amount)
 EXTERNAL Timide(amount)
@@ -22,11 +24,39 @@ EXTERNAL colorier(Corp, R, G, B)
 EXTERNAL Simon()
 EXTERNAL TimerCV(amount)
 
+~client_actuel = 1
+-> 1emclient
+
+=== LOSE ===
+{ client_actuel:
+    - 1:
+        ~AnimPerso(2)
+        Euh... en fait je crois que je vais y aller. CHAR:Nonimitation:Sad #FX:Explosion
+        (Mince, j'ai fait fuir la NOMINATION...) #CHAR:VOUS:Sad
+        ~client_actuel = 2
+        -> 2emclient
+    - 2:
+        ~AnimPerso(2)
+        Vous êtes beaucoup trop bizarre, au revoir ! #CHAR:Souris:Sad #FX:Explosion
+        (Bon, celui-là non plus n'est pas convaincu...) #CHAR:VOUS:Sad
+        ~client_actuel = 3
+        -> 3emclient
+    - 3:
+        ~AnimPerso(2)
+        Je préfère aller voir ailleurs. #CHAR:Krypton:Normal #FX:Explosion
+        -> END
+}
+
+
+===1emclient===
 ~SetJaugeMode(0)
 ~TimerCV(30)
-ticket de concert#CV:
+
+~CVImage(1)
+#CV: 
 
 ~SetComfortThisPNJ(comfort)
+~CVImageStop()
 ~AnimPerso(1)
 🎵🎶🎵🎵🎶 #CHAR:Guitare:Happy
 
@@ -113,11 +143,25 @@ Tu peux me dire où je dois partir pour me rendre à M🎵dia?#CHAR:Nonimitation
     J’écrirais une chanson sur ta folie, en attendant, CIA🎵🎵!#CHAR:Nonimitation:Happy
 
 - Yep yep, comme tu dis. Ciao!#CHAR:VOUS:Happy
+{ comfort > 0:
+    ~HappyPlus()
+}
 ~AnimPerso(2)
+~client_actuel = 2
+-> 2emclient
 
+
+===2emclient===
 ~comfort = 2
-~SetComfortThisPNJ(comfort)
 ~SetJaugeMode(0)
+
+~CVImage(2)
+#CV: 
+
+~SetComfortThisPNJ(comfort)
+~CVImageStop()
+~AnimPerso(1)
+
 
 Ticket d'invitation festival du fromage \(évènement particulier : la présentation de la dernière étape du fromage : l'affinage\)#CV:
 ~AnimPerso(1)
@@ -206,14 +250,26 @@ J'ai du fromage sur le feu, je dois m'absenter !#CHAR:Souris:Happy
     Euh... Ouais ! Au revoir !#CHAR:Souris:Normal
 
 - Ouais, au revoir ! #CHAR:VOUS:Happy
-~AnimPerso(2)
 
+{ comfort > 0:
+    ~HappyPlus()
+}
+~AnimPerso(2)
+~client_actuel = 3
+-> 3emclient
+
+
+===3emclient===
 ~comfort = 2
-~SetComfortThisPNJ(comfort)
 ~SetJaugeMode(0)
 
-tableau périodique avec Potassium et Krypton en highlight#CV:
+~CVImage(3)
+#CV: 
+
+~SetComfortThisPNJ(comfort)
+~CVImageStop()
 ~AnimPerso(1)
+
 \*snif\*#CHAR:Krypton:Normal
 
     *[Vous allez bien ??]
@@ -275,7 +331,9 @@ C'est \*snif\* pas grave \*snif\*...#CHAR:Krypton:Normal
 Peut-être \*snif\* vous connaissez \*snif\* quelqu'un qui \*snif\* peut m'aider ?#CHAR:Krypton:Normal
 Bonne chance ! Et au revoir.#CHAR:VOUS:Happy
 
-
+{ comfort > 0:
+    ~HappyPlus()
+}
 
 
 -> END
