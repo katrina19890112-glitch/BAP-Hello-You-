@@ -213,9 +213,9 @@ Merci.#CHAR:EmoBoy:Happy
 
 ~CVImage(2)
 #CV: 
-
-~AnimPerso(1)
+~SetComfortThisPNJ(comfort)
 ~CVImageStop()
+~AnimPerso(1)
 Salut monsieur de l'accueil ! Tu m'aides à réviser ? #CHAR:Cadum:Normal #ENDOVERTALK:
 
     *[Non désolé, j'ai la flemme!]
@@ -290,15 +290,15 @@ Bonne journée !! #CHAR:Cadum:Normal
 
 ===3emclient===
 ~comfort = 3
-~SetComfortThisPNJ(comfort)
 ~SetJaugeMode(0)
 
 ~CVImage(3)
 #CV: 
+~SetComfortThisPNJ(comfort)
 
 Bonjour cher-#CHAR:VOUS:Happy
-~AnimPerso(1)
 ~CVImageStop()
+~AnimPerso(1)
 BONJOUR À TOUS MESDAMES ET MESSIEURS !!! #CHAR:EmoBoy:Happy
 Attendez q-#CHAR:VOUS:Happy
 Aujourd'hui est un programme spéciale puisque dans cette nouvelle édition, nous aurons un nouveau participant ! #CHAR:EmoBoy:Happy
