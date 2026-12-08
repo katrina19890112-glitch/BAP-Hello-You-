@@ -950,6 +950,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PauseManager
   menuPause: {fileID: 265608617}
   menuSettings: {fileID: 265608617}
+  creditScene: {fileID: 0}
   animators:
   - {fileID: 817585792}
   - {fileID: 1363248248}
@@ -3392,7 +3393,7 @@ PrefabInstance:
       objectReference: {fileID: 6730352993648591176, guid: 8430e127bc8746b4caa34ab23c830367, type: 3}
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: allExpressions.Array.data[0].characterName
-      value: EmoBoy
+      value: Chat
       objectReference: {fileID: 0}
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: allExpressions.Array.data[0].expressions.Array.size
@@ -3401,22 +3402,26 @@ PrefabInstance:
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: allExpressions.Array.data[0].expressions.Array.data[0].img
       value: 
-      objectReference: {fileID: 504438747724267889, guid: de5c1b275e4e19e4594107d66390db06, type: 3}
+      objectReference: {fileID: 3899264874753553345, guid: bba2d8fa4fab6f945a8ac0107067489b, type: 3}
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: allExpressions.Array.data[0].expressions.Array.data[1].img
       value: 
-      objectReference: {fileID: -5507245985598851532, guid: de5c1b275e4e19e4594107d66390db06, type: 3}
+      objectReference: {fileID: 3899264874753553345, guid: bba2d8fa4fab6f945a8ac0107067489b, type: 3}
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: allExpressions.Array.data[0].expressions.Array.data[2].img
       value: 
-      objectReference: {fileID: 8601187868947921577, guid: de5c1b275e4e19e4594107d66390db06, type: 3}
+      objectReference: {fileID: 3899264874753553345, guid: bba2d8fa4fab6f945a8ac0107067489b, type: 3}
+    - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
+      propertyPath: allExpressions.Array.data[0].expressions.Array.data[0].expression
+      value: Normal
+      objectReference: {fileID: 0}
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: allExpressions.Array.data[0].expressions.Array.data[1].expression
-      value: Sad
+      value: Happy
       objectReference: {fileID: 0}
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: allExpressions.Array.data[0].expressions.Array.data[2].expression
-      value: Annoyed
+      value: Angry
       objectReference: {fileID: 0}
     - target: {fileID: 5146569327362000543, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_fontSize
