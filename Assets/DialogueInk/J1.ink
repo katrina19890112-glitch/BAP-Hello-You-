@@ -53,8 +53,8 @@ EXTERNAL TimerCV(amount)
 #CV: 
 
 ~SetComfortThisPNJ(comfort)
-~AnimPerso(1)
 ~CVImageStop()
+~AnimPerso(1)
 Excusez moi, j'ai perdu mon journal, est-ce que vous l'auriez vu ? #CHAR:EmoBoy:Sad
 Effectivement, tenez il est là ! #CHAR:VOUS:Happy
 Merci...#CHAR:EmoBoy:Sad
@@ -71,10 +71,10 @@ Dites vous l'avez pas regardé ?#CHAR:EmoBoy:Sad
     Euuuuh nan pourquoi ? Qui ferait ça ?#CHAR:VOUS:Happy
     Je vous ai vu le lire avant d'arriver...#CHAR:EmoBoy:Sad
 
-- Et bien en tout casbienvenue à l'île de Katamari !#CHAR:VOUS:Happy
-Ici vous pourrez trouver...#CHAR:VOUS:Happy
+- Et bien en tout cas bienvenue à l'île de Katamari !#CHAR:VOUS:Happy
+Ici vous pouvez trouver...#CHAR:VOUS:Happy
 ...#CHAR:VOUS:Happy
-(Il n'a pas l'ai très emballé parce que ce que je dis...)#CHAR:VOUS:Happy
+(Il n'a pas l'air très emballé parce que ce que je dis...)#CHAR:VOUS:Happy
 Et si je vous en racontais une bonne ?#CHAR:VOUS:Happy
 À vrai dire je ne voulais pas-#CHAR:EmoBoy:Happy
 Que penses-tu de ça ?!#CHAR:VOUS:Happy
@@ -86,8 +86,8 @@ Que penses-tu de ça ?!#CHAR:VOUS:Happy
     Jonathan !#CHAR:VOUS:Happy
     ...#CHAR:EmoBoy:Happy
     c'est#CHAR:EmoBoy:Sad
-    LA MEILLEURE BLAGUE QUE J'AI ENTENDU DE MA VIE MDR #CHAR:EmoBoy:Happy
-    *[Abandonner la blague  \->]
+    LA MEILLEURE BLAGUE QUE J'AI ENTENDU DE MA VIE, NAN ELLE EST VRAIMENT RIGOLOTE CELLE-LÀ ! #CHAR:EmoBoy:Laugh
+    *[Abandonner la blague]
     ~comfort -= 1
     ~ChangeValue(-1)
     Ok nan elle est pas si drôle que ça...#CHAR:VOUS:Happy
@@ -98,9 +98,11 @@ Pourquoi les poissons n'aiment pas Internet ? #CHAR:EmoBoy:Happy
 Parce qu'ils ont peur du net.#CHAR:EmoBoy:Happy
 
     *[Ah, pas mal.]
+    Je suis nouveau dans le monde de l'humour je suis content que cela vous plaise.#CHAR:EmoBoy:Happy
     *[TROP DROLEEEEEEE!!!!!]
     ~comfort += 2
     ~ChangeValue(2)
+    Je suis nouveau dans le monde de l'humour je suis content que cela vous plaise.#CHAR:EmoBoy:Happy
     *[Je la connaissais déjà.]
     ~comfort -= 1
     ~ChangeValue(-1)
@@ -109,11 +111,13 @@ Parce qu'ils ont peur du net.#CHAR:EmoBoy:Happy
 - D'ailleurs en parlant d'Internet vous vous y intéressez ?#CHAR:VOUS:Happy
 Parce que moi carrément ?#CHAR:VOUS:Happy
 Par exemple.#CHAR:VOUS:Happy
-Moi j'ai l'habitude de regarder pleins de vidéos de Notubers, c'est quand même trop sympa quand genre d'un coup sans que tu te rendes compte, d'un coup ton Notuber préféré fait une vidéo sur ton jeu préféré c'est genre CARRÉMENT TROP BIEN !! Parce que dès que je rentre, bonjour monsieur l'ordinateur devant le p'tit goûter c'est la meilleure chose du monde...#CHAR:VOUS:Happy #OVERTALK:
+Moi j'ai l'habitude de regarder pleins de vidéos de Notubers, c'est quand même trop sympa quand genre d'un coup sans que tu te rendes compte, d'un coup ton Notuber préféré fait une vidéo sur ton jeu préféré c'est genre CARRÉMENT TROP BIEN !! Parce que dès que je rentre, bonjour monsieur l'ordinateur devant le p'tit goûter c'est la meilleure chose du monde...vfhdipxhodvifshoghioufhiudhidfiuhuuhifdihuuhibhfihbuhvfdfd#CHAR:VOUS:Happy #OVERTALK:
     
     *[\(Continuer sur votre lancée)]
-    Et attends, est-ce que je t'ai parlé de mon jeu PRÉFÉRÉ ???#CHAR:VOUS:Happy
-    C'est trop bien parce que en fait dans le jeu tu peux genre genre construire des trucs comme je sais pas... DES MAISONS !!!! C'est typiquement le genre de jeu bac à sable comme j'aime bien l'appeler et attends ILS ONT FAIT UNE MISE À JOUR DE FOU ! Ouais le jeu est continuellement en remis à jour et y'a même des fois des DLC payants qui se rajoutent mais pas que...#CHAR:VOUS:Happy
+    ~comfort -= 1
+    ~ChangeValue(-1)
+    Et attends, est-ce que je t'ai parlé de mon jeu PRÉFÉRÉ ???#CHAR:VOUS:Sad
+    C'est trop bien parce que en fait dans le jeu tu peux genre genre construire des trucs comme je sais pas... DES MAISONS !!!! C'est typiquement le genre de jeu bac à sable comme j'aime bien l'appeler et attends ILS ONT FAIT UNE MISE À JOUR DE FOU ! Ouais le jeu est continuellement remis à jour et y'a même des fois des DLC payants qui se rajoutent mais pas que...zaoihfehdhsfhejhiojhgidshiofjdshoiufhuhudiihufsdihuhiufsw#CHAR:VOUS:Sad
     ->q2
     
     *[\(Revenir à la réalité)]
@@ -123,11 +127,11 @@ Moi j'ai l'habitude de regarder pleins de vidéos de Notubers, c'est quand même
         *[Continuer alors que tu devrais arrêter]
         ~comfort -= 1
         ~ChangeValue(-1)
-        MAIS ATTENDS C'EST PAS ÇA LE PIRE !!!#CHAR:VOUS:Happy
-        Dans mon jeu devine ce qu'ils ont osé rajouter...#CHAR:VOUS:Happy
-        DES LICORNES !!!!#CHAR:VOUS:Happy
-        En fait quand j'étais petit, j'étais très fan de licorne, notamment avec ce fameux dessin animé de licornes là c'est quoi déjà... Tu sais genre c'est pas un cheval ni une licorne c'est l'autre là... Et du coup là où je voulais en venir c'est...#CHAR:VOUS:Happy
-        Fin bref où j'en étais-je..#CHAR:VOUS:Happy
+        MAIS ATTENDS C'EST PAS ÇA LE PIRE !!!#CHAR:VOUS:Annoyed
+        Dans mon jeu devine ce qu'ils ont osé rajouter...#CHAR:VOUS:Annoyed
+        DES LICORNES !!!!#CHAR:VOUS:Annoyed
+        En fait quand j'étais petit, j'étais très fan de licorne, notamment avec ce fameux dessin animé de licornes là c'est quoi déjà... Tu sais genre c'est pas un cheval ni une licorne c'est l'autre là... Et du coup là où je voulais en venir c'est...#CHAR:VOUS:Annoyed
+        Fin bref où j'en étais-je..#CHAR:VOUS:Annoyed
         ->q3
         
         *[Vraiment arrête de parler mec là c'est chaud]
@@ -139,8 +143,12 @@ Moi j'ai l'habitude de regarder pleins de vidéos de Notubers, c'est quand même
             *[Continuer]
             ~comfort -= 1
             ~ChangeValue(-1)
-            AH MAIS OUIIIIIIIIIIIIIIIIIIIIIII !!!!!!!!!!!#CHAR:VOUS:Happy
-            Le nouveau chapitre de Fantaisie ultime est sorti AUJOURD'HUI!!! Pour le coup dis-moi si tu es d'accord mais les OST de Fantaisie Ultime sont de très loin les meilleurs, et je sais de quoi je parle. J'ai commencé à faire de la musique parce que il y avait un compositeur que j'adore qui faisait des tutos sur Internet. Donc j'ai commencé à en faire aussi de mon côté et là RÉVÉLATION DE FOU c'est vraiment devenu une passion de fou mais j'ai arrêté hélas.#CHAR:VOUS:Happy
+            En fait, tu sais j'adore les jeux vidéos. #CHAR:VOUS:Annoyed
+            Ça me permet d'ignorer tous mes problèmes et genre c'est comme si je me sentais vivant d'une autre manière.#CHAR:VOUS:Sad
+            Ça déprimait un peu ma maman avant.#CHAR:VOUS:Sad
+            Je... suis désolé pour vous.#CHAR:EmoBoy:Sad
+            T'inquiète mais rien qu'hier j'ai encore acheté trois jeux alors que je sais que j'ai encore des trucs à régler.#CHAR:VOUS:Sad
+            Enfin c'est pas pour rien que je fais ce métier mais en vérité je veux juste... tu sais...#CHAR:VOUS:Sad
             ->q4
             
             *[ARRÊTEZ DE PARLER]
@@ -183,15 +191,15 @@ J'aimerais bien me faire un nouveau look, mais j'aime pas trop en parler avec le
     ~comfort -= 2
     ~ChangeValue(-2)
     Ah tu voudrais peut-être porter du rose ?#CHAR:VOUS:Happy
-    Euh#CHAR:EmoBoy:Annoyed
+    Euh...#CHAR:EmoBoy:Annoyed
     J'ai dis que je ne voulais pas en parler...#CHAR:EmoBoy:Annoyed
     *[Ne pas trop en dire]
     ~comfort += 1
     ~ChangeValue(1)
     ...#CHAR:VOUS:Happy
     Mais bref, je sais que tôt ou tard il faudrait que j'en parle à des proches...#CHAR:EmoBoy:Happy
-    Vous devez.#CHAR:VOUS:Happy
-    Oui c'est vrai, merci#CHAR:VOUS:Happy
+    N'hésitez pas à porter ce qu'il vous plaît, peu importe ce que les autres peuvent penser.#CHAR:VOUS:Happy
+    Oui c'est vrai, merci.#CHAR:VOUS:Happy
 
 - Assez tergiversé, ici vous pouvez retrouver de tout !#CHAR:VOUS:Happy
 Coiffeur, magasin de vêtements et tout ce genre de choses !#CHAR:VOUS:Happy
@@ -213,29 +221,36 @@ Merci.#CHAR:EmoBoy:Happy
 
 ~CVImage(2)
 #CV: 
-~SetComfortThisPNJ(comfort)
+
 ~CVImageStop()
 ~AnimPerso(1)
 Salut monsieur de l'accueil ! Tu m'aides à réviser ? #CHAR:Cadum:Normal #ENDOVERTALK:
+J'ai pas beaucoup de temps par contre... Je dois me dépêcher sinon je serais en retard ! #CHAR:Cadum:Normal
+Salut ! #CHAR:Vous:Normal
 
-    *[Non désolé, j'ai la flemme!]
+    *[Ok ! mais je suis pas sûr de connaître les questions.]
     ~comfort -= 1
     ~ChangeValue(-1)
-    Votre supérieur m'a dit que je pouvais #CHAR:Cadum:Normal
+    Votre supérieur m'a dit que vous aviez le manuel... #CHAR:Cadum:Normal
     *[Bien sûr!]
+    ~comfort += 1
+    ~ChangeValue(1)
     Super! Merci beaucoup monsieur #CHAR:Cadum:Happy
 
-- Posez moi n'importe quelle question de l'éval #CHAR:Cadum:Normal
+- Posez moi n'importe quelle question qui pourrait être dans l'éval. #CHAR:Cadum:Normal
 Je serai y répondre ! Normalement... #CHAR:Cadum:Normal
+(Il y avait quoi sur ce manuel déjà?...) #CHAR:Vous:Normal
 
     *[Quels sont les deux pays qui ont la plus longue frontière internationale commune ?]
     ~comfort += 1
     ~ChangeValue(1)
-    C'est simple ! le Canada et les États-Unis ! #CHAR:Cadum:Normal
+    C'est simple ! le Canada et les États-Unis ! #CHAR:Cadum:Happy
     *[Vers quelle destination mène la porte 4 ?]
-    ~comfort -= 1
-    ~ChangeValue(-1)
-    Je suis pas sûr que ce soit dans l'éval ça.... #CHAR:Cadum:Normal
+    ~comfort -= 2
+    ~ChangeValue(-2)
+    Je suis pas sûr que ce soit dans l'éval ça.... #CHAR:Cadum:Annoyed
+    *[C'est quoi la pénicilline ?]
+    Un antibiotique, mais c'est pas dans l'éval ! #CHAR:Cadum:Normal
 
 - Une deuxième s'il vous plaît monsieur de l'accueil! #CHAR:Cadum:Normal
     
@@ -244,41 +259,45 @@ Je serai y répondre ! Normalement... #CHAR:Cadum:Normal
     ~ChangeValue(-1)
     C'est une interrogation personnelle ?... Je sais pas... #CHAR:Cadum:Normal
     *[Pourquoi la Tour Eiffel grandit en été ?]
-    Grâce à la dilatation thermique ! #CHAR:Cadum:Normal
+    ~comfort += 1
+    ~ChangeValue(1)
+    Grâce à la dilatation thermique ! #CHAR:Cadum:Happy
 
-- Vous saviez que la Tour Eiffel gagne jusqu'à 15 centimètres en été ?? #CHAR:Cadum:Normal
-C'est fascinant moi je trouve, vous trouvez pas monsieur de l'accueil ? #CHAR:Cadum:Normal
+- Vous saviez que la Tour Eiffel gagne jusqu'à 15 centimètres en été ?? #CHAR:Cadum:Happy
+C'est fascinant moi je trouve, vous trouvez pas monsieur de l'accueil ? #CHAR:Cadum:Happy
+C'est.... très spécial ! On va dire ça comme ça. #CHAR:Vous:Normal
 Allez encore une autre s'il vous plaît ! #CHAR:Cadum:Normal
+(Quelque chose de dur... comme ça il me laissera tranquille...) #CHAR:Vous:Normal
 
     *[Est-ce que la langue est utile en biométrie ?]
     ~comfort += 1
     ~ChangeValue(1)
-    Oui ! l'empreinte linguale est unique à chacun, comme l'empreinte digitale ! #CHAR:Cadum:Normal
+    Oui ! l'empreinte linguale est unique à chacun, comme l'empreinte digitale ! #CHAR:Cadum:Happy
     *[Combien de temps la lumière du Soleil met-elle environ pour atteindre la Terre ?]
-    ~comfort -= 1
-    ~ChangeValue(-1)
     8 minutes et... 20 secondes ? je crois. Mais c'est pas dans le contrôle !! #CHAR:Cadum:Normal
     *[Comment devenir viral sur internet ?]
     ~comfort -= 1
     ~ChangeValue(-1)
-    Je sais pas et je m'en fiche ! Moi je veux juste réussir mon éval... #CHAR:Cadum:Normal
+    Je sais pas et je m'en fiche ! Moi je veux juste réussir mon éval... #CHAR:Cadum:Annoyed
     
-- Encore encore !! #CHAR:Cadum:Normal
+- Encore encore !! #CHAR:Cadum:Happy
+Combien encore ? #CHAR:Vous:Normal
 Au moins une dernière monsieur de l'accueil ! #CHAR:Cadum:Normal
 
     *[Donne-moi la superficie de l'aéroport au centimètre près.]
     ~comfort -= 1
     ~ChangeValue(-1)
-    ... Tu m'aides pas là... #CHAR:Cadum:Normal
+    ... Tu m'aides pas là... #CHAR:Cadum:Annoyed
     *[Comment on appelle la sensation de froid au cerveau lorsque l'on mange une glace ?]
-    Ganglioneuralgie sphénopalatine ! Aussi dit gel du cerveau #CHAR:Cadum:Normal
+    ~comfort += 1
+    ~ChangeValue(1)
+    Ganglioneuralgie sphénopalatine ! Aussi dit gel du cerveau ! #CHAR:Cadum:Happy
     *[Avec quel pays la France partage-t-elle sa plus longue frontière ?]
-    ~comfort -= 1
-    ~ChangeValue(-1)
     C'est surprenant, mais c'est le Brésil ! Parcontre... t'es sûr c'est dans le contrôle ça?... #CHAR:Cadum:Normal
 
 - Je crois que je suis prêt pour l'éval !! #CHAR:Cadum:Normal
 Merci beaucoup monsieur de l'accueil ! #CHAR:Cadum:Normal
+Pas de problème, bonne chance pour ton contrôle. #CHAR:Vous:Normal
 Bonne journée !! #CHAR:Cadum:Normal
 { comfort > 0:
     ~HappyPlus()
@@ -290,128 +309,103 @@ Bonne journée !! #CHAR:Cadum:Normal
 
 ===3emclient===
 ~comfort = 3
+~SetComfortThisPNJ(comfort)
 ~SetJaugeMode(0)
 
 ~CVImage(3)
 #CV: 
-~SetComfortThisPNJ(comfort)
 
 Bonjour cher-#CHAR:VOUS:Happy
 ~CVImageStop()
 ~AnimPerso(1)
-BONJOUR À TOUS MESDAMES ET MESSIEURS !!! #CHAR:EmoBoy:Happy
-Attendez q-#CHAR:VOUS:Happy
-Aujourd'hui est un programme spéciale puisque dans cette nouvelle édition, nous aurons un nouveau participant ! #CHAR:EmoBoy:Happy
-En quoi ça rend une émission si spéciale...? Il y a forcément au moins un participant-#CHAR:VOUS:Happy
-CHUT ET BOUCHE COUSUE ! #CHAR:EmoBoy:Happy
-Pour expliquer les règles, vous ferez face à une photo accompagné de questions se basant sur cette même photo. #CHAR:EmoBoy:Happy
-Dès qu'une question est posé, faites gaffe au temps imparti ! #CHAR:EmoBoy:Happy
-Et au bout de trois erreurs, l'émission s'arrête ! #CHAR:EmoBoy:Happy
-Ok mais je-#CHAR:VOUS:Happy
-Nous allons sans plus attendre passer à la question une.#CHAR:EmoBoy:Happy
-Regardez cette photo.#CHAR:EmoBoy:Happy
-Alors à votre avis combien de personnes étaient présentes sur la photo ?#CHAR:EmoBoy:Happy
+Bonjour... #CHAR:Robinet:Sad
+Bien le bonjour et bienvenu ! #CHAR:VOUS:Sad
+(JE RÊVE OÙ SON CONFORT EST AU PLUS BAS LÀ ?) #CHAR:VOUS:Sad
+(Faut que je réponde bien comme il faut, pas le droit à l'erreur.) #CHAR:VOUS:Sad
+(C'est genre, le boss final de la journée.) #CHAR:VOUS:Sad
+Je cherche... mon propriétaire... l'avez-vous.... vu ? #CHAR:Robinet:Sad
+(QU'EST-CE QUE JE RÉPONDS ?) #CHAR:VOUS:Sad
 
-    *[2]
-    ~comfort -= 1
-    ~ChangeValue(-1)
-    *[3]
-    ~comfort -= 1
-    ~ChangeValue(-1)
-    *[8574569,3]
-    ~comfort -= 1
-    ~ChangeValue(-1)
+    *[Non ?]
+    Arff... #CHAR:Robinet:Sad
+    *[Peut-être dans l'océan ?]
+    Mmmmh... #CHAR:Robinet:Sad
+    T'es un plaisantin, toi... #CHAR:Robinet:Sad
     
-- MAUVAISE RÉPONSE !!!!!!!!!!!!!!#CHAR:EmoBoy:Happy
-Quelle misérable commencement vous faiTtes pitié !#CHAR:EmoBoy:Happy
-2ème question à présent. Question relativement difficile#CHAR:EmoBoy:Happy
-De combien de k-#CHAR:EmoBoy:Happy
-AAAAAARGH attendez j'ai fait tomber ma carte#CHAR:EmoBoy:Annoyed
-Purée qu'est-ce qu'il est a-agaçant à.. ramasser !!!#CHAR:EmoBoy:Annoyed
-Je disais...#CHAR:EmoBoy:Happy
-Quelle est la valeur numérique de la constante de la structure fine qui permet de quantifier la force de l'intéraction électromagnétique ?#CHAR:EmoBoy:Happy
+- \(Ouf... Il n'est pas parti.) #CHAR:VOUS:Sad
+Monsieur ?... #CHAR:Robinet:Sad
+Oups ! Désolé ! #CHAR:VOUS:Sad
+Dites, vous pouvez... au moins me... tenir compagnie ?  #CHAR:Robinet:Sad
+(Pourquoi il parle si lentement...) #CHAR:Vous:Sad
+Client – Juste.... un peu.... #CHAR:Robinet:Sad
 
-    *[0,007 297 352 564 3]
-    Vous êtes ma foi très cultivé ! #CHAR:EmoBoy:Happy
-    On pourrait croire que vous avez tricher !#CHAR:EmoBoy:Happy
-    *[0,008 453 795 274 1]
+    *[Oui, mais pas longtemps ! Il y a d'autres clients.]
     ~comfort -= 1
     ~ChangeValue(-1)
-    Oh quand même je croyais en vous la réponse est évidente ! C'est 0,007 297 352 564 3 tout le monde sait ça !#CHAR:EmoBoy:Happy
-    *[0,008 854 923 264 8]
-    ~comfort -= 1
-    ~ChangeValue(-1)
-    Oh quand même je croyais en vous la réponse est évidente ! C'est 0,007 297 352 564 3 tout le monde sait ça !#CHAR:EmoBoy:Happy
-    *[0,007 297 654 781 6]
-    ~comfort -= 1
-    ~ChangeValue(-1)
-    Oh quand même je croyais en vous la réponse est évidente ! C'est 0,007 297 352 564 3 tout le monde sait ça !#CHAR:EmoBoy:Happy
+    Oh... D'accord... #CHAR:Robinet:Sad
+    *[Je peux que vous écouter, donc oui.]
+    ~comfort += 1
+    ~ChangeValue(1)
+    C'est vrai ? Merci...#CHAR:Robinet:Sad
 
-- Troisième question #CHAR:EmoBoy:Happy
-Si imaginons je suis un présentateur télé qui parle à un agent d'accueil touristique et que on est dans un jeu vidéo dans lequel tu dois bien répondre à mes questions avec différentes réponses proposés,#CHAR:EmoBoy:Happy
-Comment appelerais-tu ce jeu vidéo ?#CHAR:EmoBoy:Happy
+- Il y a.... pas longtemps.... je servais encore... de l'eau... #CHAR:Robinet:Sad
+(Avec un débit d'un verre à la minute ?) #CHAR:Vous:Sad
+Mais..... il m'a remplacé..... je crois... #CHAR:Robinet:Sad
+Je suis.... tellement triste...... #CHAR:Robinet:Sad
+Il m'avait... promis.... de très... grandes.... choses... #CHAR:Robinet:Sad
+(Il n'a pas de larmes, il fait semblant non ?) #CHAR:Vous:Sad
 
-    *[Hello You !]
-    ~comfort -= 1
+    *[Ça finira par passer.]
+    T'es... sûr ...?#CHAR:Robinet:Sad
+    *[T'as pas de larmes, t'es sûr que t'es vraiment triste ?]
+	~comfort -= 1
     ~ChangeValue(-1)
-    Mmmmh moi je rapprocherais l'exclamation et je rajouterais une virgule, c'est nul !#CHAR:EmoBoy:Happy
-    *[Hello, You!]
-    Quelle réponse absolument parfaite, tu as le sens du détail !#CHAR:EmoBoy:Happy
-    *[Hello, You]
-    ~comfort -= 1
-    ~ChangeValue(-1)
-    Mmmmh je rajouterais justement un point d'exclamation pour donner un côté attractif.#CHAR:EmoBoy:Happy
-    *[Hello, You !]
-    ~comfort -= 1
-    ~ChangeValue(-1)
-    Mmmmmh je rapprocherais bien le point d'exclamation à ta place.#CHAR:EmoBoy:Happy
+    Parce que... je ne.... peux pas... je suis..... bouché.....#CHAR:Robinet:Sad
 
-- Quatrième question !#CHAR:EmoBoy:Happy
-Euuuuuuuh....#CHAR:EmoBoy:Happy
-Il semblerait que j'ai égaré un dessin qui servait à la question...#CHAR:EmoBoy:Happy
-Peu importe imagine un dessin d'une ferme,#CHAR:EmoBoy:Happy
-Quels animaux seraient présents au milieu du dessin ?#CHAR:EmoBoy:Happy
+-  Je... devrais peut-être.... me ressaisir... #CHAR:Robinet:Sad
+Vous.... pensez...? #CHAR:Robinet:Sad
+Euh... #CHAR:Vous:Sad
 
-    *[Des cochons]
+    *[Peut-être ?]
+    Oui. Je pense ? Enfin... je suis pas psy. #CHAR:VOUS:Sad
+    Ok.... je me.. concentre.... alors !...#CHAR:Robinet:Sad
+    *[L'avenir nous le dira.]
     ~comfort -= 1
     ~ChangeValue(-1)
-    Terrible ! Personnellement j'aurais dit des vaches !#CHAR:EmoBoy:Happy
-    *[Des poules]
-    ~comfort -= 1
-    ~ChangeValue(-1)
-    Terrible ! Personnellement j'aurais dit des vaches !#CHAR:EmoBoy:Happy
-    *[Des moutons]
-    ~comfort -= 1
-    ~ChangeValue(-1)
-    Terrible ! Personnellement j'aurais dit des vaches !#CHAR:EmoBoy:Happy
-    *[Des vaches]
-    Incroyable ! On a la même mentalité on est d'accord qu'ils y auraient des vaches, merci de le dire !#CHAR:EmoBoy:Happy
+    Enfin, je sais pas.... #CHAR:VOUS:Sad
+    Tu ne.... m'aides.... pas trop.....#CHAR:Robinet:Sad
+    *[Ton ancien propriétaire s'en mordra les doigts plus tard !]
+    Je.... veux pas.... y... penser.... #CHAR:Robinet:Sad
+    *[Tu devrais penser à autre chose.]
+    ~comfort += 1
+    ~ChangeValue(1)
+    Mais... je pense... tout le temps... au... lavabo...#CHAR:Robinet:Sad
     
-- Dernière et ultime question....#CHAR:EmoBoy:Happy
-Tout repose sur cette question...#CHAR:EmoBoy:Happy
-Est-ce que ça va ? Êtes-vous là ?#CHAR:EmoBoy:Happy
-Quoi ?#CHAR:VOUS:Happy
-Vous êtes...#CHAR:EmoBoy:Happy
-Je-..#CHAR:VOUS:Happy
-Oups ! on dirait qu'on s'égare un peu du sujet !#CHAR:EmoBoy:Happy
-Personne n'a besoin de changer quand on s'amuse !#CHAR:EmoBoy:Happy
-Je ne comprends pas... J'étais sûr que...#CHAR:VOUS:Happy
-Allons donc ! On a presque fini !#CHAR:EmoBoy:Happy
-D'accord...#CHAR:VOUS:Happy
-\(Qu'est-ce qu'il s'est passé ?)#CHAR:VOUS:Happy
-Dernière et ultime question !#CHAR:EmoBoy:Happy
-Quelle est la recette secrète pour une bonne journée ?#CHAR:EmoBoy:Happy
+-  Attends, je crois que j'ai eu une révélation...#CHAR:Robinet:Normal
+J'ai compris..... #CHAR:Robinet:Normal
+J'AI COMPRIS !!! #CHAR:Robinet:Normal
+(Wow... Pourquoi il est devenu doré d'un coup ?) #CHAR:Robinet:Gold
+JE VIENS DE !! DÉBLOQUER !! LE SKIN DORÉ !! #CHAR:Robinet:Gold
+JE REPRENDS !! MON EAU EN MAIN !! #CHAR:Robinet:Gold
+JE NE SERAI !! PLUS JAMAIS !! TRISTE !! #CHAR:Robinet:Gold
+EN PLUS C'EST SA !! FAUTE !! #CHAR:Robinet:Gold
+JE REPRENDS !! MON EAU EN MAIN !! #CHAR:Robinet:Gold
+MERCI !! C'EST GRACE À VOUS !! #CHAR:Robinet:Gold
 
-    *[Rester jouer à des jeux vidéos toute la journée]
-    *[Se reconnecter à la réalité]
+    *[Des clients attendent.]
+    ~comfort -= 2
+    ~ChangeValue(-2)
+    Je veux pas vous virer, mais ils attendent... #CHAR:VOUS:Gold
+    VA TE FAIRE LAVER !!! C'est vraiment pas cool. #CHAR:Robinet:Gold
+    *[De rien !]
+    Ah euh.... de rien ! Content que t'ailles mieux ! #CHAR:VOUS:Gold
+    MERCI ! MERCI ! À PLUS !!! #CHAR:Robinet:Gold
+    *[ J'ai fait que mon travail...]
+    Mais de rien ! #CHAR:VOUS:Gold
+    SI !! VOUS M'AVEZ SUPPORTÉ !! #CHAR:Robinet:Gold
 
-- Non, non, non, NON ! Ce n'est pas bien.#CHAR:???:Happy
-Tu ne dois pas changer qui tu es !#CHAR:???:Happy
-C'est bien ce que tu veux ?#CHAR:???:Happy
-Tu veux seulement te divertir ? N'est-ce pas ?#CHAR:???:Happy
-...#CHAR:VOUS:Happy
-Merci à vous d'être passé, je vous prie d'utiliser la porte de droite pour continuer.#CHAR:VOUS:Happy
-Je crois que j'ai besoin de me reposer.#CHAR:VOUS:Happy
+- Au revoir ! #CHAR:Robinet:Gold
+(Il était vraiment spécial lui...) #CHAR:VOUS:Gold
 { comfort > 0:
     ~HappyPlus()
 }
