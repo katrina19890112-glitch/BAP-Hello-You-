@@ -138,7 +138,7 @@ Tu peux me dire où je dois partir pour me rendre à M🎵dia?#CHAR:Nonimitation
     *[Porte 4, tout droit direction Modiaaaa!!]
     ~comfort += 1
     ~ChangeValue(1)
-    T’as tout compris, à plus mon p🎵t🎶🎶!#CHAR:Nonimitation:Happy
+    T’as tout compris, à plus mon p🎵t🎶!#CHAR:Nonimitation:Happy
     *[Hall 3, puis Hall 1, puis Porte 3, puis Hall 5, puis porte 8, puis...]
     J’écrirais une chanson sur ta folie, en attendant, CIA🎵🎵!#CHAR:Nonimitation:Happy
 
