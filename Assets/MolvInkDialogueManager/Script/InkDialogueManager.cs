@@ -10,6 +10,7 @@ using System.IO;
 using UnityEngine.Video;
 using System.Threading;
 using UnityEngine.Rendering;
+using Unity.VisualScripting;
 
 
 public class InkDialogueManager : MonoBehaviour
@@ -80,7 +81,6 @@ public class InkDialogueManager : MonoBehaviour
     public GameObject timerPrefab;
 
     [Header("Pictures")]
-    [SerializeField] private Image pictureDisplay;
     [SerializeField] private Image Verre;
     [SerializeField] private List<PictureEntry> pictures = new List<PictureEntry>();
 
@@ -88,7 +88,7 @@ public class InkDialogueManager : MonoBehaviour
     public class PictureEntry
     {
         public int id;         
-        public Sprite sprite;  
+        public Image pictureDisplay;  
     }
 
     [Header("SFX")]
@@ -235,7 +235,8 @@ public class InkDialogueManager : MonoBehaviour
         story = new Story(inkJSONAsset.text);
 
         // Toujours disponibles
-        story.BindExternalFunction<int>("ImageAnimation", ChangeImage);
+        story.BindExternalFunction<int>("CVImage", ChangeImage);
+        story.BindExternalFunction("CVImageStop",() => HideAllPictures());
         story.BindExternalFunction<int>("ServiceAnim", AnimService);
         story.BindExternalFunction<int>("AnimPerso", AnimPerso);
         story.BindExternalFunction<int>("Timide", Timide);
@@ -366,23 +367,33 @@ public class InkDialogueManager : MonoBehaviour
 
     public void ChangeImage(int number)
     {
-        if (number <= 0)
+        foreach (PictureEntry entry in pictures)
         {
-            pictureDisplay.gameObject.SetActive(false);
-            return;
+            if (entry.pictureDisplay != null)
+                entry.pictureDisplay.gameObject.SetActive(false);
         }
+
+        if (number <= 0) return;
 
         foreach (PictureEntry entry in pictures)
         {
-            if (entry.id == number)
+            if (entry.id == number && entry.pictureDisplay != null)
             {
-                pictureDisplay.sprite = entry.sprite;
-                pictureDisplay.gameObject.SetActive(true);
+                entry.pictureDisplay.gameObject.SetActive(true);
                 return;
             }
         }
 
         Debug.LogWarning("ChangeImage : aucune image avec l'id " + number);
+    }
+
+    public void HideAllPictures()
+    {
+        foreach (PictureEntry entry in pictures)
+        {
+            if (entry.pictureDisplay != null)
+                entry.pictureDisplay.gameObject.SetActive(false);
+        }
     }
 
     public void AnimService(int number)

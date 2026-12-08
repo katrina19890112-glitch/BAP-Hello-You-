@@ -1,6 +1,7 @@
 VAR comfort = 3
 VAR client_actuel = 1
-EXTERNAL ImageAnimation(amount)
+EXTERNAL CVImage(amount)
+EXTERNAL CVImageStop()
 EXTERNAL ServiceAnim(amount)
 EXTERNAL AnimPerso(amount)
 EXTERNAL Timide(amount)
@@ -47,10 +48,13 @@ EXTERNAL TimerCV(amount)
 ===1emclient===
 ~SetJaugeMode(0)
 ~TimerCV(30)
-est bon public, rigole bcp<br>aime bien le rose<br>Aime bien les gens qui n'en disent jamais trop<br>aime les gens sincères #CV: 
+
+~CVImage(1)
+#CV: 
 
 ~SetComfortThisPNJ(comfort)
 ~AnimPerso(1)
+~CVImageStop()
 Excusez moi, j'ai perdu mon journal, est-ce que vous l'auriez vu ? #CHAR:EmoBoy:Sad
 Effectivement, tenez il est là ! #CHAR:VOUS:Happy
 Merci...#CHAR:EmoBoy:Sad
@@ -207,8 +211,11 @@ Merci.#CHAR:EmoBoy:Happy
 ~SetComfortThisPNJ(comfort)
 ~SetJaugeMode(0)
 
-page de manuel scolaire#CV: 
+~CVImage(2)
+#CV: 
+
 ~AnimPerso(1)
+~CVImageStop()
 Salut monsieur de l'accueil ! Tu m'aides à réviser ? #CHAR:Cadum:Normal #ENDOVERTALK:
 
     *[Non désolé, j'ai la flemme!]
@@ -286,9 +293,12 @@ Bonne journée !! #CHAR:Cadum:Normal
 ~SetComfortThisPNJ(comfort)
 ~SetJaugeMode(0)
 
-Le CV de 3em client #CV:
+~CVImage(3)
+#CV: 
+
 Bonjour cher-#CHAR:VOUS:Happy
 ~AnimPerso(1)
+~CVImageStop()
 BONJOUR À TOUS MESDAMES ET MESSIEURS !!! #CHAR:EmoBoy:Happy
 Attendez q-#CHAR:VOUS:Happy
 Aujourd'hui est un programme spéciale puisque dans cette nouvelle édition, nous aurons un nouveau participant ! #CHAR:EmoBoy:Happy
