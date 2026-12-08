@@ -33,6 +33,7 @@ EXTERNAL PostFinish()
 ~Post()
 
 ~SetComfortThisPNJ(comfort)
+~AnimPerso(1)
 Aaaaaah !#CHAR:VOUS:Happy
 Oui ?#CHAR:Chat:Happy
 Ah ! Salut.#CHAR:VOUS:Happy
