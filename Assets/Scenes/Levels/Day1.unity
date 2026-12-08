@@ -3882,11 +3882,11 @@ PrefabInstance:
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: allExpressions.Array.data[4].expressions.Array.data[0].img
       value: 
-      objectReference: {fileID: 626035542410897857, guid: a81efd4fa486df844bebf0e65730b005, type: 3}
+      objectReference: {fileID: -5393542271539835949, guid: f5c073b14fe76cf4cb55f7ecbeb2a600, type: 3}
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: allExpressions.Array.data[4].expressions.Array.data[1].img
       value: 
-      objectReference: {fileID: -3904158705382003573, guid: 8fef0a2cfeb0ba8439069756d4dec48f, type: 3}
+      objectReference: {fileID: 626035542410897857, guid: a81efd4fa486df844bebf0e65730b005, type: 3}
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: allExpressions.Array.data[4].expressions.Array.data[2].img
       value: 
@@ -3921,15 +3921,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: allExpressions.Array.data[4].expressions.Array.data[0].expression
-      value: Normal
+      value: Sad
       objectReference: {fileID: 0}
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: allExpressions.Array.data[4].expressions.Array.data[1].expression
-      value: Angry
+      value: Normal
       objectReference: {fileID: 0}
     - target: {fileID: 4927246780237206440, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: allExpressions.Array.data[4].expressions.Array.data[2].expression
-      value: Old
+      value: Gold
       objectReference: {fileID: 0}
     - target: {fileID: 5146569327362000543, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_fontSize

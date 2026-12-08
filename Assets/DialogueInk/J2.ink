@@ -53,7 +53,7 @@ EXTERNAL TimerCV(amount)
 ~TimerCV(30)
 
 ~CVImage(1)
-#CV: 
+#CV:
 
 ~SetComfortThisPNJ(comfort)
 ~CVImageStop()
@@ -156,15 +156,12 @@ Tu peux me dire où je dois partir pour me rendre à M🎵dia?#CHAR:Nonimitation
 ~SetJaugeMode(0)
 
 ~CVImage(2)
-#CV: 
+#CV:
 
 ~SetComfortThisPNJ(comfort)
 ~CVImageStop()
 ~AnimPerso(1)
 
-
-Ticket d'invitation festival du fromage \(évènement particulier : la présentation de la dernière étape du fromage : l'affinage\)#CV:
-~AnimPerso(1)
 Bonjour....#CHAR:Souris:Happy
 Yo ! #CHAR:VOUS:Happy
 J'ai perdu mon ami le chat, vous pouvez m'aider ? #CHAR:Souris:Happy
@@ -264,7 +261,7 @@ J'ai du fromage sur le feu, je dois m'absenter !#CHAR:Souris:Happy
 ~SetJaugeMode(0)
 
 ~CVImage(3)
-#CV: 
+#CV:
 
 ~SetComfortThisPNJ(comfort)
 ~CVImageStop()

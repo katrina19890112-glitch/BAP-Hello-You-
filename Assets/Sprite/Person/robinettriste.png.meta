@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 8fef0a2cfeb0ba8439069756d4dec48f
+guid: f5c073b14fe76cf4cb55f7ecbeb2a600
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3904158705382003573
-    second: robinet02_0
+      213: -5393542271539835949
+    second: robinettriste_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -115,13 +115,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: robinet02_0
+      name: robinettriste_0
       rect:
         serializedVersion: 2
-        x: 34
+        x: 38
         y: 24
-        width: 275
-        height: 326
+        width: 270
+        height: 297
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -130,8 +130,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b8ce4f2b754a1d9c0800000000000000
-      internalID: -3904158705382003573
+      spriteID: 3db80d751e94625b0800000000000000
+      internalID: -5393542271539835949
       vertices: []
       indices: 
       edges: []
@@ -150,7 +150,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      robinet02_0: -3904158705382003573
+      robinettriste_0: -5393542271539835949
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
