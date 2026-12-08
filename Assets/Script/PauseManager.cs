@@ -1,11 +1,13 @@
 using UnityEngine;
 using UnityEngine.SceneManagement;
+using System.Collections;
 
 public class PauseManager : MonoBehaviour
 {
     [Header("UI")]
     public GameObject menuPause;
     public GameObject menuSettings;
+    public GameObject creditScene;
 
     [Header("Animations")]
     public Animator[] animators; 
@@ -34,6 +36,17 @@ public class PauseManager : MonoBehaviour
         menuPause.SetActive(false);
     }
 
+    public void Credit()
+    {
+        Time.timeScale = 1f;
+        creditScene.SetActive(true);
+    }
+
+    public void BackToPause()
+    {
+        Time.timeScale = 1f;
+        creditScene.SetActive(false);
+    }
 
     public void ClosePauseMenu()
     {
@@ -41,6 +54,7 @@ public class PauseManager : MonoBehaviour
         menuPause.SetActive(false);
         menuSettings.SetActive(false);
     }
+
     public void Settings()
     {
         menuSettings.SetActive(true);
@@ -75,5 +89,22 @@ public class PauseManager : MonoBehaviour
                 anim.SetTrigger("PausCond");
             }
         }
+    }
+
+    public void QuitGame()   
+    {
+        StartCoroutine(QuitRoutine());
+    }
+
+    private IEnumerator QuitRoutine()
+    {
+        PlayerPrefs.Save();
+        yield return new WaitForSeconds(0.5f);
+
+#if UNITY_EDITOR
+        UnityEditor.EditorApplication.isPlaying = false;
+#else
+    Application.Quit();
+#endif
     }
 }
