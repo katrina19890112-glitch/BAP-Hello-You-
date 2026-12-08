@@ -3017,19 +3017,19 @@ PrefabInstance:
       objectReference: {fileID: -5463361210764422569, guid: a2c75e8452453d94ca3ff58224f2bd99, type: 3}
     - target: {fileID: 418937891331803943, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 488618113383841153, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 488618113383841153, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 488618113383841153, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 529375798262243596, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_Pivot.y
@@ -3265,15 +3265,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1956454973662528955, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 1956454973662528955, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 1956454973662528955, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 2041696487248185396, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_AnchorMax.x
@@ -3329,11 +3329,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2444030299525738037, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 2444030299525738037, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2533432401812455248, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_IsActive
@@ -4381,11 +4381,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8974775870495439211, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 8974775870495439211, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9006773572420066638, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_Sprite
