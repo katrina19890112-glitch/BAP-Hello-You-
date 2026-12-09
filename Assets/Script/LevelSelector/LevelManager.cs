@@ -82,19 +82,19 @@ public class LevelManager : MonoBehaviour
 
     void Update()
     {
-        if (DayFinish && !finishLevel && !PostLevel)
+        if (DayFinish && !finishLevel /*&& !PostLevel*/)
         {
             SoundFXManager.instance.PlaySoundFx(winSFX, transform, 1f);
             finishLevel = true;
             Invoke("ActionRetardee", 1f);
         }
-        else if(DayFinish && !finishLevel && PostLevel)
+        /*else if(DayFinish && !finishLevel && PostLevel)
         {
             finishLevel = false;
             DayFinish = false;
             PostLevel = false;
             SceneFader.Load("LevelSelector");
-        }
+        }*/
     }
 
     public void ClientHappy()
@@ -142,10 +142,21 @@ public class LevelManager : MonoBehaviour
 
     private void changement()
     {
-        string sceneName = string.IsNullOrEmpty(currentLevel.postLevelSceneName)
+        string sceneName = "LevelSelector";
+        if(!PostLevel)
+        {
+        sceneName = string.IsNullOrEmpty(currentLevel.postLevelSceneName)
             ? "ScenePostLevel"
             : currentLevel.postLevelSceneName;
         PostLevel = true;
+        }
+        else
+        {
+            sceneName = "LevelSelector";
+            DayFinish = false;
+            finishLevel = false;
+            PostLevel = false;
+        }
         SceneFader.Load(sceneName);
     }
 }
