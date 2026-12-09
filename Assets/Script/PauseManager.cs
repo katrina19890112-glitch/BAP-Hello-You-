@@ -38,13 +38,11 @@ public class PauseManager : MonoBehaviour
 
     public void Credit()
     {
-        Time.timeScale = 1f;
         creditScene.SetActive(true);
     }
 
     public void BackToPause()
     {
-        Time.timeScale = 1f;
         creditScene.SetActive(false);
     }
 
@@ -67,11 +65,13 @@ public class PauseManager : MonoBehaviour
 
     public void LevelSelector()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("LevelSelector");
     }
 
     public void BackToHome()
     {
+        Time.timeScale = 1f;
         SceneManager.LoadScene("Menu");
     }
 
