@@ -4,27 +4,25 @@ using UnityEngine.UI;
 using System.Collections.Generic;
 using TMPro;
 
-
 public class SettingsManager : MonoBehaviour
 {
     public TMP_Dropdown Dropdown;
     public AudioMixer audioMixer;
     public Slider masterVol, sfxVol, musicVol;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        // S√©curise la limite maximale du Slider dans l'interface
+        masterVol.maxValue = -20f;
         LoadSetting();
     }
-
-    // quand le Slider change (On Value Changed), Unity appelle la m®¶thode de settings.
-    // playerprefs SetInt et SetFloat pour garder les valeurs dans PlayerPrefs.
-    // .Save() pour enregistrer tout de suite, et ne pas perdre les changements si le jeu crash.
 
     void LoadSetting()
     {
         int quality = PlayerPrefs.GetInt("Quality", QualitySettings.GetQualityLevel());
-        float master = PlayerPrefs.GetFloat("MasterVol", 0f);
+        
+        // Limite la valeur charg√©e du Master √† 0 dB maximum
+        float master = Mathf.Min(PlayerPrefs.GetFloat("MasterVol", 0f), -20f);
         float sfx = PlayerPrefs.GetFloat("SFXVol", 0f);
         float music = PlayerPrefs.GetFloat("MusicVol", 0f);
 
@@ -48,16 +46,21 @@ public class SettingsManager : MonoBehaviour
 
     public void ChangeMasterVol()
     {
-        audioMixer.SetFloat("Master", masterVol.value);
-        PlayerPrefs.SetFloat("MasterVol", masterVol.value);
+        float clampedMaster = Mathf.Min(masterVol.value, -20f);
+        masterVol.SetValueWithoutNotify(clampedMaster);
+
+        audioMixer.SetFloat("Master", clampedMaster);
+        PlayerPrefs.SetFloat("MasterVol", clampedMaster);
         PlayerPrefs.Save();
     }
+
     public void ChangeSFXVol()
     {
         audioMixer.SetFloat("SFX", sfxVol.value);
         PlayerPrefs.SetFloat("SFXVol", sfxVol.value);
         PlayerPrefs.Save();
     }
+
     public void ChangeMusicVol()
     {
         audioMixer.SetFloat("Music", musicVol.value);

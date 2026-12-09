@@ -2520,7 +2520,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 631974579788548197, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 631974579788548197, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
       propertyPath: m_AnchorMax.y
@@ -2612,7 +2612,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2737748184428343943, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -60
+      value: 240
       objectReference: {fileID: 0}
     - target: {fileID: 2737748184428343943, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2628,11 +2628,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3331763636309435405, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
       propertyPath: m_Name
-      value: SFX (1)
+      value: Master
       objectReference: {fileID: 0}
     - target: {fileID: 3605536660418847723, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3605536660418847723, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
       propertyPath: m_AnchorMax.y
@@ -2640,7 +2640,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3605536660418847723, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3605536660418847723, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
       propertyPath: m_AnchorMin.y
@@ -2675,12 +2675,24 @@ PrefabInstance:
       value: 
       objectReference: {fileID: -491516058564724653, guid: 04449877bdd7c40409cccde844cbdc94, type: 3}
     - target: {fileID: 6935126827942312900, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
+      propertyPath: m_Value
+      value: -20
+      objectReference: {fileID: 0}
+    - target: {fileID: 6935126827942312900, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
+      propertyPath: m_MaxValue
+      value: -20
+      objectReference: {fileID: 0}
+    - target: {fileID: 6935126827942312900, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
+      propertyPath: m_MinValue
+      value: -80
+      objectReference: {fileID: 0}
+    - target: {fileID: 6935126827942312900, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 700350801}
     - target: {fileID: 6935126827942312900, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: ChangeSFXVol
+      value: ChangeMasterVol
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3453,7 +3465,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1351344252277263400, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 240
+      value: -60
       objectReference: {fileID: 0}
     - target: {fileID: 1399534684904882382, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_AnchorMax.x
@@ -4788,7 +4800,7 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 2017167362}
     - targetCorrespondingSourceObject: {fileID: 8685012474656704202, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
-      insertIndex: 9
+      insertIndex: 7
       addedObject: {fileID: 1663981181}
     - targetCorrespondingSourceObject: {fileID: 8685012474656704202, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       insertIndex: 11
