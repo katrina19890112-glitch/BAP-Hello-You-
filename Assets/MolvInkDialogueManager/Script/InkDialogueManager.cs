@@ -101,6 +101,7 @@ public class InkDialogueManager : MonoBehaviour
     [SerializeField] private VideoPlayer explosionVideo;
     [SerializeField] private RawImage explosionRawImage;
     [SerializeField] private float explosionDelay = 0.5f;
+    [SerializeField] private string explosionFileName = "explosion.mp4";
     [Header("Simon")]
     public GameObject Tap;
     private bool simonRunning = false;
@@ -162,9 +163,12 @@ public class InkDialogueManager : MonoBehaviour
         if (explosionVideo != null)
         {
             explosionRawImage.enabled = false;
+            SetupExplosionSource();
             explosionVideo.Prepare();
             explosionVideo.loopPointReached += OnExplosionVideoEnd;
         }
+
+
 
         // Quand le timer CV se termine, on passe à la suite du dialogue
         if (Timer != null)
@@ -228,7 +232,6 @@ public class InkDialogueManager : MonoBehaviour
             rt.localPosition = centreMonde + offset + decalage;
         }
     }
-
 
     // Creates a new Story object with the compiled story which we can then play!
     void StartStory()
@@ -812,6 +815,15 @@ public class InkDialogueManager : MonoBehaviour
     {
         StartCoroutine(PlayExplosionDelayed(explosionDelay));
     }
+    private void SetupExplosionSource()
+    {
+    #if UNITY_WEBGL && !UNITY_EDITOR
+    explosionVideo.clip = null;
+    explosionVideo.source = VideoSource.Url;
+    explosionVideo.url = Path.Combine(Application.streamingAssetsPath, explosionFileName);
+    #endif
+
+    }
 
     private IEnumerator PlayExplosionDelayed(float delay)
     {
@@ -822,7 +834,11 @@ public class InkDialogueManager : MonoBehaviour
 
         if (explosionVideo != null)
         {
-            explosionVideo.Stop();
+            if (!explosionVideo.isPrepared)
+            {
+                explosionVideo.Prepare();
+                while (!explosionVideo.isPrepared) yield return null;
+            }
             explosionVideo.time = 0;
             explosionVideo.Play();
             while (!explosionVideo.isPlaying) yield return null;
