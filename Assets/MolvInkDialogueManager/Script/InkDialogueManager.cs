@@ -759,16 +759,15 @@ public class InkDialogueManager : MonoBehaviour
         canContinueIcon.gameObject.SetActive(false);
         try
         {
-        int letterCount = 0;
+            int letterCount = 0;
 
         foreach (char letter in line.ToCharArray())
         {
             tmp.text += letter;
-
             if (letterCount % 5 == 0)
-            {
-                sfxSource.PlayOneShot(sfxClips[0]);
-            }      
+        {
+            sfxSource.PlayOneShot(sfxClips[0]);
+        }      
     
     letterCount++;
     await Awaitable.WaitForSecondsAsync(typingSpeed, token);
