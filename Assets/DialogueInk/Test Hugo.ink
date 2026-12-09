@@ -23,6 +23,7 @@ EXTERNAL Simon()
 EXTERNAL TimerCV(amount)
 EXTERNAL SFXManager(amount)
 EXTERNAL SetChoiceRotation(actif, Pair, vitesse)
+EXTERNAL TV()
 
 ~client_actuel = 1
 -> 1emclient
@@ -55,6 +56,7 @@ est bon public, rigole bcp<br>aime bien le rose<br>Aime bien les gens qui n'en d
 ~SFXManager(1)
 Excusez moi, j'ai perdu mon journal, est-ce que vous l'auriez vu ? #CHAR:EmoBoy:Sad
 ~SFXManager(2)
+~TV()
 Effectivement, tenez il est là ! #CHAR:VOUS:Happy
 ~SFXManager(3)
 Merci...#CHAR:EmoBoy:Sad

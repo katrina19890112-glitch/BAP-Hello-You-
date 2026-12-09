@@ -135,6 +135,10 @@ public class InkDialogueManager : MonoBehaviour
     private Vector2 originalAnchoredPos;
     private bool pendingLose = false;
 
+    [Header("TV SHOW !!!")]
+
+    [SerializeField] private GameObject Rideaux;
+
     void Awake()
     {
         savePath = Path.Combine(Application.persistentDataPath, SaveFileName);
@@ -154,6 +158,8 @@ public class InkDialogueManager : MonoBehaviour
         jaugePanel = canvas.Find("Jauge");
         pausePanel = canvas.Find("Pause");
         canContinueIcon = dialogueBox.Find("ContinueIcon");
+
+        Rideaux.SetActive(false);
 
         for (int i = 0; i < characterBox.childCount; i++)
         {
@@ -271,6 +277,7 @@ public class InkDialogueManager : MonoBehaviour
             vitesseRotation = vitesse;
             if (!actif) angleRotation = 0f;
         });
+        story.BindExternalFunction("TV",() => TV());
 
         JaugeManager jaugeManager = FindAnyObjectByType<JaugeManager>();
         JaugeManagerDouble jaugeManager2 = FindAnyObjectByType<JaugeManagerDouble>();
@@ -535,6 +542,10 @@ public class InkDialogueManager : MonoBehaviour
         pendingLose = true;
     }
 
+    public void TV()
+    {
+        Rideaux.SetActive(true);
+    }
     public void ContinueStory()
     {
         if (simonRunning) return;
