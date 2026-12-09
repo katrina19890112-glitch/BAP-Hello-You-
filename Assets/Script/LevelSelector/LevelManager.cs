@@ -145,6 +145,8 @@ public class LevelManager : MonoBehaviour
 
     void OnSceneLoaded(Scene scene, LoadSceneMode mode)
     {
+        CancelInvoke();
+
         DayFinish = false;
         finishLevel = false;
     }

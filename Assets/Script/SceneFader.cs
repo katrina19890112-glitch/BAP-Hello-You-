@@ -7,6 +7,7 @@ using UnityEngine.UI;
 public class SceneFader : MonoBehaviour
 {
     public static SceneFader instance;
+    public static bool IsBusy => instance != null && instance.busy;
     CanvasGroup group;
     bool busy;
 
@@ -24,6 +25,7 @@ public class SceneFader : MonoBehaviour
         var canvas = gameObject.AddComponent<Canvas>();
         canvas.renderMode = RenderMode.ScreenSpaceOverlay;
         canvas.sortingOrder = 999;
+        gameObject.AddComponent<GraphicRaycaster>();
 
         group = gameObject.AddComponent<CanvasGroup>();
         group.alpha = 0;
@@ -41,6 +43,8 @@ public class SceneFader : MonoBehaviour
 
     public static void Load(string sceneName, float fadeOut = 0.2f, float fadeIn = 0.6f)
     {
+        Debug.Log($"[SceneFader] Load \"{sceneName}\" called from:\n{System.Environment.StackTrace}");
+
         if (instance == null || instance.busy) return;
         instance.StartCoroutine(instance.Routine(sceneName, fadeOut, fadeIn));
     }

@@ -57,6 +57,7 @@ public class InkDialogueManager : MonoBehaviour
 
     private ChoiceScatter scatter;
     private bool characterShown = false;
+    bool storyEnded;
 
     [Header("Animations")]
     public Animator animCharacter;
@@ -591,6 +592,8 @@ public class InkDialogueManager : MonoBehaviour
         }
         else
         {
+            if (storyEnded) return;
+            storyEnded = true;
             Debug.Log("story ends");
             if (LevelManager.instance != null)
             {
