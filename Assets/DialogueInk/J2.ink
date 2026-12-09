@@ -239,7 +239,7 @@ Fiouu... Attendez je reprends un peu mon souffle...#CHAR:Souris:Normal
 Tu pourras prévenir le chat que je le cherche ?#CHAR:Souris:Normal
 J'ai du fromage sur le feu, je dois m'absenter !#CHAR:Souris:Happy
 
-    ~ChoiceMotion(0, 0.6, 0.25)
+    ~ChoiceMotion(0, 0, 0.25)
     *[Que si tu m'offres du fromage de qualité !]
     Mouais ça peut se faire, je te ramènerai ça ! À plus !#CHAR:Souris:Sad
     *[Si j'oublie pas, oui.]
@@ -270,6 +270,7 @@ J'ai du fromage sur le feu, je dois m'absenter !#CHAR:Souris:Happy
 
 \*snif\*#CHAR:Krypton:Normal
 
+    ~ChoiceMotion(7, 0, 0)
     *[Vous allez bien ??]
     Nooon.. \*snif\* On fait que se moquer de moi!!#CHAR:Krypton:Normal
     *[Doucement! Prenez un mouchoir !]
@@ -299,7 +300,7 @@ Je sais \*snif\* pas quoi \*snif\* faire...#CHAR:Krypton:Normal
 \(Qu'est qui pourrait lui remonter le moral...?\)#CHAR:VOUS:Happy
 \(Réfléchis réfléchis... ça peut pas être si dur...\)#CHAR:VOUS:Happy
 
-    ~SetChoiceRotation(true, true, 30)
+    ~SetChoiceRotation(true, true, 20)
     *[C'est peut-être pas si grave, je suis sûr que tu peux t'en remettre !]
     ~comfort -= 1
     ~ChangeValue(1)
