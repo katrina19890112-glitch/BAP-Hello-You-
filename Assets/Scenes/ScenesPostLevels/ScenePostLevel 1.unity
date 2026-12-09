@@ -3279,6 +3279,14 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: -6335599939414960979, guid: 71a263d78f17163468c61cac8292a8ae, type: 3}
+    - target: {fileID: 4591958448650765463, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 4591958448650765463, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
+      propertyPath: m_PreserveAspect
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4618507043850075472, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_Colors.m_PressedColor.b
       value: 0.6156863
