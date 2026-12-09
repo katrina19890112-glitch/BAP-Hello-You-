@@ -457,7 +457,7 @@ public class InkDialogueManager : MonoBehaviour
         animCharacter.ResetTrigger("PartLose");
         animCharacter.ResetTrigger("fadeVS");
 
-        animCharacter.Play(characterShown ? "Idle" : "Hidden", 0, 0f);
+        animCharacter.Play(characterShown ? "Idle" : "CharaHidden", 0, 0f);
         animCharacter.Update(0f);
     }
 

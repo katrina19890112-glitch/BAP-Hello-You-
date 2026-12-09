@@ -211,6 +211,7 @@ Merci.#CHAR:EmoBoy:Happy
 }
 
 ~AnimPerso(2)
+#CHAR:EmoBoy:Happy
 ~client_actuel = 2
 -> 2emclient
 
@@ -304,7 +305,7 @@ Bonne journée !! #CHAR:Cadum:Normal
     ~HappyPlus()
 }
 ~AnimPerso(2)
-
+#CHAR:Cadum:Normal
 ~client_actuel = 3
 -> 3emclient
 
