@@ -133,11 +133,20 @@ public class LevelManager : MonoBehaviour
 
         SaveSystem.Save(saveData);
 
-        DayFinish = false;
-        finishLevel = false;
+        //DayFinish = false;
+        //finishLevel = false;
 
         NumberHappy = 0;
         changement();
+    }
+
+    void OnEnable() { SceneManager.sceneLoaded += OnSceneLoaded; }
+    void OnDisable() { SceneManager.sceneLoaded -= OnSceneLoaded; }
+
+    void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        DayFinish = false;
+        finishLevel = false;
     }
 
     private void changement()
