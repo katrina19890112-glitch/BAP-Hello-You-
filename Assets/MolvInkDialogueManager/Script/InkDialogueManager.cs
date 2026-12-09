@@ -333,7 +333,7 @@ public class InkDialogueManager : MonoBehaviour
     }
     public void Consequence()
     {
-        SceneFader.Load("LevelSelector");
+        SceneFader.Load("StartGame");
     }
 
     // Appelée depuis Ink : ~ TimerCV(10)
