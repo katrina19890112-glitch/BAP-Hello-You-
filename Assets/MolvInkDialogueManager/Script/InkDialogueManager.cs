@@ -127,8 +127,8 @@ public class InkDialogueManager : MonoBehaviour
     private bool rotationActive = false;
     private bool RayonPair = false;
     private float vitesseRotation = 45f; // °/s, signe = sens
-    [SerializeField] private float xD = 100;
-    [SerializeField] private float yD = 150;
+    [SerializeField] private float xD = -550;
+    [SerializeField] private float yD = 200;
     
     private Coroutine shakeRoutine;
     private Vector2 originalAnchoredPos;

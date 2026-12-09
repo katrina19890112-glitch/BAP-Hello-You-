@@ -19,6 +19,7 @@ EXTERNAL MergeJauge()
 EXTERNAL ChangeValue2(amount)
 EXTERNAL SetComfortThisPNJ2(amount)
 EXTERNAL ChoiceMotion(style, speed, phase)
+EXTERNAL SetChoiceRotation(actif, Pair, vitesse)
 EXTERNAL ScatterChoices()
 EXTERNAL colorier(Corp, R, G, B)
 EXTERNAL Simon()
@@ -298,7 +299,7 @@ Je sais \*snif\* pas quoi \*snif\* faire...#CHAR:Krypton:Normal
 \(Qu'est qui pourrait lui remonter le moral...?\)#CHAR:VOUS:Happy
 \(Réfléchis réfléchis... ça peut pas être si dur...\)#CHAR:VOUS:Happy
 
-    ~ScatterChoices()
+    ~SetChoiceRotation(true, true, 30)
     *[C'est peut-être pas si grave, je suis sûr que tu peux t'en remettre !]
     ~comfort -= 1
     ~ChangeValue(1)
@@ -316,6 +317,7 @@ Même vous \*snif\*... \*snif\* alors que \*snif\* c'est votre boulot !!#CHAR:Kr
 Vous me soutenez \*snif\* vous ?#CHAR:Krypton:Normal
 Je...#CHAR:VOUS:Happy
 
+    ~SetChoiceRotation(true, false, 30)
     *[Hmm.. Dans un certain sens... oui.]
     C'est vrai? \*snif\* Mer- \*snif\* -ci beaucoup...#CHAR:Krypton:Normal
     *[Je fais de mon mieux...]
