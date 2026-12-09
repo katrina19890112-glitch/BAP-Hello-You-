@@ -236,6 +236,7 @@ public class InkDialogueManager : MonoBehaviour
         story = new Story(inkJSONAsset.text);
 
         // Toujours disponibles
+        story.BindExternalFunction("Consequence",() => Consequence());
         story.BindExternalFunction<int>("CVImage", ChangeImage);
         story.BindExternalFunction("CVImageStop",() => HideAllPictures());
         story.BindExternalFunction<int>("ServiceAnim", AnimService);
@@ -317,6 +318,11 @@ public class InkDialogueManager : MonoBehaviour
         ContinueStory();
     }
 
+    public void DeleteTimerObject()
+    {
+        timerPrefab.SetActive(true);
+    }
+
     public void ShowTimerObject(int time)
     {
         timerPrefab.SetActive(true);
@@ -325,9 +331,9 @@ public class InkDialogueManager : MonoBehaviour
         if (timer != null)
             timer.ActivateTimer(time);
     }
-    public void DeleteTimerObject()
+    public void Consequence()
     {
-        timerPrefab.SetActive(true);
+        SceneFader.Load("LevelSelector");
     }
 
     // Appelée depuis Ink : ~ TimerCV(10)

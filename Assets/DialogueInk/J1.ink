@@ -1,5 +1,6 @@
 VAR comfort = 3
 VAR client_actuel = 1
+EXTERNAL Consequence()
 EXTERNAL CVImage(amount)
 EXTERNAL CVImageStop()
 EXTERNAL ServiceAnim(amount)
@@ -156,25 +157,10 @@ Moi j'ai l'habitude de regarder pleins de vidéos de Notubers, c'est quand même
             ~comfort += 1
             ~ChangeValue(1)
             ->realite
-                    
-                ===q4===
-                *[Continuer]
-                ~comfort -= 1
-                ~ChangeValue(-1)
-                En fait, tu sais j'adore les jeux vidéos. Ça me permet d'ignorer tous mes problèmes et genre c'est comme si je me sentais vivant d'une autre manière.#CHAR:VOUS:Happy
-                Ça déprimait un peu ma maman avant.#CHAR:VOUS:Happy
-                Rien qu'hier j'ai encore acheté trois jeux alors que je sais que j'ai encore des trucs à régler.#CHAR:VOUS:Happy
-                Enfin c'est pas pour rien que je fais ce métier mais en vérité je veux juste... tu sais...#CHAR:VOUS:Happy
-                ->q5
-                
-                *[S'il te plaît arrête ou sinon tu risques de le regretter]
-                ~comfort += 1
-                ~ChangeValue(1)
-                ->realite
-                
-                    ===q5===
+                    ===q4===
                     *[Continuer et subir la conséquence]
-                    ->END
+                    ~Consequence()
+                    ->DONE
                     
                     *[Stopper]
                     ~comfort += 1
