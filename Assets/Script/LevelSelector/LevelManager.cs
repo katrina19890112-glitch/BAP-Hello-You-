@@ -11,6 +11,7 @@ public class LevelManager : MonoBehaviour
     [Header("In Game Variable")]
     public bool DayFinish = false;
     public bool finishLevel = false;
+    public bool PostLevel = false;
     public Level currentLevel;
     public AudioClip winSFX;
     public int NumberHappy = 0;
@@ -81,11 +82,18 @@ public class LevelManager : MonoBehaviour
 
     void Update()
     {
-        if (DayFinish && !finishLevel)
+        if (DayFinish && !finishLevel && !PostLevel)
         {
             SoundFXManager.instance.PlaySoundFx(winSFX, transform, 1f);
             finishLevel = true;
-            Invoke("ActionRetardee", 3f);
+            Invoke("ActionRetardee", 1f);
+        }
+        else if(DayFinish && !finishLevel && PostLevel)
+        {
+            finishLevel = false;
+            DayFinish = false;
+            PostLevel = false;
+            SceneFader.Load("LevelSelector");
         }
     }
 
@@ -127,6 +135,7 @@ public class LevelManager : MonoBehaviour
 
         DayFinish = false;
         finishLevel = false;
+
         NumberHappy = 0;
         changement();
     }
@@ -136,6 +145,7 @@ public class LevelManager : MonoBehaviour
         string sceneName = string.IsNullOrEmpty(currentLevel.postLevelSceneName)
             ? "ScenePostLevel"
             : currentLevel.postLevelSceneName;
+        PostLevel = true;
         SceneFader.Load(sceneName);
     }
 }

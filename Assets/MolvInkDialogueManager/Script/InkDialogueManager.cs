@@ -491,7 +491,7 @@ public class InkDialogueManager : MonoBehaviour
 
     public void PostFinish()
     {
-        SceneFader.Load("LevelSelector");
+        //SceneFader.Load("LevelSelector");
     }
 
     public void SFXManager(int numberSFX)
