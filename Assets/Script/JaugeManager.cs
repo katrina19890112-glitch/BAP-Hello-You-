@@ -243,23 +243,23 @@ public class JaugeManager : MonoBehaviour
         switch (jauge.State)
         {
             case States.Happy:
-                uiImage.color = new Color(1f, 0f, 0f, 1f);
+                uiImage.color = Color.green;
                 SetFace(Happy);
                 break;
             case States.Simp:
-                uiImage.color = new Color(1f, 0.5f, 0f, 1f);
+                uiImage.color = Color.yellow;
                 SetFace(Simp);
                 break;
             case States.Sad:
-                uiImage.color = new Color(1f, 1f, 0f, 1f);
+                uiImage.color = Color.orange;
                 SetFace(Sad);
                 break;
             case States.Sadness:
-                uiImage.color = new Color(0f, 1f, 0f, 1f);
+                uiImage.color = Color.red;
                 SetFace(Sadness);
                 break;
             case States.Angry:
-                uiImage.color = new Color(0f, 0f, 0f, 1f);
+                uiImage.color = Color.black;
                 SetFace(Angry);
                 break;
         }
