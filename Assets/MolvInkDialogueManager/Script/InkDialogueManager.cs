@@ -56,6 +56,7 @@ public class InkDialogueManager : MonoBehaviour
     private bool hideJauge = false;
 
     private ChoiceScatter scatter;
+    private bool characterShown = false;
 
     [Header("Animations")]
     public Animator animCharacter;
@@ -430,6 +431,8 @@ public class InkDialogueManager : MonoBehaviour
 
     public void AnimPerso(int number)
     {
+        if (number == 1) characterShown = true;
+        else if (number == 2 || number == 3) characterShown = false;
         StartCoroutine(AnimPersoDelayed(number));
     }
 
@@ -443,6 +446,19 @@ public class InkDialogueManager : MonoBehaviour
         else if (number == 2) animCharacter.SetTrigger("Part");
         else if (number == 3) animCharacter.SetTrigger("PartLose");
         else if (number == 4) animCharacter.SetTrigger("fadeVS");
+    }
+
+    private void ResetCharacterAnim()
+    {
+        if (animCharacter == null || !animCharacter.gameObject.activeInHierarchy) return;
+
+        animCharacter.ResetTrigger("Arrive");
+        animCharacter.ResetTrigger("Part");
+        animCharacter.ResetTrigger("PartLose");
+        animCharacter.ResetTrigger("fadeVS");
+
+        animCharacter.Play(characterShown ? "Idle" : "Hidden", 0, 0f);
+        animCharacter.Update(0f);
     }
 
     public void Timide(int number)
@@ -512,6 +528,8 @@ public class InkDialogueManager : MonoBehaviour
     public void ContinueStory()
     {
         if (simonRunning) return;
+
+        ResetCharacterAnim();
 
         // Le saut se fait ici, quand Ink n'exécute plus rien
         if (pendingLose)

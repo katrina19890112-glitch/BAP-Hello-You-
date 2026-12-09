@@ -41,7 +41,8 @@ EXTERNAL TimerCV(amount)
         ~client_actuel = 3
         -> 3emclient
     - 3:
-        Je préfère aller voir ailleurs. #CHAR:EmoBoy:Sad #FX:Explosion
+        ~AnimPerso(2)
+        Je préfère aller voir ailleurs. #CHAR:Robinet:Sad #FX:Explosion
         -> END
 }
 
@@ -50,7 +51,7 @@ EXTERNAL TimerCV(amount)
 ~TimerCV(30)
 
 ~CVImage(1)
-#CV: 
+#CV:
 
 ~SetComfortThisPNJ(comfort)
 ~CVImageStop()
@@ -219,7 +220,7 @@ Merci.#CHAR:EmoBoy:Happy
 ~SetJaugeMode(0)
 
 ~CVImage(2)
-#CV: 
+#CV:
 
 ~SetComfortThisPNJ(comfort)
 ~CVImageStop()
@@ -312,14 +313,13 @@ Bonne journée !! #CHAR:Cadum:Normal
 ~SetJaugeMode(0)
 
 ~CVImage(3)
-#CV: 
+#CV:
 
 ~SetComfortThisPNJ(comfort)
 ~CVImageStop()
 ~AnimPerso(1)
+#CHAR:Robinet:Sad
 Bonjour cher-#CHAR:VOUS:Happy
-
-
 Bonjour... #CHAR:Robinet:Sad
 Bien le bonjour et bienvenu ! #CHAR:VOUS:Sad
 (JE RÊVE OÙ SON CONFORT EST AU PLUS BAS LÀ ?) #CHAR:VOUS:Sad
