@@ -150,7 +150,7 @@ public class LevelManager : MonoBehaviour
             : currentLevel.postLevelSceneName;
         PostLevel = true;
         }
-        else
+        else if(PostLevel)
         {
             sceneName = "LevelSelector";
             DayFinish = false;
