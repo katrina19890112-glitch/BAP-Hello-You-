@@ -446,7 +446,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 1024, y: 1024}
+  m_SizeDelta: {x: 800, y: 800}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7074444367613241047
 CanvasRenderer:
@@ -3247,16 +3247,24 @@ MonoBehaviour:
   typingSpeed: 0.04
   animCharacter: {fileID: 0}
   timerPrefab: {fileID: 0}
-  pictureDisplay: {fileID: 0}
+  Verre: {fileID: 0}
   pictures: []
   sfxSource: {fileID: 0}
   explosionClip: {fileID: 8300000, guid: ddfc1ffd257e82f49ab034987a6f0f93, type: 3}
+  sfxClips: []
   explosionVideo: {fileID: 880107719820700733}
   explosionRawImage: {fileID: 8653512102495535497}
   explosionDelay: 0.1
+  explosionFileName: explosion.mp4
+  Tap: {fileID: 0}
   Timer: {fileID: 0}
   Bar: {fileID: 0}
   JaugeUI: {fileID: 0}
+  CharacterRect: {fileID: 0}
+  shakeMagnitude: 15
+  rayonRotation: 250
+  xD: -550
+  yD: 200
 --- !u!1 &7130082661146332593
 GameObject:
   m_ObjectHideFlags: 0
@@ -4635,7 +4643,7 @@ VideoPlayer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8756793610714628773}
   m_Enabled: 1
-  m_VideoClip: {fileID: 32900000, guid: 2a182a875d674234682cf9b14c5329c6, type: 3}
+  m_VideoClip: {fileID: 32900000, guid: 04f4fd8be04bad649bd2646e7c37a8c2, type: 3}
   m_TargetCameraAlpha: 1
   m_TargetCamera3DLayout: 0
   m_TargetCamera: {fileID: 0}
