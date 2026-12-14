@@ -154,12 +154,14 @@ public class LevelManager : MonoBehaviour
     private void changement()
     {
         string sceneName = "LevelSelector";
+        string TextAffichage = "Quelques heures plus tard !";
         if(!PostLevel)
         {
         sceneName = string.IsNullOrEmpty(currentLevel.postLevelSceneName)
             ? "ScenePostLevel"
             : currentLevel.postLevelSceneName;
         PostLevel = true;
+        TextAffichage = "Quelques heures plus tard !";
         }
         else if(PostLevel)
         {
@@ -167,7 +169,8 @@ public class LevelManager : MonoBehaviour
             DayFinish = false;
             finishLevel = false;
             PostLevel = false;
+            TextAffichage = "La nuit passe !";
         }
-        SceneFader.Load(sceneName);
+        SceneFader.Load(sceneName, TextAffichage, 1 , 2);
     }
 }
