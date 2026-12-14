@@ -747,27 +747,15 @@ public class InkDialogueManager : MonoBehaviour
                     characterNameBox.gameObject.SetActive(true);
                     characterNameText.GetComponent<TMP_Text>().text = characterName;
                     RectTransform Rect = characterNameBox.gameObject.GetComponent<RectTransform>();
-                    Rect.anchoredPosition = new Vector2(-665f, 100f);
+                    Rect.anchoredPosition = new Vector2(265f, 100f);
                 }
                 else if(characterName == PlayerName)
                 {
                     characterNameBox.gameObject.SetActive(true);
                     characterNameText.GetComponent<TMP_Text>().text = characterName;
                     RectTransform Rect = characterNameBox.gameObject.GetComponent<RectTransform>();
-                    Rect.anchoredPosition = new Vector2(265f, 100f);
+                    Rect.anchoredPosition = new Vector2(-665f, 100f);
                 }
-
-
-
-
-
-
-
-
-
-
-
-
                 else
                 {
                     characterNameBox.gameObject.SetActive(false);
