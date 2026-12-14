@@ -17,7 +17,7 @@ public class InkDialogueManager : MonoBehaviour
 {
     public static event Action<Story> OnCreateStory;
 
-    private const string PlayerName = "VOUS:";
+    private const string PlayerName = "VOUS";
 
     //Ink file assest
     [SerializeField]
@@ -127,7 +127,7 @@ public class InkDialogueManager : MonoBehaviour
     private float angleRotation = 0f;
     private bool rotationActive = false;
     private bool RayonPair = false;
-    private float vitesseRotation = 45f; // °/s, signe = sens
+    private float vitesseRotation = 45f; 
     [SerializeField] private float xD = -550;
     [SerializeField] private float yD = 200;
     
@@ -746,7 +746,28 @@ public class InkDialogueManager : MonoBehaviour
                 {
                     characterNameBox.gameObject.SetActive(true);
                     characterNameText.GetComponent<TMP_Text>().text = characterName;
+                    RectTransform Rect = characterNameBox.gameObject.GetComponent<RectTransform>();
+                    Rect.anchoredPosition = new Vector2(-665f, 100f);
                 }
+                else if(characterName == PlayerName)
+                {
+                    characterNameBox.gameObject.SetActive(true);
+                    characterNameText.GetComponent<TMP_Text>().text = characterName;
+                    RectTransform Rect = characterNameBox.gameObject.GetComponent<RectTransform>();
+                    Rect.anchoredPosition = new Vector2(265f, 100f);
+                }
+
+
+
+
+
+
+
+
+
+
+
+
                 else
                 {
                     characterNameBox.gameObject.SetActive(false);
