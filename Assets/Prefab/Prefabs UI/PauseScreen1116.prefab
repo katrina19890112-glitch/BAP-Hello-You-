@@ -1748,6 +1748,18 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 980821487011693626, guid: 08142e64e213bcb48801a356aea95e67, type: 3}
+      propertyPath: m_Value
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 980821487011693626, guid: 08142e64e213bcb48801a356aea95e67, type: 3}
+      propertyPath: m_MaxValue
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 980821487011693626, guid: 08142e64e213bcb48801a356aea95e67, type: 3}
+      propertyPath: m_MinValue
+      value: 0.0001
+      objectReference: {fileID: 0}
+    - target: {fileID: 980821487011693626, guid: 08142e64e213bcb48801a356aea95e67, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 2638054587700353146}
@@ -2261,6 +2273,18 @@ PrefabInstance:
       value: 
       objectReference: {fileID: -491516058564724653, guid: 04449877bdd7c40409cccde844cbdc94, type: 3}
     - target: {fileID: 6935126827942312900, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
+      propertyPath: m_Value
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 6935126827942312900, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
+      propertyPath: m_MaxValue
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6935126827942312900, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
+      propertyPath: m_MinValue
+      value: 0.0001
+      objectReference: {fileID: 0}
+    - target: {fileID: 6935126827942312900, guid: dcbd2cb66f817f44d95a12049465eaac, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 2638054587700353146}
@@ -2530,6 +2554,18 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 5734454132955446941, guid: 684afb612c204fc498314ff4d36a7195, type: 3}
+    - target: {fileID: 5900605663032727985, guid: bf394749941a8ce4f8910879edc1c44e, type: 3}
+      propertyPath: m_Value
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5900605663032727985, guid: bf394749941a8ce4f8910879edc1c44e, type: 3}
+      propertyPath: m_MaxValue
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5900605663032727985, guid: bf394749941a8ce4f8910879edc1c44e, type: 3}
+      propertyPath: m_MinValue
+      value: 0.0001
+      objectReference: {fileID: 0}
     - target: {fileID: 5900605663032727985, guid: bf394749941a8ce4f8910879edc1c44e, type: 3}
       propertyPath: m_OnValueChanged.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 

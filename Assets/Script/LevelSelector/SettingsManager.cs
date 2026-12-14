@@ -10,21 +10,44 @@ public class SettingsManager : MonoBehaviour
     public AudioMixer audioMixer;
     public Slider masterVol, sfxVol, musicVol;
 
+    const float MinLinear = 0.0001f;
+    const string KeyMaster = "MasterVol01";
+    const string KeySFX = "SFXVol01";
+    const string KeyMusic = "MusicVol01";
+
+    bool loading;
+
     void Start()
     {
-        // Sécurise la limite maximale du Slider dans l'interface
-        masterVol.maxValue = -20f;
+        loading = true;
+
+        foreach (var s in new[] { masterVol, sfxVol, musicVol })
+        {
+            s.minValue = MinLinear;
+            s.maxValue = 1f;
+            s.wholeNumbers = false;
+        }
         LoadSetting();
+        loading = false;
+    }
+    static float ToDecibel(float linear)
+    {
+        return Mathf.Log10(Mathf.Clamp(linear, MinLinear, 1f)) * 20f;
+    }
+
+    void ApplyVolume(string param, float linear)
+    {
+        audioMixer.SetFloat(param, ToDecibel(linear));
     }
 
     void LoadSetting()
     {
         int quality = PlayerPrefs.GetInt("Quality", QualitySettings.GetQualityLevel());
-        
+
         // Limite la valeur chargée du Master à 0 dB maximum
-        float master = Mathf.Min(PlayerPrefs.GetFloat("MasterVol", 0f), -20f);
-        float sfx = PlayerPrefs.GetFloat("SFXVol", 0f);
-        float music = PlayerPrefs.GetFloat("MusicVol", 0f);
+        float master = PlayerPrefs.GetFloat(KeyMaster, 0.5f);
+        float sfx = PlayerPrefs.GetFloat(KeySFX, 0.8f);
+        float music = PlayerPrefs.GetFloat(KeyMusic, 0.8f);
 
         Dropdown.SetValueWithoutNotify(quality);
         masterVol.SetValueWithoutNotify(master);
@@ -46,25 +69,26 @@ public class SettingsManager : MonoBehaviour
 
     public void ChangeMasterVol()
     {
-        float clampedMaster = Mathf.Min(masterVol.value, -20f);
-        masterVol.SetValueWithoutNotify(clampedMaster);
-
-        audioMixer.SetFloat("Master", clampedMaster);
-        PlayerPrefs.SetFloat("MasterVol", clampedMaster);
+        if (loading) return;
+        ApplyVolume("Master", masterVol.value);
+        PlayerPrefs.SetFloat(KeyMaster, masterVol.value);
         PlayerPrefs.Save();
     }
 
     public void ChangeSFXVol()
     {
-        audioMixer.SetFloat("SFX", sfxVol.value);
-        PlayerPrefs.SetFloat("SFXVol", sfxVol.value);
+        if (loading) return;
+        ApplyVolume("SFX", sfxVol.value);
+        PlayerPrefs.SetFloat(KeySFX, sfxVol.value);
         PlayerPrefs.Save();
     }
 
     public void ChangeMusicVol()
     {
-        audioMixer.SetFloat("Music", musicVol.value);
-        PlayerPrefs.SetFloat("MusicVol", musicVol.value);
+        if (loading) return;
+        ApplyVolume("Music", musicVol.value);
+        PlayerPrefs.SetFloat(KeyMusic, musicVol.value);
         PlayerPrefs.Save();
     }
+
 }
