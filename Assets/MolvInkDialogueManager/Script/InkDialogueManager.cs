@@ -581,11 +581,14 @@ public class InkDialogueManager : MonoBehaviour
             {
                 Transform newButton = Instantiate(choiceButton, choiceBox);
             }
+
+            int[] order = ShuffledOrder(story.currentChoices.Count);
+
             for (int i = 0; i < choiceBox.childCount; i++)
             {
                 if (i < story.currentChoices.Count)
                 {
-                    Choice choice = story.currentChoices[i];
+                    Choice choice = story.currentChoices[order[i]];
                     Transform slot = choiceBox.GetChild(i);
                     slot.gameObject.SetActive(true);
                     Button btn = slot.GetComponentInChildren<Button>(true);
@@ -615,6 +618,20 @@ public class InkDialogueManager : MonoBehaviour
                 Debug.LogError("LevelManager permanent introuvable dans la scène !");
             }
         }
+    }
+
+    //calcule and return an order for the choices
+    private int[] ShuffledOrder(int count)
+    {
+        int[] order = new int[count];
+        for (int i = 0; i < count; i++) order[i] = i;
+
+        for (int i = count - 1; i > 0; i--)
+        {
+            int j = UnityEngine.Random.Range(0, i + 1);
+            (order[i], order[j]) = (order[j], order[i]);
+        }
+        return order;
     }
 
     public void PrintContent(string content, List<string> tags)
