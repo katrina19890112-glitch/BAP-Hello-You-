@@ -214,7 +214,7 @@ Merci.#CHAR:EmoBoy:Happy
 ~AnimPerso(1)
 Salut monsieur de l'accueil ! Tu m'aides à réviser ? #CHAR:Cadum:Normal #ENDOVERTALK:
 J'ai pas beaucoup de temps par contre... Je dois me dépêcher sinon je serais en retard ! #CHAR:Cadum:Normal
-Salut ! #CHAR:Vous:Normal
+Salut ! #CHAR:VOUS:Normal
 
     *[Ok ! mais je suis pas sûr de connaître les questions.]
     ~comfort -= 1
@@ -255,7 +255,7 @@ Je serai y répondre ! Normalement... #CHAR:Cadum:Normal
 C'est fascinant moi je trouve, vous trouvez pas monsieur de l'accueil ? #CHAR:Cadum:Happy
 C'est.... très spécial ! On va dire ça comme ça. #CHAR:Vous:Normal
 Allez encore une autre s'il vous plaît ! #CHAR:Cadum:Normal
-(Quelque chose de dur... comme ça il me laissera tranquille...) #CHAR:Vous:Normal
+(Quelque chose de dur... comme ça il me laissera tranquille...) #CHAR:VOUS:Normal
 
     *[Est-ce que la langue est utile en biométrie ?]
     ~comfort += 1
@@ -269,7 +269,7 @@ Allez encore une autre s'il vous plaît ! #CHAR:Cadum:Normal
     Je sais pas et je m'en fiche ! Moi je veux juste réussir mon éval... #CHAR:Cadum:Annoyed
     
 - Encore encore !! #CHAR:Cadum:Happy
-Combien encore ? #CHAR:Vous:Normal
+Combien encore ? #CHAR:VOUS:Normal
 Au moins une dernière monsieur de l'accueil ! #CHAR:Cadum:Normal
 
     *[Donne-moi la superficie de l'aéroport au centimètre près.]
@@ -285,7 +285,7 @@ Au moins une dernière monsieur de l'accueil ! #CHAR:Cadum:Normal
 
 - Je crois que je suis prêt pour l'éval !! #CHAR:Cadum:Normal
 Merci beaucoup monsieur de l'accueil ! #CHAR:Cadum:Normal
-Pas de problème, bonne chance pour ton contrôle. #CHAR:Vous:Normal
+Pas de problème, bonne chance pour ton contrôle. #CHAR:VOUS:Normal
 Bonne journée !! #CHAR:Cadum:Normal
 { comfort > 0:
     ~HappyPlus()
@@ -325,7 +325,7 @@ Je cherche... mon propriétaire... l'avez-vous.... vu ? #CHAR:Robinet:Sad
 Monsieur ?... #CHAR:Robinet:Sad
 Oups ! Désolé ! #CHAR:VOUS:Sad
 Dites, vous pouvez... au moins me... tenir compagnie ?  #CHAR:Robinet:Sad
-(Pourquoi il parle si lentement...) #CHAR:Vous:Sad
+(Pourquoi il parle si lentement...) #CHAR:VOUS:Sad
 Client – Juste.... un peu.... #CHAR:Robinet:Sad
 
     *[Oui, mais pas longtemps ! Il y a d'autres clients.]
@@ -338,11 +338,11 @@ Client – Juste.... un peu.... #CHAR:Robinet:Sad
     C'est vrai ? Merci...#CHAR:Robinet:Sad
 
 - Il y a.... pas longtemps.... je servais encore... de l'eau... #CHAR:Robinet:Sad
-(Avec un débit d'un verre à la minute ?) #CHAR:Vous:Sad
+(Avec un débit d'un verre à la minute ?) #CHAR:VOUS:Sad
 Mais..... il m'a remplacé..... je crois... #CHAR:Robinet:Sad
 Je suis.... tellement triste...... #CHAR:Robinet:Sad
 Il m'avait... promis.... de très... grandes.... choses... #CHAR:Robinet:Sad
-(Il n'a pas de larmes, il fait semblant non ?) #CHAR:Vous:Sad
+(Il n'a pas de larmes, il fait semblant non ?) #CHAR:VOUS:Sad
 
     *[Ça finira par passer.]
     T'es... sûr ...?#CHAR:Robinet:Sad
@@ -353,7 +353,7 @@ Il m'avait... promis.... de très... grandes.... choses... #CHAR:Robinet:Sad
 
 -  Je... devrais peut-être.... me ressaisir... #CHAR:Robinet:Sad
 Vous.... pensez...? #CHAR:Robinet:Sad
-Euh... #CHAR:Vous:Sad
+Euh... #CHAR:VOUS:Sad
 
     *[Peut-être ?]
     Oui. Je pense ? Enfin... je suis pas psy. #CHAR:VOUS:Sad
