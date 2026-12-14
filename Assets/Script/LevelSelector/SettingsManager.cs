@@ -8,10 +8,9 @@ public class SettingsManager : MonoBehaviour
 {
     public TMP_Dropdown Dropdown;
     public AudioMixer audioMixer;
-    public Slider masterVol, sfxVol, musicVol;
+    public Slider sfxVol, musicVol;
 
     const float MinLinear = 0.0001f;
-    const string KeyMaster = "MasterVol01";
     const string KeySFX = "SFXVol01";
     const string KeyMusic = "MusicVol01";
 
@@ -21,7 +20,7 @@ public class SettingsManager : MonoBehaviour
     {
         loading = true;
 
-        foreach (var s in new[] { masterVol, sfxVol, musicVol })
+        foreach (var s in new[] { sfxVol, musicVol })
         {
             s.minValue = MinLinear;
             s.maxValue = 1f;
@@ -45,17 +44,14 @@ public class SettingsManager : MonoBehaviour
         int quality = PlayerPrefs.GetInt("Quality", QualitySettings.GetQualityLevel());
 
         // Limite la valeur chargée du Master à 0 dB maximum
-        float master = PlayerPrefs.GetFloat(KeyMaster, 0.5f);
         float sfx = PlayerPrefs.GetFloat(KeySFX, 0.8f);
         float music = PlayerPrefs.GetFloat(KeyMusic, 0.8f);
 
         Dropdown.SetValueWithoutNotify(quality);
-        masterVol.SetValueWithoutNotify(master);
         sfxVol.SetValueWithoutNotify(sfx);
         musicVol.SetValueWithoutNotify(music);
 
         QualitySettings.SetQualityLevel(quality);
-        audioMixer.SetFloat("Master", master);
         audioMixer.SetFloat("SFX", sfx);
         audioMixer.SetFloat("Music", music);
     }
@@ -64,14 +60,6 @@ public class SettingsManager : MonoBehaviour
     {
         QualitySettings.SetQualityLevel(Dropdown.value);
         PlayerPrefs.SetInt("Quality", Dropdown.value);
-        PlayerPrefs.Save();
-    }
-
-    public void ChangeMasterVol()
-    {
-        if (loading) return;
-        ApplyVolume("Master", masterVol.value);
-        PlayerPrefs.SetFloat(KeyMaster, masterVol.value);
         PlayerPrefs.Save();
     }
 
