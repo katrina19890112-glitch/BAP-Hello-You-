@@ -2709,9 +2709,9 @@ MonoBehaviour:
   Valid: {fileID: 8300000, guid: f742a67e9f301af4c83ad19f74ed016c, type: 3}
   uiImage: {fileID: 873112354}
   Angry: {fileID: 2005519953}
-  Sadness: {fileID: 1002252399}
+  Sadness: {fileID: 2005519953}
   Sad: {fileID: 1002252399}
-  Simp: {fileID: 1600610154}
+  Simp: {fileID: 1002252399}
   Happy: {fileID: 1600610154}
   Anim: {fileID: 873112357}
   jaugeRect: {fileID: 873112356}
