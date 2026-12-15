@@ -8,12 +8,14 @@ public class PauseManager : MonoBehaviour
     public GameObject menuPause;
     public GameObject menuSettings;
     public GameObject creditScene;
+    public GameObject confirmQuitPanel;
 
     [Header("Animations")]
     public Animator[] animators; 
 
     private void Start()
     {
+        if (confirmQuitPanel != null) confirmQuitPanel.SetActive(false);
         foreach (Animator anim in animators)
         {
             if (anim != null)
@@ -89,6 +91,22 @@ public class PauseManager : MonoBehaviour
                 anim.SetTrigger("PausCond");
             }
         }
+    }
+
+    public void OpenConfirmQuit()
+    {
+        confirmQuitPanel.SetActive(true);
+    }
+
+    public void CancelConfirmQuit()
+    {
+        confirmQuitPanel.SetActive(false);
+    }
+
+    public void ConfirmQuit()
+    {
+        confirmQuitPanel.SetActive(false);
+        LevelSelector();
     }
 
     public void QuitGame()   
