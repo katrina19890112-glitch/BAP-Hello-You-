@@ -32,7 +32,7 @@ EXTERNAL TimerCV(amount)
 { client_actuel:
     - 1:
         ~AnimPerso(2)
-        Euh... en fait je crois que je vais y aller. CHAR:Nonimitation:Sad #FX:Explosion
+        Euh... en fait je crois que je vais y aller. #CHAR:Nonimitation:Sad #FX:Explosion
         (Mince, j'ai fait fuir la NOMINATION...) #CHAR:VOUS:Sad
         ~client_actuel = 2
         -> 2emclient
