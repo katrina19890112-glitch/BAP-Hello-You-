@@ -48,15 +48,31 @@ EXTERNAL TimerCV(amount)
 }
 
 ===1emclient===
+Bon j'imagine que c'est ici, euuuuuh...#CHAR:VOUS
+Bon voyons ce que dit le papier d'instructions.#CHAR:VOUS
+
+~TimerCV(3)
+
+~CVImage(4)
+#CV:
+~CVImageStop()
+
+Ouais bon j'ai la flemme de lire allez c'est quoi genre...#CHAR:VOUS
+Il y a une fiche d'informations avant chaque dévut de conversation avec un touriste...#CHAR:VOUS
+Accueillir les touristes en répondant dans leur sens pour qu'ils passent un bon moment...#CHAR:VOUS
+Et ne pas les faire fuir quoi.#CHAR:VOUS
+Ça me rappelle les jeux de dialogues de type visual novel sur la littérat- #CHAR:VOUS
 ~SetJaugeMode(0)
+~SetComfortThisPNJ(comfort)
+~AnimPerso(1)
+AH, euhhhh...#CHAR:EmoBoy:Sad
+Bonjour, vous !#CHAR:EmoBoy:Sad
+Vous êtes...#CHAR:EmoBoy:Sad
 ~TimerCV(30)
 
 ~CVImage(1)
 #CV:
-
-~SetComfortThisPNJ(comfort)
 ~CVImageStop()
-~AnimPerso(1)
 Excusez moi, j'ai perdu mon journal, est-ce que vous l'auriez vu ? #CHAR:EmoBoy:Sad
 Effectivement, tenez il est là ! #CHAR:VOUS:Happy
 Merci...#CHAR:EmoBoy:Sad
