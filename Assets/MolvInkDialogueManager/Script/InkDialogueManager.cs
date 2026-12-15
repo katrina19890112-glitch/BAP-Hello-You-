@@ -132,6 +132,8 @@ public class InkDialogueManager : MonoBehaviour
     [SerializeField] private float yD = 200;
     
     private Coroutine shakeRoutine;
+    // Timer invisible du tuto (voir launchTuto)
+    private Coroutine tutoRoutine;
     private Vector2 originalAnchoredPos;
     private bool pendingLose = false;
 
@@ -248,6 +250,7 @@ public class InkDialogueManager : MonoBehaviour
         // Toujours disponibles
         story.BindExternalFunction("Consequence",() => Consequence());
         story.BindExternalFunction<int>("CVImage", ChangeImage);
+        story.BindExternalFunction<int>("Tuto", Tuto);
         story.BindExternalFunction("CVImageStop",() => HideAllPictures());
         story.BindExternalFunction<int>("ServiceAnim", AnimService);
         story.BindExternalFunction<int>("AnimPerso", AnimPerso);
@@ -258,6 +261,7 @@ public class InkDialogueManager : MonoBehaviour
         story.BindExternalFunction("Post", () => PostLevelTime());
         story.BindExternalFunction("PostFinish", () => PostFinish());
         story.BindExternalFunction<int>("TimerCV", launch);
+        story.BindExternalFunction<int>("TimerTuto", launchTuto);
         story.BindExternalFunction<int, Choice>("TimerQuestion", launchQuestion);
         story.BindExternalFunction<int>("SFXManager", SFXManager);
         story.BindExternalFunction<string, float, float>("ChoiceMotion", (styles, speed, phase) =>
@@ -356,9 +360,37 @@ public class InkDialogueManager : MonoBehaviour
             Bar.SetActive(false);
             return;
         }
-
+        
         Bar.SetActive(true);
         Timer.StartTimer(time, true);
+    }
+
+    // Appelée depuis Ink : ~ TimerTuto(5)
+    // Timer invisible : pas de barre, pas de perte de jauge,
+    // il fait juste continuer l'histoire à la fin du délai.
+    public void launchTuto(int time)
+    {
+        CancelTutoTimer();
+
+        if (time <= 0) return;
+
+        tutoRoutine = StartCoroutine(TutoTimerCoroutine(time));
+    }
+
+    private IEnumerator TutoTimerCoroutine(float time)
+    {
+        yield return new WaitForSeconds(time);
+        tutoRoutine = null;
+        ContinueStory();
+    }
+
+    private void CancelTutoTimer()
+    {
+        if (tutoRoutine != null)
+        {
+            StopCoroutine(tutoRoutine);
+            tutoRoutine = null;
+        }
     }
 
     public void launchQuestion(int time, Choice choice)
@@ -451,6 +483,22 @@ public class InkDialogueManager : MonoBehaviour
         if (number == 1) characterShown = true;
         else if (number == 2 || number == 3) characterShown = false;
         StartCoroutine(AnimPersoDelayed(number));
+    }
+
+    public void Tuto(int number)
+    {
+        if(number == 1) 
+        {
+            jaugePanel.gameObject.SetActive(false);
+            hideJauge = true;
+            JaugeUI.SetActive(false);
+        }
+        else if(number == 0) 
+        {
+            jaugePanel.gameObject.SetActive(true);
+            hideJauge = false;
+            JaugeUI.SetActive(true);
+        }
     }
 
     private IEnumerator AnimPersoDelayed(int number)
@@ -642,22 +690,56 @@ public class InkDialogueManager : MonoBehaviour
         * Show Character A happy image
         * 2. #POS:0
         * 0-left,1-centre,2-right
+        * 3. #CV:
+        * affiche le panneau CV (la ligne ne doit PAS avoir de tag CHAR)
         */
+
+        currentLineText = content;
+
+        // 1) Ligne CV ? -> on affiche le panneau CV et on s'arrête là
+        bool isCV = false;
+        foreach (string t in tags)
+        {
+            if (t.Trim().StartsWith("CV")) { isCV = true; break; }
+        }
+
+        if (isCV)
+        {
+            hideJauge = false;
+            JaugeUI.SetActive(false);
+            cvPanel.gameObject.SetActive(true);
+            dialogueBox.gameObject.SetActive(false);
+            jaugePanel.gameObject.SetActive(false);
+            pausePanel.gameObject.SetActive(true);
+            characterBox.gameObject.SetActive(false);
+
+            cvPanel.Find("Text").GetComponent<TMP_Text>().text = content;
+            return;
+        }
+
+        // 2) Sortie du mode CV (une seule fois par ligne)
+        CancelTutoTimer();
+        if (Timer != null) Timer.Stop();
+        if (Bar != null) Bar.SetActive(false);
+        HideAllPictures(); // remplace ~CVImageStop() côté Ink
+
+        JaugeUI.SetActive(true);
+        cvPanel.gameObject.SetActive(false);
+        dialogueBox.gameObject.SetActive(true);
+        jaugePanel.gameObject.SetActive(!hideJauge);
+        pausePanel.gameObject.SetActive(true);
+        characterBox.gameObject.SetActive(true);
 
         string[] tagSplit;
         Sprite characterImage = null;
         string characterName = "";
         int characterPos = 1;
-        currentLineText = content;
         bool explode = false;
 
-        //separate the tags and get the character name and expression
+        // 3) Lecture des tags
         for (int i = 0; i < tags.Count; i++)
         {
-            if (!tags[i].Contains(":"))
-            {
-                continue;
-            }
+            if (!tags[i].Contains(":")) continue;
 
             tagSplit = tags[i].Trim().Split(":");
 
@@ -665,108 +747,66 @@ public class InkDialogueManager : MonoBehaviour
             {
                 if (tagSplit[1] == "Explosion") explode = true;
                 else if (tagSplit[1] == "ShowJauge") hideJauge = false;
-                continue;
             }
-
-            //if the tag is named CV, then display the CV panel and inactive dialogue box and jauge panel
-            if (tagSplit[0] == "CV")
+            else if (tagSplit[0] == "CHAR")
             {
-                hideJauge = false;
-                JaugeUI.SetActive(false);
-                cvPanel.gameObject.SetActive(true);
-                dialogueBox.gameObject.SetActive(false);
-                jaugePanel.gameObject.SetActive(false);
-                pausePanel.gameObject.SetActive(true);
-                characterBox.gameObject.SetActive(false);
-
-                //display the cv text of this line in the cv panel
-                cvPanel.Find("Text").GetComponent<TMP_Text>().text = content;
-                continue;
-            }
-
-            else
-            {
-                // On quitte le mode CV : on annule le timer (sans déclencher OnTimerEnd)
-                if (Timer != null) Timer.Stop();
-                if (Bar != null) Bar.SetActive(false);
-
-                JaugeUI.SetActive(true);
-                cvPanel.gameObject.SetActive(false);
-                dialogueBox.gameObject.SetActive(true);
-                jaugePanel.gameObject.SetActive(!hideJauge);
-                pausePanel.gameObject.SetActive(true);
-                characterBox.gameObject.SetActive(true);
-                //if it is Character tag
-                if (tagSplit[0] == "CHAR")
+                characterName = tagSplit[1];
+                for (int j = 0; j < allExpressions.Count; j++)
                 {
-                    characterName = tagSplit[1];
-                    Debug.Log(tagSplit[2]);
-                    for (int j = 0; j < allExpressions.Count; j++)
+                    if (allExpressions[j].characterName != characterName) continue;
+
+                    for (int k = 0; k < allExpressions[j].expressions.Length; k++)
                     {
-                        if (allExpressions[j].characterName == characterName)
+                        if (allExpressions[j].expressions[k].expression == tagSplit[2])
                         {
-                            for (int k = 0; k < allExpressions[j].expressions.Length; k++)
-                            {
-                                if (allExpressions[j].expressions[k].expression == tagSplit[2])
-                                {
-                                    characterImage = allExpressions[j].expressions[k].img;
-                                }
-                            }
+                            characterImage = allExpressions[j].expressions[k].img;
                         }
                     }
                 }
-                //if it is Position tag
-                else if (tagSplit[0] == "POS")
-                {
-                    characterPos = Int32.Parse(tagSplit[1]);
-                }
-
-                //if it is overtalk tag
-                else if (tagSplit[0] == "OVERTALK")
-                { EnterOvertTalk(); }
-
-                else if (tagSplit[0] == "ENDOVERTALK")
-                { ExitOverTalk(); }
-
-                //display character image in the character box
-                if (characterImage != null)
-                {
-                    if (charactersPos.Contains(characterName))
-                    {
-                        characterImages[charactersPos.IndexOf(characterName)].gameObject.SetActive(false);
-                        charactersPos[charactersPos.IndexOf(characterName)] = "";
-                    }
-                    characterImages[characterPos].gameObject.SetActive(true);
-                    characterImages[characterPos].GetComponent<Image>().sprite = characterImage;
-                    charactersPos[characterPos] = characterName;
-                }
-
-                //display character name in the character name box, if the character name is empty, then hide the character name box
-                if (characterName != "" && characterName != PlayerName)
-                {
-                    characterNameBox.gameObject.SetActive(true);
-                    characterNameText.GetComponent<TMP_Text>().text = characterName;
-                    RectTransform Rect = characterNameBox.gameObject.GetComponent<RectTransform>();
-                    Rect.anchoredPosition = new Vector2(-665f, 100f);
-                }
-                else if(characterName == PlayerName)
-                {
-                    characterNameBox.gameObject.SetActive(true);
-                    characterNameText.GetComponent<TMP_Text>().text = characterName;
-                    RectTransform Rect = characterNameBox.gameObject.GetComponent<RectTransform>();
-                    Rect.anchoredPosition = new Vector2(265f, 100f);
-                }
-                else
-                {
-                    characterNameBox.gameObject.SetActive(false);
-                }
-
-                //Change text
-                StartTyping(content);
-
-                LogText.GetComponent<TMP_Text>().text += "<color=red>" + characterName + "</color=red>" + "    " + content + " <br>";
+            }
+            else if (tagSplit[0] == "POS")
+            {
+                characterPos = Int32.Parse(tagSplit[1]);
+            }
+            else if (tagSplit[0] == "OVERTALK")
+            {
+                EnterOvertTalk();
+            }
+            else if (tagSplit[0] == "ENDOVERTALK")
+            {
+                ExitOverTalk();
             }
         }
+
+        // 4) Affichage (une seule fois)
+        if (characterImage != null)
+        {
+            if (charactersPos.Contains(characterName))
+            {
+                characterImages[charactersPos.IndexOf(characterName)].gameObject.SetActive(false);
+                charactersPos[charactersPos.IndexOf(characterName)] = "";
+            }
+            characterImages[characterPos].gameObject.SetActive(true);
+            characterImages[characterPos].GetComponent<Image>().sprite = characterImage;
+            charactersPos[characterPos] = characterName;
+        }
+
+        if (characterName != "")
+        {
+            characterNameBox.gameObject.SetActive(true);
+            characterNameText.GetComponent<TMP_Text>().text = characterName;
+            characterNameBox.GetComponent<RectTransform>().anchoredPosition =
+                new Vector2(characterName == PlayerName ? 265f : -665f, 100f);
+        }
+        else
+        {
+            characterNameBox.gameObject.SetActive(false);
+        }
+
+        StartTyping(content);
+
+        LogText.GetComponent<TMP_Text>().text +=
+            "<color=red>" + characterName + "</color>    " + content + " <br>";
 
         if (explode)
         {
@@ -895,6 +935,7 @@ public class InkDialogueManager : MonoBehaviour
     void OnDestroy()
     {
         CancelTyping();
+        CancelTutoTimer();
         if (explosionVideo != null)
             explosionVideo.loopPointReached -= OnExplosionVideoEnd;
         if (Timer != null)

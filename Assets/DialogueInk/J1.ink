@@ -1,6 +1,7 @@
 VAR comfort = 3
 VAR client_actuel = 1
 EXTERNAL Consequence()
+EXTERNAL Tuto(amount)
 EXTERNAL CVImage(amount)
 EXTERNAL CVImageStop()
 EXTERNAL ServiceAnim(amount)
@@ -23,6 +24,7 @@ EXTERNAL ScatterChoices()
 EXTERNAL colorier(Corp, R, G, B)
 EXTERNAL Simon()
 EXTERNAL TimerCV(amount)
+EXTERNAL TimerTuto(amount)
 
 ~client_actuel = 1
 -> 1emclient
@@ -48,22 +50,24 @@ EXTERNAL TimerCV(amount)
 }
 
 ===1emclient===
-Bon j'imagine que c'est ici, euuuuuh...#CHAR:VOUS
-Bon voyons ce que dit le papier d'instructions.#CHAR:VOUS
-
-~TimerCV(3)
-
-~CVImage(4)
-#CV:
-~CVImageStop()
-
-Ouais bon j'ai la flemme de lire allez c'est quoi genre...#CHAR:VOUS
-Il y a une fiche d'informations avant chaque dévut de conversation avec un touriste...#CHAR:VOUS
-Accueillir les touristes en répondant dans leur sens pour qu'ils passent un bon moment...#CHAR:VOUS
-Et ne pas les faire fuir quoi.#CHAR:VOUS
-Ça me rappelle les jeux de dialogues de type visual novel sur la littérat- #CHAR:VOUS
 ~SetJaugeMode(0)
 ~SetComfortThisPNJ(comfort)
+~Tuto(1)
+Bon j'imagine que c'est ici, euuuuuh...#CHAR:VOUS:Happy
+Bon voyons ce que dit le papier d'instructions.#CHAR:VOUS:Happy
+
+~TimerTuto(3)
+
+~CVImage(4)
+Oep#CV:
+~CVImageStop()
+
+Ouais bon j'ai la flemme de lire allez c'est quoi genre...#CHAR:VOUS:Happy
+Il y a une fiche d'informations avant chaque dévut de conversation avec un touriste...#CHAR:VOUS:Happy
+Accueillir les touristes en répondant dans leur sens pour qu'ils passent un bon moment...#CHAR:VOUS:Happy
+Et ne pas les faire fuir quoi.#CHAR:VOUS:Happy
+Ça me rappelle les jeux de dialogues de type visual novel sur la littérat- #CHAR:VOUS:Happy
+~Tuto(0)
 ~AnimPerso(1)
 AH, euhhhh...#CHAR:EmoBoy:Sad
 Bonjour, vous !#CHAR:EmoBoy:Sad
@@ -71,7 +75,7 @@ Vous êtes...#CHAR:EmoBoy:Sad
 ~TimerCV(30)
 
 ~CVImage(1)
-#CV:
+Oep#CV:
 ~CVImageStop()
 Excusez moi, j'ai perdu mon journal, est-ce que vous l'auriez vu ? #CHAR:EmoBoy:Sad
 Effectivement, tenez il est là ! #CHAR:VOUS:Happy
@@ -223,7 +227,7 @@ Merci.#CHAR:EmoBoy:Happy
 ~SetJaugeMode(0)
 
 ~CVImage(2)
-#CV:
+Oep#CV:
 
 ~SetComfortThisPNJ(comfort)
 ~CVImageStop()
@@ -316,7 +320,7 @@ Bonne journée !! #CHAR:Cadum:Normal
 ~SetJaugeMode(0)
 
 ~CVImage(3)
-#CV:
+Oep#CV:
 
 ~SetComfortThisPNJ(comfort)
 ~CVImageStop()
