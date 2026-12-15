@@ -4167,7 +4167,7 @@ PrefabInstance:
     - target: {fileID: 5875503371640009770, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: -6602271102970210684, guid: a2c75e8452453d94ca3ff58224f2bd99, type: 3}
+      objectReference: {fileID: -1657891698319907002, guid: d1f48d901870cfb41af904651860814a, type: 3}
     - target: {fileID: 5994795040205406573, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_fontSize
       value: 68.55
