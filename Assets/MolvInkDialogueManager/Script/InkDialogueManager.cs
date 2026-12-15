@@ -141,6 +141,13 @@ public class InkDialogueManager : MonoBehaviour
 
     [SerializeField] private GameObject Rideaux;
 
+    [Header("Pero Parle Pas")]
+    [SerializeField] private Image clientImage;   
+    [SerializeField] private float dimScale = 0.95f;
+    [SerializeField] private float dimOffsetY = -20f;
+    [SerializeField] private Color dimColor = new Color(0.55f, 0.55f, 0.55f, 1f); 
+    private bool dimmed;
+
     void Awake()
     {
         savePath = Path.Combine(Application.persistentDataPath, SaveFileName);
@@ -331,6 +338,16 @@ public class InkDialogueManager : MonoBehaviour
 
         if (OnCreateStory != null) OnCreateStory(story);
         ContinueStory();
+    }
+
+    private void SetDim(bool on)
+    {
+        if (clientImage == null || on == dimmed) return;
+        dimmed = on;
+        RectTransform rt = clientImage.rectTransform;
+        rt.localScale *= on ? dimScale : 1f / dimScale;
+        rt.anchoredPosition += new Vector2(0f, on ? dimOffsetY : -dimOffsetY);
+        clientImage.color = on ? dimColor : Color.white;
     }
 
     public void DeleteTimerObject()
@@ -651,6 +668,7 @@ public class InkDialogueManager : MonoBehaviour
                 }
             }
             scatter.Apply(story.currentChoices.Count);
+            SetDim(characterShown);
         }
         else
         {
@@ -751,13 +769,14 @@ public class InkDialogueManager : MonoBehaviour
             else if (tagSplit[0] == "CHAR")
             {
                 characterName = tagSplit[1];
+                string expression = tagSplit.Length > 2 ? tagSplit[2] : "";
                 for (int j = 0; j < allExpressions.Count; j++)
                 {
                     if (allExpressions[j].characterName != characterName) continue;
 
                     for (int k = 0; k < allExpressions[j].expressions.Length; k++)
                     {
-                        if (allExpressions[j].expressions[k].expression == tagSplit[2])
+                        if (allExpressions[j].expressions[k].expression == expression)
                         {
                             characterImage = allExpressions[j].expressions[k].img;
                         }
@@ -802,6 +821,8 @@ public class InkDialogueManager : MonoBehaviour
         {
             characterNameBox.gameObject.SetActive(false);
         }
+
+        SetDim(characterName == PlayerName && characterShown && !simonRunning);
 
         StartTyping(content);
 
