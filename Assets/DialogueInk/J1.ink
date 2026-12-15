@@ -23,6 +23,7 @@ EXTERNAL ChoiceMotion(style, speed, phase)
 EXTERNAL ScatterChoices()
 EXTERNAL colorier(Corp, R, G, B)
 EXTERNAL Simon()
+EXTERNAL Light()
 EXTERNAL TimerCV(amount)
 EXTERNAL TimerTuto(amount)
 
@@ -393,6 +394,7 @@ Euh... #CHAR:VOUS:Sad
 -  Attends, je crois que j'ai eu une révélation...#CHAR:Robinet:Normal
 J'ai compris..... #CHAR:Robinet:Normal
 J'AI COMPRIS !!! #CHAR:Robinet:Normal
+~Light()
 (Wow... Pourquoi il est devenu doré d'un coup ?) #CHAR:Robinet:Gold
 JE VIENS DE !! DÉBLOQUER !! LE SKIN DORÉ !! #CHAR:Robinet:Gold
 JE REPRENDS !! MON EAU EN MAIN !! #CHAR:Robinet:Gold

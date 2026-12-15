@@ -267,6 +267,7 @@ public class InkDialogueManager : MonoBehaviour
         story.BindExternalFunction("PlayExplosion", () => PlayExplosion());
         story.BindExternalFunction("Post", () => PostLevelTime());
         story.BindExternalFunction("PostFinish", () => PostFinish());
+        story.BindExternalFunction("Light", () => LightTransfo());
         story.BindExternalFunction<int>("TimerCV", launch);
         story.BindExternalFunction<int>("TimerTuto", launchTuto);
         story.BindExternalFunction<int, Choice>("TimerQuestion", launchQuestion);
@@ -698,6 +699,11 @@ public class InkDialogueManager : MonoBehaviour
             (order[i], order[j]) = (order[j], order[i]);
         }
         return order;
+    }
+
+    public void LightTransfo()
+    {
+        SceneFader.Light();
     }
 
     public void PrintContent(string content, List<string> tags)
