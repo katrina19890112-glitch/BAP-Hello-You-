@@ -74,7 +74,7 @@ Tu sais où est le prochain concert du groupe "🎶🎵"?#CHAR:Nonimitation:Happ
 
     *[Qui ça?]
     T’es un larper en fait, 🎶hah🎵h🎶ah!! Je t’ai vu avec l’invitation y a 2 secondes! #CHAR:Nonimitation:Happy
-    *[à 🎵🎶🎶🎵. Je crois🎶!  ]  #CHAR:Nonimitation:Happy
+    *[à 🎵🎶🎶🎵. Je crois🎶!  ]  
     ~comfort -= 1
     ~ChangeValue(-1)
     T’es ridicule ! a🎵h🎶ah! Cette mélodie n’est pas la tienne! #CHAR:Nonimitation:Sad
