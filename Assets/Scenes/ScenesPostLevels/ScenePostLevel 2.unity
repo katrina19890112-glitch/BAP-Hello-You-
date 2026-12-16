@@ -951,6 +951,7 @@ MonoBehaviour:
   menuPause: {fileID: 265608617}
   menuSettings: {fileID: 265608617}
   creditScene: {fileID: 0}
+  confirmQuitPanel: {fileID: 0}
   animators:
   - {fileID: 817585792}
   - {fileID: 1363248248}
@@ -3845,6 +3846,22 @@ PrefabInstance:
     - target: {fileID: 8478148822506963348, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_Enabled
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8607928111182978171, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8607928111182978171, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8607928111182978171, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 400
+      objectReference: {fileID: 0}
+    - target: {fileID: 8607928111182978171, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -665
       objectReference: {fileID: 0}
     - target: {fileID: 8623013654107807624, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_Sprite
