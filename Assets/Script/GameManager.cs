@@ -11,7 +11,6 @@ public class GameManager : MonoBehaviour
 
     void Awake()
     {
-        
         if (instance != null && instance != this)
         {
             Destroy(gameObject);
@@ -19,8 +18,8 @@ public class GameManager : MonoBehaviour
         }
 
         instance = this;
-        DontDestroyOnLoad(gameObject);  
-
+        transform.SetParent(null);
+        DontDestroyOnLoad(gameObject);
     }
 
     IEnumerator Start()
@@ -35,6 +34,9 @@ public class GameManager : MonoBehaviour
         int quality = PlayerPrefs.GetInt("Quality", QualitySettings.GetQualityLevel());
         QualitySettings.SetQualityLevel(quality);
 
+        QualitySettings.vSyncCount = 0;
+        Application.targetFrameRate = 60;
+
         audioMixer.SetFloat("Master", PlayerPrefs.GetFloat("MasterVol", 0f));
         audioMixer.SetFloat("SFX", PlayerPrefs.GetFloat("SFXVol", 0f));
         audioMixer.SetFloat("Music", PlayerPrefs.GetFloat("MusicVol", 0f));
@@ -44,11 +46,5 @@ public class GameManager : MonoBehaviour
     {
         // Load the menu screen scene
         SceneFader.Load("LevelSelector");
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
     }
 }
