@@ -4334,7 +4334,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1482077191916441730, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_hasFontAssetChanged
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1825245342884382252, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_Sprite
@@ -4682,7 +4682,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2742088738951746355, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_hasFontAssetChanged
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2935277611506458206, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_Pivot.x
@@ -5318,7 +5318,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5146569327362000543, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_hasFontAssetChanged
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5248024203667355852, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_IsActive
@@ -5514,7 +5514,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7440588554739010676, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_fontSizeMin
-      value: 48
+      value: 36
       objectReference: {fileID: 0}
     - target: {fileID: 7440588554739010676, guid: f5f9a7e99324a9e4a91080a12ddd0094, type: 3}
       propertyPath: m_enableAutoSizing
